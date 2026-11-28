@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-11-28T13:41:51.736166+00:00",
+  "generated_at": "2026-11-28T21:20:21.529528+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,86 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[TESTNET] Monario (MONAR)  A CPU-Mineable Privacy Coin | RandomX | No Premine",
+      "url": "https://bitcointalk.org/index.php?topic=5600276.0",
+      "published": null,
+      "first_seen": "2026-11-28T17:46:06.913698+00:00",
+      "last_seen": "2026-11-28T20:50:33.542592+00:00",
+      "score": 18,
+      "flags": [
+        "+9:no premine",
+        "+5:mainnet",
+        "+2:launch",
+        "+1:testnet",
+        "+4:proof-of-work",
+        "+4:cpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+2:emission",
+        "+2:privacy",
+        "-7:ico",
+        "-8:premine"
+      ],
+      "snippet": "Hey everyone! Website : https://monario.org Github : https://github.com/monario-labs/monario Using LLMs, I've been working on a new cryptocurrency called Monario (MONAR) and wanted to introduce it here before the official launch. Monario is a Proof-of-Work cryptocurrency focused on CPU mining, financial privacy, and fair distribution. The goal is to build something practical and sustainable, without unnecessary hype or complicated tokenomics. Current specifications: Algorithm: RandomX (CPU-friendly) Block time: 90 seconds Maximum block size: 5 MB Initial reward: 7.7 MONAR Main emission: 21 million MONAR over approximately 15 years Tail emission: 0.2 MONAR/block thereafter (less than a millio"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] B0RG | Kadena Blake2s ASIC | 30s blocks | No premine | MWEB privacy",
+      "url": "https://bitcointalk.org/index.php?topic=5601184.0",
+      "published": null,
+      "first_seen": "2026-11-28T16:44:07.242779+00:00",
+      "last_seen": "2026-11-28T20:50:34.595119+00:00",
+      "score": 25,
+      "flags": [
+        "+9:no premine",
+        "+6:no ico",
+        "+5:mainnet",
+        "+2:launch",
+        "+1:testnet",
+        "+4:proof-of-work",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+2:privacy",
+        "+1:p2p",
+        "-7:ico",
+        "-8:premine",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "B0RG  Assimilation Coin Resistance is futile. Your Kadena ASICs have a new target. b0rgcoin.com What is B0RG? B0RG is a new proof-of-work coin forked from Litecoin Core 0.21.4, with Litecoin's MWEB privacy (opt-in). It uses a Kadena-compatible Blake2s algorithm, so Kadena ASICs (Antminer KA3, Goldshell KD5, KD6, KD-Box) mine it on factory firmware with no modifications. Specs Ticker: B0RG (zero, not the letter O) Algorithm: Blake2s (Kadena-compatible) Block time: 30 seconds Block reward: 1,750 B0RG, halving every 2,000,000 blocks (~1.9 years) Max supply: 7,000,000,009 B0RG Premine: NONE Difficulty: LWMA, adjusts every block (60-block window) Coinbase maturity: 100 blocks (~50 min) Mainnet l"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN][FNR] Fullnero - FCMP++ from genesis | XMR merge-mining | P2Pool",
+      "url": "https://bitcointalk.org/index.php?topic=5601171.0",
+      "published": null,
+      "first_seen": "2026-11-28T14:10:16.842468+00:00",
+      "last_seen": "2026-11-28T20:50:35.666511+00:00",
+      "score": 30,
+      "flags": [
+        "+9:no premine",
+        "+5:genesis",
+        "+2:launch",
+        "+2:open source",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:mining",
+        "+3:block reward",
+        "+2:storage",
+        "+2:privacy",
+        "+1:p2p",
+        "-8:premine"
+      ],
+      "snippet": "Fullnero [FNR] FCMP++ from genesis. Merge-mined with Monero. Built for experimentation. Source code | Build & mining guide | Block explorer (Tor required) | SimpleX group Fullnero is an experimental Monero fork with Full-Chain Membership Proofs++ (FCMP++) enabled from genesis and mandatory merge-mining with XMR , compatible with P2Pool. The idea is simple: make it easy to try FCMP++ on a small, separate blockchain, and demonstrate another practical use of Monero merge-mining. This is not intended to replace Monero. It is a project for people who enjoy running nodes, experimenting with privacy technology, and making things work in a terminal. Why Fullnero? Fullnero started as a what if? exp"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "SIGMA Network (Σ)  Proof of Engagement | GPU Mining Roadmap",
       "url": "https://bitcointalk.org/index.php?topic=5601106.0",
       "published": null,
       "first_seen": "2026-11-27T18:39:13.061109+00:00",
-      "last_seen": "2026-11-28T13:39:36.481244+00:00",
+      "last_seen": "2026-11-28T20:50:39.052301+00:00",
       "score": 12,
       "flags": [
         "+4:proof of work",
@@ -30,7 +105,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-21482694235",
       "published": "2026-11-27T11:17:30Z",
       "first_seen": "2026-11-27T11:26:27.536999+00:00",
-      "last_seen": "2026-11-28T13:39:24.173553+00:00",
+      "last_seen": "2026-11-28T20:50:23.245469+00:00",
       "score": 13,
       "flags": [
         "+5:mainnet",
@@ -47,7 +122,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601042.0",
       "published": null,
       "first_seen": "2026-11-26T20:34:35.834781+00:00",
-      "last_seen": "2026-11-28T13:39:30.758406+00:00",
+      "last_seen": "2026-11-28T20:50:31.244746+00:00",
       "score": 41,
       "flags": [
         "+9:no premine",
@@ -128,7 +203,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600938.0",
       "published": null,
       "first_seen": "2026-11-25T19:21:32.786901+00:00",
-      "last_seen": "2026-11-28T13:39:34.233003+00:00",
+      "last_seen": "2026-11-28T20:50:36.760063+00:00",
       "score": 24,
       "flags": [
         "+9:zero premine",
@@ -192,7 +267,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-21131155587",
       "published": "2026-11-24T12:48:05Z",
       "first_seen": "2026-11-24T13:02:33.926641+00:00",
-      "last_seen": "2026-11-28T13:39:24.211628+00:00",
+      "last_seen": "2026-11-28T20:50:23.277444+00:00",
       "score": 19,
       "flags": [
         "+5:mainnet",
@@ -250,7 +325,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600778.0",
       "published": null,
       "first_seen": "2026-11-24T06:55:17.845748+00:00",
-      "last_seen": "2026-11-28T13:39:33.138619+00:00",
+      "last_seen": "2026-11-28T17:46:05.847703+00:00",
       "score": 33,
       "flags": [
         "+9:no premine",
@@ -299,7 +374,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600728.0",
       "published": null,
       "first_seen": "2026-11-23T14:30:50.346695+00:00",
-      "last_seen": "2026-11-28T13:39:46.515455+00:00",
+      "last_seen": "2026-11-28T20:50:44.053650+00:00",
       "score": 39,
       "flags": [
         "+9:no premine",
@@ -431,7 +506,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-20745672886",
       "published": "2026-11-20T09:38:04Z",
       "first_seen": "2026-11-20T09:45:43.792789+00:00",
-      "last_seen": "2026-11-28T13:39:20.174768+00:00",
+      "last_seen": "2026-11-28T20:50:19.290377+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -522,7 +597,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5595967.0",
       "published": null,
       "first_seen": "2026-11-19T04:29:57.254070+00:00",
-      "last_seen": "2026-11-28T13:39:28.326318+00:00",
+      "last_seen": "2026-11-28T20:50:27.530789+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -580,7 +655,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600319.0",
       "published": null,
       "first_seen": "2026-11-19T01:25:09.835208+00:00",
-      "last_seen": "2026-11-28T13:39:35.439355+00:00",
+      "last_seen": "2026-11-28T20:50:37.976929+00:00",
       "score": 44,
       "flags": [
         "+9:no premine",
@@ -659,7 +734,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600221.0",
       "published": null,
       "first_seen": "2026-11-17T21:14:21.350155+00:00",
-      "last_seen": "2026-11-28T13:39:44.171665+00:00",
+      "last_seen": "2026-11-28T20:50:41.643013+00:00",
       "score": 15,
       "flags": [
         "+9:no premine",
@@ -775,7 +850,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600075.0",
       "published": null,
       "first_seen": "2026-11-16T15:27:37.885457+00:00",
-      "last_seen": "2026-11-28T13:39:31.946322+00:00",
+      "last_seen": "2026-11-28T20:50:30.049138+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -1039,7 +1114,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5599411.0",
       "published": null,
       "first_seen": "2026-11-10T09:46:03.037709+00:00",
-      "last_seen": "2026-11-28T13:39:29.589049+00:00",
+      "last_seen": "2026-11-28T20:50:28.816945+00:00",
       "score": 22,
       "flags": [
         "+5:mainnet",
@@ -1407,7 +1482,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-18861986957",
       "published": "2026-11-02T07:31:59Z",
       "first_seen": "2026-11-02T08:02:44.752030+00:00",
-      "last_seen": "2026-11-28T13:39:20.179054+00:00",
+      "last_seen": "2026-11-28T20:50:19.294086+00:00",
       "score": 39,
       "flags": [
         "+9:no premine",
@@ -1428,7 +1503,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5598593.0",
       "published": null,
       "first_seen": "2026-11-01T23:51:03.044695+00:00",
-      "last_seen": "2026-11-28T13:39:37.682832+00:00",
+      "last_seen": "2026-11-28T16:13:34.120643+00:00",
       "score": 40,
       "flags": [
         "+9:no premine",
@@ -1656,54 +1731,6 @@
         "+2:privacy"
       ],
       "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/btxchain/btx/issues/272\", \"repository_url\": \"https://api.github.com/repos/btxchain/btx\", \"labels_url\": \"https://api.github.com/repos/btxchain/btx/issues/272/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/btxchain/btx/issues/272/comments\", \"events_url\": \"https://api.github.com/repos/btxchain/btx/issues/272/events\", \"html_url\": \"https://github.com/btxchain/btx/pull/272\", \"id\": 6025238009, \"node_id\": \"PR_kwDOR8Ja_88AAAABKlf9Nw\", \"number\": 272, \"title\": \"swarm: check the unshield velocity cap only on blocks with a shielded bundle (a sync from genesis stops at 126,978)\", \"user\": {\"login\": \"Jpp-matata\", \"id\": 31616"
-    },
-    {
-      "source": "github-events",
-      "title": "btxchain/btx: IssueCommentEvent 18682631161",
-      "url": "https://github.com/btxchain/btx#event-18682631161",
-      "published": "2026-10-30T11:56:26Z",
-      "first_seen": "2026-10-30T16:07:57.058683+00:00",
-      "last_seen": "2026-10-30T20:44:08.994814+00:00",
-      "score": 13,
-      "flags": [
-        "+5:mainnet",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+2:privacy"
-      ],
-      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/btxchain/btx/issues/288\", \"repository_url\": \"https://api.github.com/repos/btxchain/btx\", \"labels_url\": \"https://api.github.com/repos/btxchain/btx/issues/288/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/btxchain/btx/issues/288/comments\", \"events_url\": \"https://api.github.com/repos/btxchain/btx/issues/288/events\", \"html_url\": \"https://github.com/btxchain/btx/pull/288\", \"id\": 6088866721, \"node_id\": \"PR_kwDOR8Ja_88AAAABLYhB0w\", \"number\": 288, \"title\": \"net: relay a fast-announced block only after it connects\", \"user\": {\"login\": \"repch1c\", \"id\": 116580311, \"node_id\": \"U_kgDOBvLf1w\", \"avatar_url\": \"https://avatar"
-    },
-    {
-      "source": "github-events",
-      "title": "btxchain/btx: IssueCommentEvent 18638473444",
-      "url": "https://github.com/btxchain/btx#event-18638473444",
-      "published": "2026-10-30T05:59:42Z",
-      "first_seen": "2026-10-30T06:23:42.322745+00:00",
-      "last_seen": "2026-10-30T14:36:24.622809+00:00",
-      "score": 12,
-      "flags": [
-        "+5:mainnet",
-        "+3:compute",
-        "+2:storage",
-        "+2:privacy"
-      ],
-      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/btxchain/btx/issues/305\", \"repository_url\": \"https://api.github.com/repos/btxchain/btx\", \"labels_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/comments\", \"events_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/events\", \"html_url\": \"https://github.com/btxchain/btx/issues/305\", \"id\": 6099224954, \"node_id\": \"I_kwDOR8Ja_88AAAABa4rJeg\", \"number\": 305, \"title\": \"One RC block without an exact-replay bit freezes authenticated_chainwork for the rest of the chain\", \"user\": {\"login\": \"repch1c\", \"id\": 116580311, \"node_id\": \"U"
-    },
-    {
-      "source": "github-events",
-      "title": "btxchain/btx: IssueCommentEvent 18605310755",
-      "url": "https://github.com/btxchain/btx#event-18605310755",
-      "published": "2026-10-29T13:56:37Z",
-      "first_seen": "2026-10-29T21:41:31.863844+00:00",
-      "last_seen": "2026-10-30T05:52:36.145358+00:00",
-      "score": 13,
-      "flags": [
-        "+5:mainnet",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+2:privacy"
-      ],
-      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/btxchain/btx/issues/288\", \"repository_url\": \"https://api.github.com/repos/btxchain/btx\", \"labels_url\": \"https://api.github.com/repos/btxchain/btx/issues/288/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/btxchain/btx/issues/288/comments\", \"events_url\": \"https://api.github.com/repos/btxchain/btx/issues/288/events\", \"html_url\": \"https://github.com/btxchain/btx/pull/288\", \"id\": 6088866721, \"node_id\": \"PR_kwDOR8Ja_88AAAABLYhB0w\", \"number\": 288, \"title\": \"net: relay a fast-announced block only after it connects\", \"user\": {\"login\": \"repch1c\", \"id\": 116580311, \"node_id\": \"U_kgDOBvLf1w\", \"avatar_url\": \"https://avatar"
     }
   ],
   "announcement_backtraces": [],
@@ -1714,7 +1741,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-11-28T13:40:00.111556+00:00",
+      "checked": "2026-11-28T20:50:57.663856+00:00",
       "last_state_change": null
     },
     {
@@ -1722,7 +1749,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-11-28T13:39:52.101714+00:00",
+      "checked": "2026-11-28T20:50:49.653249+00:00",
       "last_state_change": null
     },
     {
@@ -1730,7 +1757,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-11-28T13:39:56.106829+00:00",
+      "checked": "2026-11-28T20:50:53.658736+00:00",
       "last_state_change": null
     }
   ]
