@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-11-29T02:14:46.664896+00:00",
+  "generated_at": "2026-11-29T10:26:47.228642+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -9,12 +9,48 @@
   },
   "public_findings": [
     {
+      "source": "github-events",
+      "title": "pearl-research-labs/pearl: IssuesEvent 21617690592",
+      "url": "https://github.com/pearl-research-labs/pearl#event-21617690592",
+      "published": "2026-11-29T03:47:34Z",
+      "first_seen": "2026-11-29T04:00:27.979567+00:00",
+      "last_seen": "2026-11-29T10:09:19.888372+00:00",
+      "score": 18,
+      "flags": [
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+2:privacy"
+      ],
+      "snippet": "{\"action\": \"labeled\", \"issue\": {\"url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/547\", \"repository_url\": \"https://api.github.com/repos/pearl-research-labs/pearl\", \"labels_url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/547/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/547/comments\", \"events_url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/547/events\", \"html_url\": \"https://github.com/pearl-research-labs/pearl/issues/547\", \"id\": 6674504485, \"node_id\": \"I_kwDOSGtMDc8AAAABjdTbJQ\", \"number\": 547, \"title\": \"Windows Pearl Wallet v3.0.0: zero peers and no sync\", \"user\": {\"login\": \"wwww0512\""
+    },
+    {
+      "source": "github-events",
+      "title": "pearl-research-labs/pearl: IssuesEvent 21617690445",
+      "url": "https://github.com/pearl-research-labs/pearl#event-21617690445",
+      "published": "2026-11-29T03:47:34Z",
+      "first_seen": "2026-11-29T04:00:27.983532+00:00",
+      "last_seen": "2026-11-29T10:09:19.891680+00:00",
+      "score": 18,
+      "flags": [
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+2:privacy"
+      ],
+      "snippet": "{\"action\": \"opened\", \"issue\": {\"url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/547\", \"repository_url\": \"https://api.github.com/repos/pearl-research-labs/pearl\", \"labels_url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/547/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/547/comments\", \"events_url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/547/events\", \"html_url\": \"https://github.com/pearl-research-labs/pearl/issues/547\", \"id\": 6674504485, \"node_id\": \"I_kwDOSGtMDc8AAAABjdTbJQ\", \"number\": 547, \"title\": \"Windows Pearl Wallet v3.0.0: zero peers and no sync\", \"user\": {\"login\": \"wwww0512\","
+    },
+    {
       "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[TESTNET] Monario (MONAR)  A CPU-Mineable Privacy Coin | RandomX | No Premine",
       "url": "https://bitcointalk.org/index.php?topic=5600276.0",
       "published": null,
       "first_seen": "2026-11-28T17:46:06.913698+00:00",
-      "last_seen": "2026-11-29T01:58:22.761550+00:00",
+      "last_seen": "2026-11-29T10:09:36.005301+00:00",
       "score": 18,
       "flags": [
         "+9:no premine",
@@ -38,7 +74,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601184.0",
       "published": null,
       "first_seen": "2026-11-28T16:44:07.242779+00:00",
-      "last_seen": "2026-11-29T01:58:23.748256+00:00",
+      "last_seen": "2026-11-29T10:09:37.061623+00:00",
       "score": 25,
       "flags": [
         "+9:no premine",
@@ -64,7 +100,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601171.0",
       "published": null,
       "first_seen": "2026-11-28T14:10:16.842468+00:00",
-      "last_seen": "2026-11-29T01:58:24.786566+00:00",
+      "last_seen": "2026-11-29T10:09:38.138528+00:00",
       "score": 30,
       "flags": [
         "+9:no premine",
@@ -105,7 +141,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-21482694235",
       "published": "2026-11-27T11:17:30Z",
       "first_seen": "2026-11-27T11:26:27.536999+00:00",
-      "last_seen": "2026-11-29T01:58:13.071504+00:00",
+      "last_seen": "2026-11-29T10:09:27.607185+00:00",
       "score": 13,
       "flags": [
         "+5:mainnet",
@@ -122,7 +158,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601042.0",
       "published": null,
       "first_seen": "2026-11-26T20:34:35.834781+00:00",
-      "last_seen": "2026-11-29T01:58:20.400867+00:00",
+      "last_seen": "2026-11-29T07:33:54.424085+00:00",
       "score": 41,
       "flags": [
         "+9:no premine",
@@ -203,7 +239,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600938.0",
       "published": null,
       "first_seen": "2026-11-25T19:21:32.786901+00:00",
-      "last_seen": "2026-11-29T01:58:26.107465+00:00",
+      "last_seen": "2026-11-29T10:09:39.191705+00:00",
       "score": 24,
       "flags": [
         "+9:zero premine",
@@ -267,7 +303,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-21131155587",
       "published": "2026-11-24T12:48:05Z",
       "first_seen": "2026-11-24T13:02:33.926641+00:00",
-      "last_seen": "2026-11-29T01:58:13.103499+00:00",
+      "last_seen": "2026-11-29T10:09:27.622496+00:00",
       "score": 19,
       "flags": [
         "+5:mainnet",
@@ -325,7 +361,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600778.0",
       "published": null,
       "first_seen": "2026-11-24T06:55:17.845748+00:00",
-      "last_seen": "2026-11-28T17:46:05.847703+00:00",
+      "last_seen": "2026-11-29T08:05:05.518462+00:00",
       "score": 33,
       "flags": [
         "+9:no premine",
@@ -374,7 +410,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600728.0",
       "published": null,
       "first_seen": "2026-11-23T14:30:50.346695+00:00",
-      "last_seen": "2026-11-29T01:58:32.053521+00:00",
+      "last_seen": "2026-11-29T10:09:45.135222+00:00",
       "score": 39,
       "flags": [
         "+9:no premine",
@@ -506,7 +542,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-20745672886",
       "published": "2026-11-20T09:38:04Z",
       "first_seen": "2026-11-20T09:45:43.792789+00:00",
-      "last_seen": "2026-11-29T01:58:08.076857+00:00",
+      "last_seen": "2026-11-29T10:09:23.707468+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -597,7 +633,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5595967.0",
       "published": null,
       "first_seen": "2026-11-19T04:29:57.254070+00:00",
-      "last_seen": "2026-11-29T01:58:16.919128+00:00",
+      "last_seen": "2026-11-29T10:09:31.382041+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -655,7 +691,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600319.0",
       "published": null,
       "first_seen": "2026-11-19T01:25:09.835208+00:00",
-      "last_seen": "2026-11-29T01:58:27.260140+00:00",
+      "last_seen": "2026-11-29T10:09:40.374681+00:00",
       "score": 44,
       "flags": [
         "+9:no premine",
@@ -734,7 +770,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600221.0",
       "published": null,
       "first_seen": "2026-11-17T21:14:21.350155+00:00",
-      "last_seen": "2026-11-29T01:58:29.786323+00:00",
+      "last_seen": "2026-11-29T10:09:42.856699+00:00",
       "score": 15,
       "flags": [
         "+9:no premine",
@@ -850,7 +886,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600075.0",
       "published": null,
       "first_seen": "2026-11-16T15:27:37.885457+00:00",
-      "last_seen": "2026-11-29T01:58:19.267189+00:00",
+      "last_seen": "2026-11-29T10:09:32.628693+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -1114,7 +1150,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5599411.0",
       "published": null,
       "first_seen": "2026-11-10T09:46:03.037709+00:00",
-      "last_seen": "2026-11-29T01:58:18.094242+00:00",
+      "last_seen": "2026-11-29T10:09:33.800496+00:00",
       "score": 22,
       "flags": [
         "+5:mainnet",
@@ -1482,7 +1518,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-18861986957",
       "published": "2026-11-02T07:31:59Z",
       "first_seen": "2026-11-02T08:02:44.752030+00:00",
-      "last_seen": "2026-11-29T01:58:08.080736+00:00",
+      "last_seen": "2026-11-29T10:09:23.711243+00:00",
       "score": 39,
       "flags": [
         "+9:no premine",
@@ -1697,40 +1733,6 @@
         "+2:privacy"
       ],
       "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/84\", \"repository_url\": \"https://api.github.com/repos/Instinctes/nightfall\", \"labels_url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/84/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/84/comments\", \"events_url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/84/events\", \"html_url\": \"https://github.com/Instinctes/nightfall/pull/84\", \"id\": 6107289117, \"node_id\": \"PR_kwDOT2kZwM8AAAABLncShQ\", \"number\": 84, \"title\": \"feat(ops): privacy-safe public network health evidence\", \"user\": {\"login\": \"nightfall-wizard\", \"id\": 335587678, \"node_i"
-    },
-    {
-      "source": "github-events",
-      "title": "Instinctes/nightfall: IssueCommentEvent 18691577329",
-      "url": "https://github.com/Instinctes/nightfall#event-18691577329",
-      "published": "2026-10-30T17:41:35Z",
-      "first_seen": "2026-10-30T18:10:21.488472+00:00",
-      "last_seen": "2026-10-30T18:41:00.530230+00:00",
-      "score": 18,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:miner",
-        "+2:mining",
-        "+2:emission",
-        "+2:privacy"
-      ],
-      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/83\", \"repository_url\": \"https://api.github.com/repos/Instinctes/nightfall\", \"labels_url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/83/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/83/comments\", \"events_url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/83/events\", \"html_url\": \"https://github.com/Instinctes/nightfall/pull/83\", \"id\": 6106632798, \"node_id\": \"PR_kwDOT2kZwM8AAAABLm6Gzg\", \"number\": 83, \"title\": \"test(node): add read-only Termux v8 restart preflight\", \"user\": {\"login\": \"nightfall-wizard\", \"id\": 335587678, \"node_id"
-    },
-    {
-      "source": "github-events",
-      "title": "btxchain/btx: IssueCommentEvent 18703819404",
-      "url": "https://github.com/btxchain/btx#event-18703819404",
-      "published": "2026-10-30T16:01:37Z",
-      "first_seen": "2026-10-30T20:44:08.911572+00:00",
-      "last_seen": "2026-10-31T10:33:31.143844+00:00",
-      "score": 15,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+3:compute",
-        "+2:privacy"
-      ],
-      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/btxchain/btx/issues/272\", \"repository_url\": \"https://api.github.com/repos/btxchain/btx\", \"labels_url\": \"https://api.github.com/repos/btxchain/btx/issues/272/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/btxchain/btx/issues/272/comments\", \"events_url\": \"https://api.github.com/repos/btxchain/btx/issues/272/events\", \"html_url\": \"https://github.com/btxchain/btx/pull/272\", \"id\": 6025238009, \"node_id\": \"PR_kwDOR8Ja_88AAAABKlf9Nw\", \"number\": 272, \"title\": \"swarm: check the unshield velocity cap only on blocks with a shielded bundle (a sync from genesis stops at 126,978)\", \"user\": {\"login\": \"Jpp-matata\", \"id\": 31616"
     }
   ],
   "announcement_backtraces": [],
@@ -1741,7 +1743,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-11-29T01:58:45.665815+00:00",
+      "checked": "2026-11-29T10:09:58.670987+00:00",
       "last_state_change": null
     },
     {
@@ -1749,7 +1751,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-11-29T01:58:37.655398+00:00",
+      "checked": "2026-11-29T10:09:50.661202+00:00",
       "last_state_change": null
     },
     {
@@ -1757,7 +1759,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-11-29T01:58:41.660836+00:00",
+      "checked": "2026-11-29T10:09:54.666196+00:00",
       "last_state_change": null
     }
   ]
