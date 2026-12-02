@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-01T10:57:38.661509+00:00",
+  "generated_at": "2026-12-02T08:28:52.427363+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -8,6 +8,108 @@
     "note": "This feed contains sanitized derived radar findings and public-source excerpts only."
   },
   "public_findings": [
+    {
+      "source": "github-events",
+      "title": "pearl-research-labs/pearl: IssueCommentEvent 21971055732",
+      "url": "https://github.com/pearl-research-labs/pearl#event-21971055732",
+      "published": "2026-12-02T07:16:13Z",
+      "first_seen": "2026-12-02T07:25:32.700594+00:00",
+      "last_seen": "2026-12-02T08:26:22.185126+00:00",
+      "score": 18,
+      "flags": [
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+2:privacy"
+      ],
+      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/547\", \"repository_url\": \"https://api.github.com/repos/pearl-research-labs/pearl\", \"labels_url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/547/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/547/comments\", \"events_url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/547/events\", \"html_url\": \"https://github.com/pearl-research-labs/pearl/issues/547\", \"id\": 6674504485, \"node_id\": \"I_kwDOSGtMDc8AAAABjdTbJQ\", \"number\": 547, \"title\": \"Windows Pearl Wallet v3.0.0: zero peers and no sync\", \"user\": {\"login\": \"wwww0512\""
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] AMAGI (AMG) | Zero fees | Fair launch, no premine | SHA-256 | 1 Dec 22:00",
+      "url": "https://bitcointalk.org/index.php?topic=5601492.0",
+      "published": null,
+      "first_seen": "2026-12-01T22:09:33.052850+00:00",
+      "last_seen": "2026-12-02T08:26:48.065336+00:00",
+      "score": 35,
+      "flags": [
+        "+9:no premine",
+        "+7:fair launch",
+        "+6:no ico",
+        "+5:genesis",
+        "+2:launch",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+3:no exchange",
+        "+1:p2p",
+        "-7:ico",
+        "-8:team allocation"
+      ],
+      "snippet": "AMAGI ama-gi: the oldest known written word for \"freedom\" AMAGI is peer-to-peer electronic cash where sending money costs nothing. No premine. No founders' coins. No ICO. No team allocation. The genesis block is dated 1 December 2026, 22:00:00 UTC and its output is unspendable. Every coin is mined, under the same rules for everyone. -- Why -- Fees push small payments off proof-of-work chains, and with them the people who need open money most. AMAGI keeps what works (proof of work, fixed supply, full validation) and removes the mandatory fee. -- How zero fees work without spam -- A free transaction carries a small memory-hard proof of work: Argon2id(txid, 4 MiB) with 6 leading zero bits. A de"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
+      "url": "https://bitcointalk.org/index.php?topic=5601453.0",
+      "published": null,
+      "first_seen": "2026-12-01T14:59:04.507521+00:00",
+      "last_seen": "2026-12-02T08:26:39.556298+00:00",
+      "score": 39,
+      "flags": [
+        "+7:fair launch",
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:launch",
+        "+1:testnet",
+        "+4:proof of work",
+        "+2:miner",
+        "+2:mining",
+        "+2:emission",
+        "+3:compute",
+        "+2:privacy",
+        "+1:p2p",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "CAMO logo [ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026 Fair launch: Dec 15, 2026, 18:00 UTC. Public stagenet open now. Hidden in plain sight. CAMO is digital cash that hides the sender, the receiver and the amount of every payment, with no opt-in and no exceptions. It runs Monero's audited privacy technology, unchanged. Why another coin? CAMO is a deliberately conservative Monero fork: the cryptography and consensus code are Monero's v0.18, kept as-is. What changes is parameters (name, ports, addresses, genesis, 1-minute blocks) and a launch done in the open: a public stagenet first, one disclosed allocation, and its own desktop wallet, Ghillie, ready on la"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] Mercatura (MCA) | MAINNET LIVE | MercaHash V2 | Post-Quantum | Adaptive Em",
+      "url": "https://bitcointalk.org/index.php?topic=5595967.0",
+      "published": null,
+      "first_seen": "2026-12-01T11:54:46.475423+00:00",
+      "last_seen": "2026-12-02T08:26:37.137184+00:00",
+      "score": 25,
+      "flags": [
+        "+5:mainnet",
+        "+5:genesis",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+4:cpu mining",
+        "+4:gpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+2:emission",
+        "+3:compute",
+        "+3:optimization",
+        "+2:post-quantum",
+        "+1:decentralized",
+        "+1:p2p",
+        "-7:ico",
+        "-10:founder allocation",
+        "-8:premine",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "MERCATURA MCA Decentralized  Scalable  Post-Quantum Digital Money MAINNET LIVE December 1, 2026  05:00 UTC Website | Explorer | GitHub | Discord | X | Reddit What is Mercatura? Mercatura (MCA) is an independent, open-source proof-of-work cryptocurrency developed from a modern Bitcoin Core foundation and designed to serve as secure, decentralized, scalable and quantum-resistant digital money. Rather than retrofitting post-quantum cryptography onto an existing blockchain, Mercatura incorporates native post-quantum transaction authorization and authenticated post-quantum peer-to-peer communications from mainnet genesis. Mercatura operates its own blockchain, consensus rules, monetary policy,"
+    },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
       "title": "⚠️ MANDATORY UPGRADE  WINEX Mainnet v4.1.0 Hard Fork at Block #1,",
@@ -87,7 +189,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600276.0",
       "published": null,
       "first_seen": "2026-11-28T17:46:06.913698+00:00",
-      "last_seen": "2026-11-29T21:24:52.310205+00:00",
+      "last_seen": "2026-12-01T23:42:29.172370+00:00",
       "score": 18,
       "flags": [
         "+9:no premine",
@@ -111,7 +213,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601184.0",
       "published": null,
       "first_seen": "2026-11-28T16:44:07.242779+00:00",
-      "last_seen": "2026-12-01T01:07:31.033934+00:00",
+      "last_seen": "2026-12-01T18:33:59.854942+00:00",
       "score": 25,
       "flags": [
         "+9:no premine",
@@ -137,7 +239,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601171.0",
       "published": null,
       "first_seen": "2026-11-28T14:10:16.842468+00:00",
-      "last_seen": "2026-11-29T15:17:14.430747+00:00",
+      "last_seen": "2026-12-01T18:34:00.998464+00:00",
       "score": 30,
       "flags": [
         "+9:no premine",
@@ -195,7 +297,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601042.0",
       "published": null,
       "first_seen": "2026-11-26T20:34:35.834781+00:00",
-      "last_seen": "2026-11-29T07:33:54.424085+00:00",
+      "last_seen": "2026-12-02T05:23:06.385113+00:00",
       "score": 41,
       "flags": [
         "+9:no premine",
@@ -447,7 +549,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600728.0",
       "published": null,
       "first_seen": "2026-11-23T14:30:50.346695+00:00",
-      "last_seen": "2026-12-01T10:53:32.020975+00:00",
+      "last_seen": "2026-12-02T08:26:54.439184+00:00",
       "score": 39,
       "flags": [
         "+9:no premine",
@@ -579,7 +681,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-20745672886",
       "published": "2026-11-20T09:38:04Z",
       "first_seen": "2026-11-20T09:45:43.792789+00:00",
-      "last_seen": "2026-12-01T10:52:43.466520+00:00",
+      "last_seen": "2026-12-02T08:26:26.449428+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -670,7 +772,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5595967.0",
       "published": null,
       "first_seen": "2026-11-19T04:29:57.254070+00:00",
-      "last_seen": "2026-12-01T10:53:17.846752+00:00",
+      "last_seen": "2026-12-01T11:23:35.512137+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -728,7 +830,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600319.0",
       "published": null,
       "first_seen": "2026-11-19T01:25:09.835208+00:00",
-      "last_seen": "2026-11-30T14:22:35.911138+00:00",
+      "last_seen": "2026-12-02T05:23:05.255707+00:00",
       "score": 44,
       "flags": [
         "+9:no premine",
@@ -807,7 +909,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600221.0",
       "published": null,
       "first_seen": "2026-11-17T21:14:21.350155+00:00",
-      "last_seen": "2026-12-01T10:53:30.706627+00:00",
+      "last_seen": "2026-12-02T08:26:53.398230+00:00",
       "score": 15,
       "flags": [
         "+9:no premine",
@@ -825,7 +927,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600215.0",
       "published": null,
       "first_seen": "2026-11-17T19:42:57.524754+00:00",
-      "last_seen": "2026-11-28T13:39:40.116727+00:00",
+      "last_seen": "2026-12-01T17:00:59.870630+00:00",
       "score": 31,
       "flags": [
         "+9:no premine",
@@ -898,7 +1000,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600090.0",
       "published": null,
       "first_seen": "2026-11-16T18:32:25.877176+00:00",
-      "last_seen": "2026-12-01T10:53:25.502809+00:00",
+      "last_seen": "2026-12-01T13:57:09.203631+00:00",
       "score": 34,
       "flags": [
         "+9:zero premine",
@@ -923,7 +1025,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600075.0",
       "published": null,
       "first_seen": "2026-11-16T15:27:37.885457+00:00",
-      "last_seen": "2026-12-01T10:53:24.256436+00:00",
+      "last_seen": "2026-12-02T08:26:42.019688+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -1020,7 +1122,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5599778.0",
       "published": null,
       "first_seen": "2026-11-13T12:35:38.579337+00:00",
-      "last_seen": "2026-11-25T15:15:12.696988+00:00",
+      "last_seen": "2026-12-01T14:59:10.463418+00:00",
       "score": 44,
       "flags": [
         "+9:no premine",
@@ -1084,7 +1186,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5599608.0",
       "published": null,
       "first_seen": "2026-11-12T02:19:18.596520+00:00",
-      "last_seen": "2026-11-30T14:53:15.248403+00:00",
+      "last_seen": "2026-12-02T08:26:47.004716+00:00",
       "score": 17,
       "flags": [
         "+9:no premine",
@@ -1310,7 +1412,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5599218.0",
       "published": null,
       "first_seen": "2026-11-08T11:39:01.077125+00:00",
-      "last_seen": "2026-11-26T23:38:41.045042+00:00",
+      "last_seen": "2026-12-02T00:44:34.359042+00:00",
       "score": 26,
       "flags": [
         "+5:mainnet",
@@ -1555,7 +1657,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-18861986957",
       "published": "2026-11-02T07:31:59Z",
       "first_seen": "2026-11-02T08:02:44.752030+00:00",
-      "last_seen": "2026-12-01T10:52:43.469956+00:00",
+      "last_seen": "2026-12-02T08:26:26.452558+00:00",
       "score": 39,
       "flags": [
         "+9:no premine",
@@ -1648,91 +1750,6 @@
         "+4:dated-launch"
       ],
       "snippet": "Opacra (OPCA) Private money that settles in minutes, mined fairly by anyone with a computer. opacra.org | Testnet explorer | Source code | X: @opacra_org | Discord Mainnet: Sunday 8 November 2026 The exact launch time will be added to this post and to opacra.org by Wednesday 4 November. At that minute the mainnet download goes up on opacra.org and mining opens to everyone at the same time. The mainnet genesis block is made on the morning of launch day and carries a news headline from that morning, and the code refuses any block dated before the announced launch time. Nobody, the project included, can mine a single block early. No premine. No ICO, presale or private sale. No airdrop. Full blo"
-    },
-    {
-      "source": "github-events",
-      "title": "btxchain/btx: IssueCommentEvent 18786363082",
-      "url": "https://github.com/btxchain/btx#event-18786363082",
-      "published": "2026-11-01T03:21:18Z",
-      "first_seen": "2026-11-01T03:27:31.375512+00:00",
-      "last_seen": "2026-11-01T14:09:21.294859+00:00",
-      "score": 12,
-      "flags": [
-        "+5:mainnet",
-        "+3:compute",
-        "+2:storage",
-        "+2:privacy"
-      ],
-      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/btxchain/btx/issues/305\", \"repository_url\": \"https://api.github.com/repos/btxchain/btx\", \"labels_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/comments\", \"events_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/events\", \"html_url\": \"https://github.com/btxchain/btx/issues/305\", \"id\": 6099224954, \"node_id\": \"I_kwDOR8Ja_88AAAABa4rJeg\", \"number\": 305, \"title\": \"One RC block without an exact-replay bit freezes authenticated_chainwork for the rest of the chain\", \"user\": {\"login\": \"repch1c\", \"id\": 116580311, \"node_id\": \"U"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] [TAPE] RETRO BOOMER | Fair Launch | No Premine | 10B Supply",
-      "url": "https://bitcointalk.org/index.php?topic=5598457.0",
-      "published": null,
-      "first_seen": "2026-10-31T17:12:33.477638+00:00",
-      "last_seen": "2026-11-18T13:37:35.976962+00:00",
-      "score": 41,
-      "flags": [
-        "+9:no premine",
-        "+9:zero premine",
-        "+7:fair launch",
-        "+7:no presale",
-        "+6:no ico",
-        "+5:mainnet",
-        "+2:launch",
-        "+4:proof of work",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+4:gpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+2:emission",
-        "+1:p2p",
-        "-8:presale",
-        "-7:ico",
-        "-8:team allocation",
-        "-8:premine",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "RETRO BOOMER TAPE  THE PROOF-OF-WORK MEME COIN OK BOOMER. THE INTERNET GREW UP. WE REFUSED. NOT A TOKEN. A REAL BLOCKCHAIN. CPU + GPU MINING | FAIR LAUNCH | ZERO PREMINE MAINNET v1.0.0  LIVE DOWNLOAD v1.0.0 | WEBSITE | GITHUB | DISCORD WHAT IS RETRO BOOMER? RETRO BOOMER (TAPE) is a Proof-of-Work meme coin running on its own independent Layer 1 blockchain. Not an ERC-20 token. Not a Solana token. Not another copy-paste token contract. A native cryptocurrency. Its own blockchain. Its own miners. Real blocks. Real transactions. Real mining. No ICO. No presale. No premine. No developer allocation. Just memes, miners and TAPE. WE TAKE THE BLOCKCHAIN SERIOUSLY. OURSELVES? NOT SO MUCH. COIN SPECS"
-    },
-    {
-      "source": "github-events",
-      "title": "Instinctes/nightfall: IssueCommentEvent 18708237021",
-      "url": "https://github.com/Instinctes/nightfall#event-18708237021",
-      "published": "2026-10-30T18:34:49Z",
-      "first_seen": "2026-10-30T21:14:33.023283+00:00",
-      "last_seen": "2026-11-02T09:03:59.664972+00:00",
-      "score": 15,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+4:proof-of-work",
-        "+2:privacy",
-        "+1:p2p",
-        "-5:points",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/79\", \"repository_url\": \"https://api.github.com/repos/Instinctes/nightfall\", \"labels_url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/79/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/79/comments\", \"events_url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/79/events\", \"html_url\": \"https://github.com/Instinctes/nightfall/pull/79\", \"id\": 6103615783, \"node_id\": \"PR_kwDOT2kZwM8AAAABLkdXjA\", \"number\": 79, \"title\": \"perf(p2p): fix short-page IBD synchronization\", \"user\": {\"login\": \"nightfall-wizard\", \"id\": 335587678, \"node_id\": \"U_kg"
-    },
-    {
-      "source": "github-events",
-      "title": "Instinctes/nightfall: IssueCommentEvent 18707575304",
-      "url": "https://github.com/Instinctes/nightfall#event-18707575304",
-      "published": "2026-10-30T18:22:34Z",
-      "first_seen": "2026-10-30T21:14:33.026637+00:00",
-      "last_seen": "2026-11-02T06:29:20.649605+00:00",
-      "score": 15,
-      "flags": [
-        "+5:mainnet",
-        "+4:proof of work",
-        "+2:mining",
-        "+2:emission",
-        "+2:privacy"
-      ],
-      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/87\", \"repository_url\": \"https://api.github.com/repos/Instinctes/nightfall\", \"labels_url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/87/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/87/comments\", \"events_url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/87/events\", \"html_url\": \"https://github.com/Instinctes/nightfall/pull/87\", \"id\": 6107985379, \"node_id\": \"PR_kwDOT2kZwM8AAAABLoAT_A\", \"number\": 87, \"title\": \"test(consensus): independently replay binding fork boundary\", \"user\": {\"login\": \"nightfall-wizard\", \"id\": 335587678, \"n"
     }
   ],
   "announcement_backtraces": [],
@@ -1743,7 +1760,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-01T10:53:45.475862+00:00",
+      "checked": "2026-12-02T08:27:07.850565+00:00",
       "last_state_change": null
     },
     {
@@ -1751,7 +1768,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-01T10:53:37.465849+00:00",
+      "checked": "2026-12-02T08:26:59.837672+00:00",
       "last_state_change": null
     },
     {
@@ -1759,7 +1776,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-01T10:53:41.470938+00:00",
+      "checked": "2026-12-02T08:27:03.844743+00:00",
       "last_state_change": null
     }
   ]
