@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-04T07:12:05.453091+00:00",
+  "generated_at": "2026-12-04T15:53:54.627167+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,18 +10,65 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] TrapCoin (TRAP) | RandomX CPU mining | Fair launch, no premine",
+      "url": "https://bitcointalk.org/index.php?topic=5601754.0",
+      "published": null,
+      "first_seen": "2026-12-04T14:25:42.167108+00:00",
+      "last_seen": "2026-12-04T15:27:50.748897+00:00",
+      "score": 30,
+      "flags": [
+        "+9:no premine",
+        "+7:fair launch",
+        "+6:no ico",
+        "+5:genesis",
+        "+2:launch",
+        "+4:proof of work",
+        "+4:cpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+1:p2p",
+        "-7:ico",
+        "-8:dev fee",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "TrapCoin (TRAP) A CPU-mineable cryptocurrency built on Bitcoin Core 32.1 with RandomX proof of work. Fair launch: no premine, no ICO, no dev fee. Every coin is mined. SPECS - Algorithm: RandomX (CPU, ASIC resistant) - Max supply: 25,000,000 TRAP - Block time: 5 minutes - Reward: 25 TRAP, halving every 500,000 blocks (~4.75 years) - Difficulty: LWMA, every block - Maturity: 100 blocks - Ports: P2P 41337 / RPC 41340 - Genesis: acc4df7ea1fba9763eb73b2b9866b6b1f6954640de722cea7a3e7d04045fdbf2 FAIR LAUNCH Block 1 starts at a realistic difficulty, so the first miners can't grab dozens of free blocks. No coins reserved for the developer. DOWNLOADS - Website: https://duccio2001dm-design.github.io/tr"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] z0 | Post-Quantum Privacy | Native ZK | 3-Algorithm PoW | PoS Finality",
+      "url": "https://bitcointalk.org/index.php?topic=5601717.0",
+      "published": null,
+      "first_seen": "2026-12-04T08:16:59.184823+00:00",
+      "last_seen": "2026-12-04T15:27:36.115771+00:00",
+      "score": 26,
+      "flags": [
+        "+5:mainnet",
+        "+5:genesis",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+2:privacy",
+        "+2:post-quantum",
+        "-5:points",
+        "+4:dated-launch",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "z0 Private cash. Protected by design. Website | Explorer | Pool | Discord | X z0 is an independent Layer 1 payment network written in Rust. Every payment is shielded by a zero-knowledge proof, every primitive in the spending path is chosen to resist a quantum adversary, and settlement becomes final through stake checkpoints on top of merge-mined Proof-of-Work. This post describes the design, the state of the implementation and the path ahead. We intend to release the first mainnet version next week. Why A payment network makes two promises. Only the owner can spend, and a settled payment stays settled. The first promise rests on the hardness of a signature scheme. The second rests on the cos"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN][TESTNET] SIWORLD (SIP) | Post-quantum private payments | Native STARK PoW",
       "url": "https://bitcointalk.org/index.php?topic=5601633.0",
       "published": null,
       "first_seen": "2026-12-04T02:06:10.318914+00:00",
-      "last_seen": "2026-12-04T06:44:23.555238+00:00",
-      "score": 35,
+      "last_seen": "2026-12-04T15:27:51.887877+00:00",
+      "score": 31,
       "flags": [
         "+9:no premine",
         "+5:genesis",
         "+1:testnet",
         "+4:proof of work",
-        "+4:proof-of-work",
         "+2:pow",
         "+4:cpu mining",
         "+2:miner",
@@ -31,7 +78,7 @@
         "+2:post-quantum",
         "-5:points"
       ],
-      "snippet": "SIWORLD A post-quantum private payment network Private by default. Post-quantum by design. Mined on everyday CPUs. Website | Whitepaper | Explorer | Mining | GitHub | X PUBLIC TESTNET GENESIS: DECEMBER 6, 2026 Testnet coins have no value. This is a public test. Run it, mine it, break it, and report what you find. What is SIWORLD? SIWORLD is a proof-of-work payment network built around two problems: transparent ledgers expose everyone's financial history, and elliptic-curve cryptography will not survive large quantum computers. The public ledger conceals who paid whom, how much they paid and in which asset, and when a spent note was received. Every ordinary transfer is shielded by default. SI"
+      "snippet": "SIWORLD SIVault seals your data and files in vaults only you can open, on a private ledger that was post-quantum from block one. Private by default. Post-quantum by design. Mined on everyday CPUs. Website | Whitepaper | Explorer | Mining | GitHub | X PUBLIC TESTNET GENESIS: DECEMBER 6, 2026 Testnet coins have no value. This is a public test. Run it, mine it, break it, and report what you find. What is SIWORLD? SIVault seals your data and files in vaults only you can open, on a private ledger that was post-quantum from block one.: transparent ledgers expose everyone's financial history, and elliptic-curve cryptography will not survive large quantum computers. The public ledger conceals who pa"
     },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
@@ -63,7 +110,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601714.0",
       "published": null,
       "first_seen": "2026-12-03T23:00:46.070064+00:00",
-      "last_seen": "2026-12-04T06:44:22.344822+00:00",
+      "last_seen": "2026-12-04T15:27:45.997630+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -111,7 +158,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-22185331826",
       "published": "2026-12-03T20:52:35Z",
       "first_seen": "2026-12-03T20:56:21.880413+00:00",
-      "last_seen": "2026-12-04T06:44:06.098224+00:00",
+      "last_seen": "2026-12-04T15:27:30.934680+00:00",
       "score": 13,
       "flags": [
         "+5:mainnet",
@@ -127,7 +174,7 @@
       "url": "https://github.com/qubiqoin/qubiqoin",
       "published": "2026-12-03T17:30:26Z",
       "first_seen": "2026-12-03T22:28:42.216821+00:00",
-      "last_seen": "2026-12-04T06:12:27.018350+00:00",
+      "last_seen": "2026-12-04T15:27:16.290415+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -137,7 +184,7 @@
         "+2:mining",
         "+2:post-quantum"
       ],
-      "snippet": "QUBIQOIN (QBQ): a mineable, transparent post-quantum cryptocurrency with its own network. Every spend requires two NIST-standardized signatures, ML-DSA-87 and SLH-DSA-SHAKE-256s. CPU and GPU mining, no premine. Pre-launch. created 2026-12-03T17:30:26Z updated 2026-12-04T00:22:02Z language Rust topics blockchain cryptocurrency gpu-mining mining ml-dsa post-quantum post-quantum-cryptography proof-of-work quantum-resistant rust slh-dsa utxo"
+      "snippet": "QUBIQOIN (QBQ): a mineable, transparent post-quantum cryptocurrency with its own network. Every spend requires two NIST-standardized signatures, ML-DSA-87 and SLH-DSA-SHAKE-256s. CPU and GPU mining, no premine. Pre-launch. created 2026-12-03T17:30:26Z updated 2026-12-04T12:38:50Z language Rust topics blockchain cryptocurrency gpu-mining mining ml-dsa post-quantum post-quantum-cryptography proof-of-work quantum-resistant rust slh-dsa utxo"
     },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
@@ -145,7 +192,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601559.0",
       "published": null,
       "first_seen": "2026-12-03T15:45:46.262460+00:00",
-      "last_seen": "2026-12-04T06:44:18.939743+00:00",
+      "last_seen": "2026-12-04T15:27:47.169752+00:00",
       "score": 21,
       "flags": [
         "+5:mainnet",
@@ -213,7 +260,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601603.0",
       "published": null,
       "first_seen": "2026-12-03T03:57:31.150029+00:00",
-      "last_seen": "2026-12-04T06:44:16.585841+00:00",
+      "last_seen": "2026-12-04T15:27:42.430367+00:00",
       "score": 29,
       "flags": [
         "+5:mainnet",
@@ -275,7 +322,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601492.0",
       "published": null,
       "first_seen": "2026-12-01T22:09:33.052850+00:00",
-      "last_seen": "2026-12-04T06:44:15.467875+00:00",
+      "last_seen": "2026-12-04T15:27:43.656278+00:00",
       "score": 35,
       "flags": [
         "+9:no premine",
@@ -302,7 +349,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601453.0",
       "published": null,
       "first_seen": "2026-12-01T14:59:04.507521+00:00",
-      "last_seen": "2026-12-04T06:44:21.320848+00:00",
+      "last_seen": "2026-12-04T14:56:36.201282+00:00",
       "score": 39,
       "flags": [
         "+7:fair launch",
@@ -327,7 +374,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5595967.0",
       "published": null,
       "first_seen": "2026-12-01T11:54:46.475423+00:00",
-      "last_seen": "2026-12-03T10:38:49.056132+00:00",
+      "last_seen": "2026-12-04T15:27:53.140438+00:00",
       "score": 25,
       "flags": [
         "+5:mainnet",
@@ -432,7 +479,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600276.0",
       "published": null,
       "first_seen": "2026-11-28T17:46:06.913698+00:00",
-      "last_seen": "2026-12-01T23:42:29.172370+00:00",
+      "last_seen": "2026-12-04T13:23:54.482565+00:00",
       "score": 18,
       "flags": [
         "+9:no premine",
@@ -482,7 +529,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601171.0",
       "published": null,
       "first_seen": "2026-11-28T14:10:16.842468+00:00",
-      "last_seen": "2026-12-04T06:44:12.916440+00:00",
+      "last_seen": "2026-12-04T15:27:37.284505+00:00",
       "score": 30,
       "flags": [
         "+9:no premine",
@@ -569,7 +616,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600998.0",
       "published": null,
       "first_seen": "2026-11-26T12:48:52.345567+00:00",
-      "last_seen": "2026-12-03T02:24:59.091661+00:00",
+      "last_seen": "2026-12-04T15:27:54.358057+00:00",
       "score": 29,
       "flags": [
         "+5:mainnet",
@@ -770,7 +817,7 @@
       "url": "https://bitcointalk.org/index.php?topic=735170.0",
       "published": null,
       "first_seen": "2026-11-23T23:45:17.069703+00:00",
-      "last_seen": "2026-12-04T06:44:17.828609+00:00",
+      "last_seen": "2026-12-04T15:27:44.921716+00:00",
       "score": 27,
       "flags": [
         "+2:launch",
@@ -792,7 +839,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600728.0",
       "published": null,
       "first_seen": "2026-11-23T14:30:50.346695+00:00",
-      "last_seen": "2026-12-04T06:44:28.535273+00:00",
+      "last_seen": "2026-12-04T15:27:59.235234+00:00",
       "score": 39,
       "flags": [
         "+9:no premine",
@@ -924,7 +971,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-20745672886",
       "published": "2026-11-20T09:38:04Z",
       "first_seen": "2026-11-20T09:45:43.792789+00:00",
-      "last_seen": "2026-12-04T06:44:02.154181+00:00",
+      "last_seen": "2026-12-04T15:27:26.694165+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1152,7 +1199,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600221.0",
       "published": null,
       "first_seen": "2026-11-17T21:14:21.350155+00:00",
-      "last_seen": "2026-12-04T06:44:27.487364+00:00",
+      "last_seen": "2026-12-04T15:27:58.061296+00:00",
       "score": 15,
       "flags": [
         "+9:no premine",
@@ -1717,45 +1764,6 @@
         "+2:privacy"
       ],
       "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/btxchain/btx/issues/305\", \"repository_url\": \"https://api.github.com/repos/btxchain/btx\", \"labels_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/comments\", \"events_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/events\", \"html_url\": \"https://github.com/btxchain/btx/issues/305\", \"id\": 6099224954, \"node_id\": \"I_kwDOR8Ja_88AAAABa4rJeg\", \"number\": 305, \"title\": \"One RC block without an exact-replay bit freezes authenticated_chainwork for the rest of the chain\", \"user\": {\"login\": \"repch1c\", \"id\": 116580311, \"node_id\": \"U"
-    },
-    {
-      "source": "github-events",
-      "title": "btxchain/btx: IssueCommentEvent 19402662686",
-      "url": "https://github.com/btxchain/btx#event-19402662686",
-      "published": "2026-11-07T04:37:12Z",
-      "first_seen": "2026-11-07T04:55:56.927738+00:00",
-      "last_seen": "2026-11-07T16:10:17.220412+00:00",
-      "score": 12,
-      "flags": [
-        "+5:mainnet",
-        "+3:compute",
-        "+2:storage",
-        "+2:privacy"
-      ],
-      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/btxchain/btx/issues/305\", \"repository_url\": \"https://api.github.com/repos/btxchain/btx\", \"labels_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/comments\", \"events_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/events\", \"html_url\": \"https://github.com/btxchain/btx/issues/305\", \"id\": 6099224954, \"node_id\": \"I_kwDOR8Ja_88AAAABa4rJeg\", \"number\": 305, \"title\": \"One RC block without an exact-replay bit freezes authenticated_chainwork for the rest of the chain\", \"user\": {\"login\": \"repch1c\", \"id\": 116580311, \"node_id\": \"U"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] Pinch (PINCH) | Ethash PoW | No premine | GPU & CPU solo mining | Escrow",
-      "url": "https://bitcointalk.org/index.php?topic=5598995.0",
-      "published": null,
-      "first_seen": "2026-11-05T22:12:31.969000+00:00",
-      "last_seen": "2026-11-08T12:37:12.319750+00:00",
-      "score": 42,
-      "flags": [
-        "+9:no premine",
-        "+5:mainnet",
-        "+5:genesis",
-        "+4:proof of work",
-        "+2:pow",
-        "+4:gpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+3:compute",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "Pinch (PINCH) An independent Ethash Proof of Work network with native payments, escrow agreements and on-chain reputation. Website | Whitepaper | Mining | Explorer | Downloads What is Pinch? Pinch is its own EVM-compatible blockchain, secured by Ethash Proof of Work. PINCH is the native coin. It is issued only through mining: there was no premine and no genesis allocation. Next to plain transfers, the chain has a built-in escrow contract (PinchDeals) for agreements between two parties, with deadlines, settlements and public ratings. Specifications Algorithm: Ethash (standard Ethereum Ethash, DAG about 1 GB today) Chain ID: 5261646 (0x50494e) Block reward: 50 PINCH, halving every 2,100,000 bl"
     }
   ],
   "announcement_backtraces": [],
@@ -1766,7 +1774,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-04T06:44:47.170883+00:00",
+      "checked": "2026-12-04T15:28:12.858887+00:00",
       "last_state_change": null
     },
     {
@@ -1774,7 +1782,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-04T06:44:39.161883+00:00",
+      "checked": "2026-12-04T15:28:04.849030+00:00",
       "last_state_change": null
     },
     {
@@ -1782,7 +1790,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-04T06:44:43.166780+00:00",
+      "checked": "2026-12-04T15:28:08.853989+00:00",
       "last_state_change": null
     }
   ]
