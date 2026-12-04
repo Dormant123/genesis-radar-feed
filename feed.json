@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-03T10:28:27.415289+00:00",
+  "generated_at": "2026-12-04T07:12:05.453091+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,191 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN][TESTNET] SIWORLD (SIP) | Post-quantum private payments | Native STARK PoW",
+      "url": "https://bitcointalk.org/index.php?topic=5601633.0",
+      "published": null,
+      "first_seen": "2026-12-04T02:06:10.318914+00:00",
+      "last_seen": "2026-12-04T06:44:23.555238+00:00",
+      "score": 35,
+      "flags": [
+        "+9:no premine",
+        "+5:genesis",
+        "+1:testnet",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+4:cpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+2:emission",
+        "+3:compute",
+        "+2:post-quantum",
+        "-5:points"
+      ],
+      "snippet": "SIWORLD A post-quantum private payment network Private by default. Post-quantum by design. Mined on everyday CPUs. Website | Whitepaper | Explorer | Mining | GitHub | X PUBLIC TESTNET GENESIS: DECEMBER 6, 2026 Testnet coins have no value. This is a public test. Run it, mine it, break it, and report what you find. What is SIWORLD? SIWORLD is a proof-of-work payment network built around two problems: transparent ledgers expose everyone's financial history, and elliptic-curve cryptography will not survive large quantum computers. The public ledger conceals who paid whom, how much they paid and in which asset, and when a spent note was received. Every ordinary transfer is shielded by default. SI"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN][DNDR] Dendra | Private, verifiable, decentralized AI | Mainnet live",
+      "url": "https://bitcointalk.org/index.php?topic=5590179.0",
+      "published": null,
+      "first_seen": "2026-12-03T23:00:47.257370+00:00",
+      "last_seen": "2026-12-04T01:36:03.237036+00:00",
+      "score": 37,
+      "flags": [
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:launch",
+        "+1:testnet",
+        "+4:proof-of-work",
+        "+2:miner",
+        "+2:mining",
+        "+5:useful work",
+        "+4:inference",
+        "+3:compute",
+        "+1:decentralized",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "Dendra ($DNDR) Private, verifiable, decentralized AI inference Mainnet live since 1 December 2026, 12:00 UTC What Dendra is Dendra is a sovereign Layer-1 blockchain that pays for useful work: answering AI requests. Instead of burning electricity on hashes, the network's GPUs run open-weight language models and answer real prompts sent by real clients. Every job is escrowed, assigned and settled on chain, and a random share of the answers is re-checked by a jury, so a client does not have to trust the machine that answered. Two problems drive the design. Proof-of-work spends its compute on hashes that are worth nothing else. And AI inference sits in a few clouds that ask to be trusted with bo"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[PRE-ANN] TOSUS: Fair launch chain for the Post-Quantum Era from scratch",
+      "url": "https://bitcointalk.org/index.php?topic=5601714.0",
+      "published": null,
+      "first_seen": "2026-12-03T23:00:46.070064+00:00",
+      "last_seen": "2026-12-04T06:44:22.344822+00:00",
+      "score": 32,
+      "flags": [
+        "+9:no premine",
+        "+7:fair launch",
+        "+7:no presale",
+        "+6:no ico",
+        "+2:launch",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+3:compute",
+        "+2:post-quantum",
+        "+5:pre-ann",
+        "-8:presale",
+        "-7:ico"
+      ],
+      "snippet": "Pre-announcement: Tosus has not launched yet. Follow us on Discord to stay tuned for launch day. The NSA recently advised organizations to move to post-quantum cryptography immediately. Traditional signatures are at risk, and encrypted data is already being collected for future decryption. Tosus is being written from scratch with that future in mind. Why TOSUS is the solution. Post-quantum signatures protect the network against future quantum threats with the Falcon algorithm (FN-DSA-512). Truly fair launch : no premine, no ICO, no dev tax. Everyone starts equal. Hybrid PoW/DPoS : miners and stakers secure the chain together and share rewards 50/50. ParallelBlocks : solved work that misses t"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN][DNDR] Dendra | Verifiable AI inference | Testnet complete, mainnet coming",
+      "url": "https://bitcointalk.org/index.php?topic=5590179.0",
+      "published": null,
+      "first_seen": "2026-12-03T22:29:14.249599+00:00",
+      "last_seen": "2026-12-03T22:29:14.249599+00:00",
+      "score": 36,
+      "flags": [
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:launch",
+        "+1:testnet",
+        "+4:proof-of-work",
+        "+2:miner",
+        "+2:mining",
+        "+5:useful work",
+        "+4:inference",
+        "+3:compute",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "Dendra ($DNDR) Verifiable AI inference, served by the GPUs people already own Mainnet live since 1 December 2026, 12:00 UTC What Dendra is Dendra is a sovereign Layer-1 blockchain that pays for useful work: answering AI requests. Instead of burning electricity on hashes, the network's GPUs run open-weight language models and answer real prompts sent by real clients. Every job is escrowed, assigned and settled on chain, and a random share of the answers is re-checked by a jury, so a client does not have to trust the machine that answered. Two problems drive the design. Proof-of-work spends its compute on hashes that are worth nothing else. And AI inference sits in a few clouds that ask to be "
+    },
+    {
+      "source": "github-events",
+      "title": "Instinctes/nightfall: PullRequestReviewEvent 22185331826",
+      "url": "https://github.com/Instinctes/nightfall#event-22185331826",
+      "published": "2026-12-03T20:52:35Z",
+      "first_seen": "2026-12-03T20:56:21.880413+00:00",
+      "last_seen": "2026-12-04T06:44:06.098224+00:00",
+      "score": 13,
+      "flags": [
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:privacy",
+        "+1:p2p"
+      ],
+      "snippet": "{\"review\": {\"id\": 6178338786, \"node_id\": \"PRR_kwDOT2kZwM8AAAABcEH34g\", \"user\": {\"login\": \"Instinctes\", \"id\": 71932315, \"node_id\": \"MDQ6VXNlcjcxOTMyMzE1\", \"avatar_url\": \"https://avatars.githubusercontent.com/u/71932315?v=4\", \"gravatar_id\": \"\", \"url\": \"https://api.github.com/users/Instinctes\", \"html_url\": \"https://github.com/Instinctes\", \"followers_url\": \"https://api.github.com/users/Instinctes/followers\", \"following_url\": \"https://api.github.com/users/Instinctes/following{/other_user}\", \"gists_url\": \"https://api.github.com/users/Instinctes/gists{/gist_id}\", \"starred_url\": \"https://api.github.com/users/Instinctes/starred{/owner}{/repo}\", \"subscriptions_url\": \"https://api.github.com/users/Insti"
+    },
+    {
+      "source": "github-search",
+      "title": "qubiqoin/qubiqoin",
+      "url": "https://github.com/qubiqoin/qubiqoin",
+      "published": "2026-12-03T17:30:26Z",
+      "first_seen": "2026-12-03T22:28:42.216821+00:00",
+      "last_seen": "2026-12-04T06:12:27.018350+00:00",
+      "score": 23,
+      "flags": [
+        "+9:no premine",
+        "+2:launch",
+        "+4:proof-of-work",
+        "+4:gpu mining",
+        "+2:mining",
+        "+2:post-quantum"
+      ],
+      "snippet": "QUBIQOIN (QBQ): a mineable, transparent post-quantum cryptocurrency with its own network. Every spend requires two NIST-standardized signatures, ML-DSA-87 and SLH-DSA-SHAKE-256s. CPU and GPU mining, no premine. Pre-launch. created 2026-12-03T17:30:26Z updated 2026-12-04T00:22:02Z language Rust topics blockchain cryptocurrency gpu-mining mining ml-dsa post-quantum post-quantum-cryptography proof-of-work quantum-resistant rust slh-dsa utxo"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN][TESTNET] Veylith Alpha - Pure Rust Post-Quantum Privacy L1",
+      "url": "https://bitcointalk.org/index.php?topic=5601559.0",
+      "published": null,
+      "first_seen": "2026-12-03T15:45:46.262460+00:00",
+      "last_seen": "2026-12-04T06:44:18.939743+00:00",
+      "score": 21,
+      "flags": [
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:launch",
+        "+1:testnet",
+        "+2:pow",
+        "+2:emission",
+        "+2:storage",
+        "+2:privacy",
+        "+2:post-quantum",
+        "+1:p2p",
+        "-7:ico",
+        "+4:dated-launch"
+      ],
+      "snippet": "[ANN][TESTNET] Veylith (VYLT) v0.10.0-alpha - Pure Rust Post-Quantum Privacy L1 Alright, I'll say it before you do: yes, another privacy L1 thread on Bitcointalk. Feel free to raise an eyebrow. Here's the honest story. A lot of us watched Discreet (BDIS) fall apart and disappear, and the annoying part wasn't just getting burned - it was that the core idea was actually good. Fast, default-private digital cash that doesn't make exchanges run screaming from compliance. The team quit on it, not the math. So instead of forking some dusty C#/.NET repo or trying to patch someone else's abandoned mess, we opened a blank folder and started writing in pure Rust. No reused Discreet code, no shared bran"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "PRE-ANN] NOVARION ($NVR) | Independent Layer-1 | CPU Mining | Fair Launch",
+      "url": "https://bitcointalk.org/index.php?topic=5601648.0",
+      "published": null,
+      "first_seen": "2026-12-03T11:08:50.244614+00:00",
+      "last_seen": "2026-12-03T18:21:39.063454+00:00",
+      "score": 31,
+      "flags": [
+        "+9:no premine",
+        "+7:fair launch",
+        "+7:no presale",
+        "+5:genesis",
+        "+2:launch",
+        "+2:open source",
+        "+4:proof-of-work",
+        "+4:cpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+5:pre-ann",
+        "-8:presale",
+        "-10:founder allocation"
+      ],
+      "snippet": "We're building a new independent Layer-1 blockchain, bringing cryptocurrency back to its original vision. 🔷 200 billion NVR maximum supply 🔷 RandomX CPU mining 🔷 Proof-of-Work consensus 🔷 Designed for ultra-low transaction fees 🔷 100% public mining distribution 🔷 No presale 🔷 No premine 🔷 Zero founder allocation 🔷 Open source Our planned ecosystem includes Novarion Wallet, Miner, Explorer, Pay, Node, Developer and Trade. We're currently in development and looking for early community members, developers, miners and future node operators. Join our official Telegram: https://t.me/Official_NOVARION Everyone starts at zero. The road to Genesis begins now."
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN] Latens (LTNS) | Shielded payments over I2P and Tor | Mainnet Beta",
       "url": "https://bitcointalk.org/index.php?topic=5601621.0",
       "published": null,
       "first_seen": "2026-12-03T06:00:44.338970+00:00",
-      "last_seen": "2026-12-03T10:07:19.667647+00:00",
+      "last_seen": "2026-12-03T10:38:46.403929+00:00",
       "score": 13,
       "flags": [
         "+5:mainnet",
@@ -33,7 +213,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601603.0",
       "published": null,
       "first_seen": "2026-12-03T03:57:31.150029+00:00",
-      "last_seen": "2026-12-03T10:07:12.498826+00:00",
+      "last_seen": "2026-12-04T06:44:16.585841+00:00",
       "score": 29,
       "flags": [
         "+5:mainnet",
@@ -95,7 +275,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601492.0",
       "published": null,
       "first_seen": "2026-12-01T22:09:33.052850+00:00",
-      "last_seen": "2026-12-03T10:07:16.217305+00:00",
+      "last_seen": "2026-12-04T06:44:15.467875+00:00",
       "score": 35,
       "flags": [
         "+9:no premine",
@@ -122,7 +302,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601453.0",
       "published": null,
       "first_seen": "2026-12-01T14:59:04.507521+00:00",
-      "last_seen": "2026-12-03T10:07:11.362748+00:00",
+      "last_seen": "2026-12-04T06:44:21.320848+00:00",
       "score": 39,
       "flags": [
         "+7:fair launch",
@@ -147,7 +327,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5595967.0",
       "published": null,
       "first_seen": "2026-12-01T11:54:46.475423+00:00",
-      "last_seen": "2026-12-03T10:07:22.397611+00:00",
+      "last_seen": "2026-12-03T10:38:49.056132+00:00",
       "score": 25,
       "flags": [
         "+5:mainnet",
@@ -302,7 +482,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601171.0",
       "published": null,
       "first_seen": "2026-11-28T14:10:16.842468+00:00",
-      "last_seen": "2026-12-01T18:34:00.998464+00:00",
+      "last_seen": "2026-12-04T06:44:12.916440+00:00",
       "score": 30,
       "flags": [
         "+9:no premine",
@@ -590,7 +770,7 @@
       "url": "https://bitcointalk.org/index.php?topic=735170.0",
       "published": null,
       "first_seen": "2026-11-23T23:45:17.069703+00:00",
-      "last_seen": "2026-12-03T10:07:13.799863+00:00",
+      "last_seen": "2026-12-04T06:44:17.828609+00:00",
       "score": 27,
       "flags": [
         "+2:launch",
@@ -612,7 +792,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600728.0",
       "published": null,
       "first_seen": "2026-11-23T14:30:50.346695+00:00",
-      "last_seen": "2026-12-03T10:07:27.414527+00:00",
+      "last_seen": "2026-12-04T06:44:28.535273+00:00",
       "score": 39,
       "flags": [
         "+9:no premine",
@@ -744,7 +924,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-20745672886",
       "published": "2026-11-20T09:38:04Z",
       "first_seen": "2026-11-20T09:45:43.792789+00:00",
-      "last_seen": "2026-12-03T10:07:00.182135+00:00",
+      "last_seen": "2026-12-04T06:44:02.154181+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -893,7 +1073,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600319.0",
       "published": null,
       "first_seen": "2026-11-19T01:25:09.835208+00:00",
-      "last_seen": "2026-12-02T05:23:05.255707+00:00",
+      "last_seen": "2026-12-03T22:29:16.840466+00:00",
       "score": 44,
       "flags": [
         "+9:no premine",
@@ -972,7 +1152,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600221.0",
       "published": null,
       "first_seen": "2026-11-17T21:14:21.350155+00:00",
-      "last_seen": "2026-12-03T10:07:26.359406+00:00",
+      "last_seen": "2026-12-04T06:44:27.487364+00:00",
       "score": 15,
       "flags": [
         "+9:no premine",
@@ -990,7 +1170,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600215.0",
       "published": null,
       "first_seen": "2026-11-17T19:42:57.524754+00:00",
-      "last_seen": "2026-12-03T10:07:17.364806+00:00",
+      "last_seen": "2026-12-03T22:29:17.992876+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -1576,165 +1756,6 @@
         "+3:runnable-artifact"
       ],
       "snippet": "Pinch (PINCH) An independent Ethash Proof of Work network with native payments, escrow agreements and on-chain reputation. Website | Whitepaper | Mining | Explorer | Downloads What is Pinch? Pinch is its own EVM-compatible blockchain, secured by Ethash Proof of Work. PINCH is the native coin. It is issued only through mining: there was no premine and no genesis allocation. Next to plain transfers, the chain has a built-in escrow contract (PinchDeals) for agreements between two parties, with deadlines, settlements and public ratings. Specifications Algorithm: Ethash (standard Ethereum Ethash, DAG about 1 GB today) Chain ID: 5261646 (0x50494e) Block reward: 50 PINCH, halving every 2,100,000 bl"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[PRE-ANN] Opacra (OPCA) | Private, CPU-mined | Mainnet 8 Nov 14:00 UTC",
-      "url": "https://bitcointalk.org/index.php?topic=5598502.0",
-      "published": null,
-      "first_seen": "2026-11-04T08:15:21.799046+00:00",
-      "last_seen": "2026-11-08T11:08:14.543420+00:00",
-      "score": 23,
-      "flags": [
-        "+9:no premine",
-        "+6:no ico",
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:launch",
-        "+1:testnet",
-        "+4:proof-of-work",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+3:compute",
-        "+2:privacy",
-        "+5:pre-ann",
-        "-8:presale",
-        "-10:private sale",
-        "-7:ico",
-        "-5:points",
-        "+4:dated-launch"
-      ],
-      "snippet": "Opacra (OPCA) Private money that settles in minutes, mined fairly by anyone with a computer. opacra.org | Testnet explorer | Source code | X: @opacra_org | Discord Mainnet: Sunday 8 November 2026 at 14:00 UTC That is 09:00 in New York, 14:00 in London, 15:00 in Berlin and 22:00 in Beijing. At that minute the mainnet download goes up on opacra.org and mining opens to everyone at the same time. The mainnet genesis block is made on the morning of launch day and carries a news headline from that morning, and the code refuses any block dated before the announced launch time. Nobody, the project included, can mine a single block early. No premine. No ICO, presale or private sale. No airdrop. Full "
-    },
-    {
-      "source": "github-events",
-      "title": "Instinctes/nightfall: IssueCommentEvent 19075385708",
-      "url": "https://github.com/Instinctes/nightfall#event-19075385708",
-      "published": "2026-11-04T04:24:24Z",
-      "first_seen": "2026-11-04T04:40:25.381872+00:00",
-      "last_seen": "2026-11-13T10:32:10.713598+00:00",
-      "score": 12,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:privacy"
-      ],
-      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/93\", \"repository_url\": \"https://api.github.com/repos/Instinctes/nightfall\", \"labels_url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/93/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/93/comments\", \"events_url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/93/events\", \"html_url\": \"https://github.com/Instinctes/nightfall/pull/93\", \"id\": 6151888797, \"node_id\": \"PR_kwDOT2kZwM8AAAABMKoV4A\", \"number\": 93, \"title\": \"test(network): add read-only 500k upgrade assurance gate\", \"user\": {\"login\": \"nightfall-wizard\", \"id\": 335587678, \"node"
-    },
-    {
-      "source": "github-events",
-      "title": "btxchain/btx: IssueCommentEvent 19051057373",
-      "url": "https://github.com/btxchain/btx#event-19051057373",
-      "published": "2026-11-03T22:29:28Z",
-      "first_seen": "2026-11-03T22:31:27.227554+00:00",
-      "last_seen": "2026-11-04T06:12:01.577984+00:00",
-      "score": 12,
-      "flags": [
-        "+5:mainnet",
-        "+3:compute",
-        "+2:storage",
-        "+2:privacy"
-      ],
-      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/btxchain/btx/issues/305\", \"repository_url\": \"https://api.github.com/repos/btxchain/btx\", \"labels_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/comments\", \"events_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/events\", \"html_url\": \"https://github.com/btxchain/btx/issues/305\", \"id\": 6099224954, \"node_id\": \"I_kwDOR8Ja_88AAAABa4rJeg\", \"number\": 305, \"title\": \"One RC block without an exact-replay bit freezes authenticated_chainwork for the rest of the chain\", \"user\": {\"login\": \"repch1c\", \"id\": 116580311, \"node_id\": \"U"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] VMRX (VargaMesh RX) | RandomX PoW | Independent L1 | Mainnet Live | CPU",
-      "url": "https://bitcointalk.org/index.php?topic=5598765.0",
-      "published": null,
-      "first_seen": "2026-11-03T16:53:32.213264+00:00",
-      "last_seen": "2026-11-12T22:11:52.701735+00:00",
-      "score": 25,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:launch",
-        "+2:open source",
-        "+4:proof of work",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+4:cpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+2:emission",
-        "+2:privacy",
-        "+1:p2p",
-        "-10:founder allocation",
-        "-8:premine",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "https://raw.githubusercontent.com/ati1993de/vmrx-core/main/assets/vmrx-logo.png VMRX  VARGAMESH RX INDEPENDENT RANDOMX PROOF-OF-WORK BLOCKCHAIN MAINNET LIVE | CPU MINING | OPEN SOURCE | WINDOWS & LINUX OFFICIAL WEBSITE | EXPLORER | GITHUB | DOWNLOAD ABOUT VMRX VMRX (VargaMesh RX) is an independent, experimental Layer-1 blockchain based on Monero-derived technology and powered by RandomX Proof of Work. VMRX operates its own mainnet, genesis block, consensus rules, wallet addresses and peer-to-peer network. The network is designed for open participation, CPU mining, independently operated nodes and public verification of blockchain activity. VMRX is NOT VMESH. VMRX uses RandomX, while VargaMe"
-    },
-    {
-      "source": "github-events",
-      "title": "btxchain/btx: IssueCommentEvent 19018948858",
-      "url": "https://github.com/btxchain/btx#event-19018948858",
-      "published": "2026-11-03T16:33:15Z",
-      "first_seen": "2026-11-03T16:53:23.806177+00:00",
-      "last_seen": "2026-11-03T18:56:21.024790+00:00",
-      "score": 12,
-      "flags": [
-        "+5:mainnet",
-        "+3:compute",
-        "+2:storage",
-        "+2:privacy"
-      ],
-      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/btxchain/btx/issues/305\", \"repository_url\": \"https://api.github.com/repos/btxchain/btx\", \"labels_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/comments\", \"events_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/events\", \"html_url\": \"https://github.com/btxchain/btx/issues/305\", \"id\": 6099224954, \"node_id\": \"I_kwDOR8Ja_88AAAABa4rJeg\", \"number\": 305, \"title\": \"One RC block without an exact-replay bit freezes authenticated_chainwork for the rest of the chain\", \"user\": {\"login\": \"repch1c\", \"id\": 116580311, \"node_id\": \"U"
-    },
-    {
-      "source": "github-events",
-      "title": "btxchain/btx: IssueCommentEvent 19032388843",
-      "url": "https://github.com/btxchain/btx#event-19032388843",
-      "published": "2026-11-03T16:11:21Z",
-      "first_seen": "2026-11-03T18:56:20.934750+00:00",
-      "last_seen": "2026-11-04T03:38:55.294108+00:00",
-      "score": 13,
-      "flags": [
-        "+5:mainnet",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+2:privacy"
-      ],
-      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/btxchain/btx/issues/288\", \"repository_url\": \"https://api.github.com/repos/btxchain/btx\", \"labels_url\": \"https://api.github.com/repos/btxchain/btx/issues/288/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/btxchain/btx/issues/288/comments\", \"events_url\": \"https://api.github.com/repos/btxchain/btx/issues/288/events\", \"html_url\": \"https://github.com/btxchain/btx/pull/288\", \"id\": 6088866721, \"node_id\": \"PR_kwDOR8Ja_88AAAABLYhB0w\", \"number\": 288, \"title\": \"net: relay a fast-announced block only after it connects\", \"user\": {\"login\": \"repch1c\", \"id\": 116580311, \"node_id\": \"U_kgDOBvLf1w\", \"avatar_url\": \"https://avatar"
-    },
-    {
-      "source": "github-events",
-      "title": "btxchain/btx: IssueCommentEvent 18989049950",
-      "url": "https://github.com/btxchain/btx#event-18989049950",
-      "published": "2026-11-03T11:06:55Z",
-      "first_seen": "2026-11-03T11:13:44.300340+00:00",
-      "last_seen": "2026-11-03T13:15:50.627049+00:00",
-      "score": 12,
-      "flags": [
-        "+5:mainnet",
-        "+3:compute",
-        "+2:storage",
-        "+2:privacy"
-      ],
-      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/btxchain/btx/issues/305\", \"repository_url\": \"https://api.github.com/repos/btxchain/btx\", \"labels_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/comments\", \"events_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/events\", \"html_url\": \"https://github.com/btxchain/btx/issues/305\", \"id\": 6099224954, \"node_id\": \"I_kwDOR8Ja_88AAAABa4rJeg\", \"number\": 305, \"title\": \"One RC block without an exact-replay bit freezes authenticated_chainwork for the rest of the chain\", \"user\": {\"login\": \"repch1c\", \"id\": 116580311, \"node_id\": \"U"
-    },
-    {
-      "source": "github-events",
-      "title": "Rexemre/blockzero-core: ForkEvent 18861986957",
-      "url": "https://github.com/Rexemre/blockzero-core#event-18861986957",
-      "published": "2026-11-02T07:31:59Z",
-      "first_seen": "2026-11-02T08:02:44.752030+00:00",
-      "last_seen": "2026-12-02T15:07:12.934813+00:00",
-      "score": 39,
-      "flags": [
-        "+9:no premine",
-        "+7:fair launch",
-        "+5:mainnet",
-        "+5:block zero",
-        "+2:launch",
-        "+4:cpu mining",
-        "+2:mining",
-        "+2:privacy",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "{\"action\": \"forked\", \"forkee\": {\"id\": 1442648175, \"node_id\": \"R_kgDOVf0Qbw\", \"name\": \"blockzero-core\", \"full_name\": \"SIUNCT/blockzero-core\", \"private\": false, \"owner\": {\"login\": \"SIUNCT\", \"id\": 205650395, \"node_id\": \"U_kgDODEH52w\", \"avatar_url\": \"https://avatars.githubusercontent.com/u/205650395?v=4\", \"gravatar_id\": \"\", \"url\": \"https://api.github.com/users/SIUNCT\", \"html_url\": \"https://github.com/SIUNCT\", \"followers_url\": \"https://api.github.com/users/SIUNCT/followers\", \"following_url\": \"https://api.github.com/users/SIUNCT/following{/other_user}\", \"gists_url\": \"https://api.github.com/users/SIUNCT/gists{/gist_id}\", \"starred_url\": \"https://api.github.com/users/SIUNCT/starred{/owner}{/repo}\", \""
     }
   ],
   "announcement_backtraces": [],
@@ -1745,7 +1766,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-03T10:07:40.855605+00:00",
+      "checked": "2026-12-04T06:44:47.170883+00:00",
       "last_state_change": null
     },
     {
@@ -1753,7 +1774,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-03T10:07:32.845667+00:00",
+      "checked": "2026-12-04T06:44:39.161883+00:00",
       "last_state_change": null
     },
     {
@@ -1761,7 +1782,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-03T10:07:36.850748+00:00",
+      "checked": "2026-12-04T06:44:43.166780+00:00",
       "last_state_change": null
     }
   ]
