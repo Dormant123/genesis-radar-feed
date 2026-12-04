@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-04T15:53:54.627167+00:00",
+  "generated_at": "2026-12-04T22:48:36.441328+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -14,7 +14,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601754.0",
       "published": null,
       "first_seen": "2026-12-04T14:25:42.167108+00:00",
-      "last_seen": "2026-12-04T15:27:50.748897+00:00",
+      "last_seen": "2026-12-04T22:37:49.489792+00:00",
       "score": 30,
       "flags": [
         "+9:no premine",
@@ -39,7 +39,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601717.0",
       "published": null,
       "first_seen": "2026-12-04T08:16:59.184823+00:00",
-      "last_seen": "2026-12-04T15:27:36.115771+00:00",
+      "last_seen": "2026-12-04T22:37:37.565412+00:00",
       "score": 26,
       "flags": [
         "+5:mainnet",
@@ -62,7 +62,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601633.0",
       "published": null,
       "first_seen": "2026-12-04T02:06:10.318914+00:00",
-      "last_seen": "2026-12-04T15:27:51.887877+00:00",
+      "last_seen": "2026-12-04T22:37:53.262495+00:00",
       "score": 31,
       "flags": [
         "+9:no premine",
@@ -110,7 +110,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601714.0",
       "published": null,
       "first_seen": "2026-12-03T23:00:46.070064+00:00",
-      "last_seen": "2026-12-04T15:27:45.997630+00:00",
+      "last_seen": "2026-12-04T22:37:38.564309+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -158,7 +158,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-22185331826",
       "published": "2026-12-03T20:52:35Z",
       "first_seen": "2026-12-03T20:56:21.880413+00:00",
-      "last_seen": "2026-12-04T15:27:30.934680+00:00",
+      "last_seen": "2026-12-04T22:37:32.307250+00:00",
       "score": 13,
       "flags": [
         "+5:mainnet",
@@ -174,7 +174,7 @@
       "url": "https://github.com/qubiqoin/qubiqoin",
       "published": "2026-12-03T17:30:26Z",
       "first_seen": "2026-12-03T22:28:42.216821+00:00",
-      "last_seen": "2026-12-04T15:27:16.290415+00:00",
+      "last_seen": "2026-12-04T22:06:33.604706+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -192,7 +192,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601559.0",
       "published": null,
       "first_seen": "2026-12-03T15:45:46.262460+00:00",
-      "last_seen": "2026-12-04T15:27:47.169752+00:00",
+      "last_seen": "2026-12-04T16:28:49.743703+00:00",
       "score": 21,
       "flags": [
         "+5:mainnet",
@@ -260,7 +260,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601603.0",
       "published": null,
       "first_seen": "2026-12-03T03:57:31.150029+00:00",
-      "last_seen": "2026-12-04T15:27:42.430367+00:00",
+      "last_seen": "2026-12-04T22:37:47.120009+00:00",
       "score": 29,
       "flags": [
         "+5:mainnet",
@@ -322,7 +322,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601492.0",
       "published": null,
       "first_seen": "2026-12-01T22:09:33.052850+00:00",
-      "last_seen": "2026-12-04T15:27:43.656278+00:00",
+      "last_seen": "2026-12-04T22:37:44.858532+00:00",
       "score": 35,
       "flags": [
         "+9:no premine",
@@ -341,7 +341,7 @@
         "-7:ico",
         "-8:team allocation"
       ],
-      "snippet": "AMAGI ama-gi: the oldest known written word for \"freedom\" AMAGI is peer-to-peer electronic cash where sending money costs nothing. No premine. No founders' coins. No ICO. No team allocation. The genesis block is dated 1 December 2026, 22:00:00 UTC and its output is unspendable. Every coin is mined, under the same rules for everyone. Website: https://amagi.ch Explorer: https://explorer.amagi.ch -- Why -- Fees push small payments off proof-of-work chains, and with them the people who need open money most. AMAGI keeps what works (proof of work, fixed supply, full validation) and removes the mandatory fee. -- How zero fees work without spam -- A free transaction carries a small memory-hard proof"
+      "snippet": "AMAGI ama-gi: the oldest known written word for \"freedom\" AMAGI is peer-to-peer electronic cash where sending money costs nothing. No premine. No founders' coins. No ICO. No team allocation. The genesis block is dated 1 December 2026, 22:00:00 UTC and its output is unspendable. Every coin is mined, under the same rules for everyone. Wallet (Windows / Linux): https://amagi.ch/wallet.html Website: https://amagi.ch Explorer: https://explorer.amagi.ch -- Why -- Fees push small payments off proof-of-work chains, and with them the people who need open money most. AMAGI keeps what works (proof of work, fixed supply, full validation) and removes the mandatory fee. -- How zero fees work without spam "
     },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
@@ -374,7 +374,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5595967.0",
       "published": null,
       "first_seen": "2026-12-01T11:54:46.475423+00:00",
-      "last_seen": "2026-12-04T15:27:53.140438+00:00",
+      "last_seen": "2026-12-04T22:37:54.580609+00:00",
       "score": 25,
       "flags": [
         "+5:mainnet",
@@ -479,7 +479,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600276.0",
       "published": null,
       "first_seen": "2026-11-28T17:46:06.913698+00:00",
-      "last_seen": "2026-12-04T13:23:54.482565+00:00",
+      "last_seen": "2026-12-04T19:33:17.031879+00:00",
       "score": 18,
       "flags": [
         "+9:no premine",
@@ -529,7 +529,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601171.0",
       "published": null,
       "first_seen": "2026-11-28T14:10:16.842468+00:00",
-      "last_seen": "2026-12-04T15:27:37.284505+00:00",
+      "last_seen": "2026-12-04T22:37:40.979327+00:00",
       "score": 30,
       "flags": [
         "+9:no premine",
@@ -616,7 +616,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600998.0",
       "published": null,
       "first_seen": "2026-11-26T12:48:52.345567+00:00",
-      "last_seen": "2026-12-04T15:27:54.358057+00:00",
+      "last_seen": "2026-12-04T22:37:50.736306+00:00",
       "score": 29,
       "flags": [
         "+5:mainnet",
@@ -817,7 +817,7 @@
       "url": "https://bitcointalk.org/index.php?topic=735170.0",
       "published": null,
       "first_seen": "2026-11-23T23:45:17.069703+00:00",
-      "last_seen": "2026-12-04T15:27:44.921716+00:00",
+      "last_seen": "2026-12-04T18:00:44.378246+00:00",
       "score": 27,
       "flags": [
         "+2:launch",
@@ -839,7 +839,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600728.0",
       "published": null,
       "first_seen": "2026-11-23T14:30:50.346695+00:00",
-      "last_seen": "2026-12-04T15:27:59.235234+00:00",
+      "last_seen": "2026-12-04T22:37:59.385388+00:00",
       "score": 39,
       "flags": [
         "+9:no premine",
@@ -971,7 +971,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-20745672886",
       "published": "2026-11-20T09:38:04Z",
       "first_seen": "2026-11-20T09:45:43.792789+00:00",
-      "last_seen": "2026-12-04T15:27:26.694165+00:00",
+      "last_seen": "2026-12-04T22:37:27.625330+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1199,7 +1199,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600221.0",
       "published": null,
       "first_seen": "2026-11-17T21:14:21.350155+00:00",
-      "last_seen": "2026-12-04T15:27:58.061296+00:00",
+      "last_seen": "2026-12-04T22:37:58.378906+00:00",
       "score": 15,
       "flags": [
         "+9:no premine",
@@ -1654,7 +1654,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5598502.0",
       "published": null,
       "first_seen": "2026-11-08T14:39:06.761519+00:00",
-      "last_seen": "2026-11-24T15:36:03.928990+00:00",
+      "last_seen": "2026-12-04T22:37:48.451230+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -1703,7 +1703,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5599218.0",
       "published": null,
       "first_seen": "2026-11-08T11:39:01.077125+00:00",
-      "last_seen": "2026-12-02T00:44:34.359042+00:00",
+      "last_seen": "2026-12-04T22:37:45.987808+00:00",
       "score": 26,
       "flags": [
         "+5:mainnet",
@@ -1774,7 +1774,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-04T15:28:12.858887+00:00",
+      "checked": "2026-12-04T22:38:13.223144+00:00",
       "last_state_change": null
     },
     {
@@ -1782,7 +1782,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-04T15:28:04.849030+00:00",
+      "checked": "2026-12-04T22:38:05.215555+00:00",
       "last_state_change": null
     },
     {
@@ -1790,7 +1790,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-04T15:28:08.853989+00:00",
+      "checked": "2026-12-04T22:38:09.220865+00:00",
       "last_state_change": null
     }
   ]
