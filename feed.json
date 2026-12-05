@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-05T03:52:23.416051+00:00",
+  "generated_at": "2026-12-05T12:39:35.345898+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -14,7 +14,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-05T03:13:12.182919+00:00",
-      "last_seen": "2026-12-05T03:44:04.248183+00:00",
+      "last_seen": "2026-12-05T12:26:14.963292+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -38,7 +38,7 @@
         "-8:developer fee",
         "-8:premine"
       ],
-      "snippet": "When the NSA says it's time, it's time. Q512. On 2 December 2026 the U.S. National Security Agency advised national security system owners, operators and vendors to accelerate the transition to post-quantum cryptography immediately: NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems . That headline is committed in the Q512 genesis block. What Q512 is Q512 is a new, CPU-mineable cryptocurrency from Q512 Developers. This is a fair launch: no premine, no ICO, no presale, no developer fee, no developer reward, no warm-up. Block 1 pays the full 25 Q512 to whoever mines it. Every coin is mined. The chain is built on CNSA 2.0 algorithms. Transactions "
+      "snippet": "When the NSA says it's time, it's time. Q512. On 2 December 2026 the U.S. National Security Agency advised national security system owners, operators and vendors to accelerate the transition to post-quantum cryptography immediately: NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems . That headline is committed in the Q512 genesis block. What Q512 is Q512 is a new, CPU-mineable cryptocurrency from Q512 Developers. This is a fair launch: no premine, no ICO, no presale, no developer fee, no developer reward, no warm-up. Block 1 pays the full 25 Q512 to whoever mines it. Every coin is mined. Block explorer: https://explorer.q512.dev/ The chain is "
     },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
@@ -46,7 +46,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601754.0",
       "published": null,
       "first_seen": "2026-12-04T14:25:42.167108+00:00",
-      "last_seen": "2026-12-05T03:44:11.314559+00:00",
+      "last_seen": "2026-12-05T12:26:24.508453+00:00",
       "score": 30,
       "flags": [
         "+9:no premine",
@@ -71,7 +71,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601717.0",
       "published": null,
       "first_seen": "2026-12-04T08:16:59.184823+00:00",
-      "last_seen": "2026-12-05T03:43:57.053807+00:00",
+      "last_seen": "2026-12-05T12:26:11.363844+00:00",
       "score": 26,
       "flags": [
         "+5:mainnet",
@@ -142,7 +142,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601714.0",
       "published": null,
       "first_seen": "2026-12-03T23:00:46.070064+00:00",
-      "last_seen": "2026-12-05T03:43:59.329750+00:00",
+      "last_seen": "2026-12-05T10:53:35.767422+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -190,7 +190,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-22185331826",
       "published": "2026-12-03T20:52:35Z",
       "first_seen": "2026-12-03T20:56:21.880413+00:00",
-      "last_seen": "2026-12-05T03:43:53.163564+00:00",
+      "last_seen": "2026-12-05T12:26:07.455926+00:00",
       "score": 13,
       "flags": [
         "+5:mainnet",
@@ -206,7 +206,7 @@
       "url": "https://github.com/qubiqoin/qubiqoin",
       "published": "2026-12-03T17:30:26Z",
       "first_seen": "2026-12-03T22:28:42.216821+00:00",
-      "last_seen": "2026-12-05T03:43:34.200978+00:00",
+      "last_seen": "2026-12-05T12:25:51.836947+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -216,7 +216,7 @@
         "+2:mining",
         "+2:post-quantum"
       ],
-      "snippet": "QUBIQOIN (QBQ): a mineable, transparent post-quantum cryptocurrency with its own network. Every spend requires two NIST-standardized signatures, ML-DSA-87 and SLH-DSA-SHAKE-256s. CPU and GPU mining, no premine. Pre-launch. created 2026-12-03T17:30:26Z updated 2026-12-04T12:38:50Z language Rust topics blockchain cryptocurrency gpu-mining mining ml-dsa post-quantum post-quantum-cryptography proof-of-work quantum-resistant rust slh-dsa utxo"
+      "snippet": "QUBIQOIN (QBQ): a mineable, transparent post-quantum cryptocurrency with its own network. Every spend requires two NIST-standardized signatures, ML-DSA-87 and SLH-DSA-SHAKE-256s. CPU and GPU mining, no premine. Pre-launch. created 2026-12-03T17:30:26Z updated 2026-12-05T06:39:57Z language Rust topics blockchain cryptocurrency gpu-mining mining ml-dsa post-quantum post-quantum-cryptography proof-of-work quantum-resistant rust slh-dsa utxo"
     },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
@@ -224,7 +224,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601559.0",
       "published": null,
       "first_seen": "2026-12-03T15:45:46.262460+00:00",
-      "last_seen": "2026-12-05T03:44:05.420016+00:00",
+      "last_seen": "2026-12-05T12:26:18.665200+00:00",
       "score": 21,
       "flags": [
         "+5:mainnet",
@@ -292,12 +292,11 @@
       "url": "https://bitcointalk.org/index.php?topic=5601603.0",
       "published": null,
       "first_seen": "2026-12-03T03:57:31.150029+00:00",
-      "last_seen": "2026-12-05T03:44:06.604800+00:00",
-      "score": 29,
+      "last_seen": "2026-12-05T12:26:19.850043+00:00",
+      "score": 27,
       "flags": [
         "+5:mainnet",
         "+5:genesis",
-        "+2:launch",
         "+1:testnet",
         "+4:proof of work",
         "+4:proof-of-work",
@@ -309,7 +308,7 @@
         "-7:ico",
         "+3:runnable-artifact"
       ],
-      "snippet": "BTC Native2 (BTCN2) V4.1: Wallet, Downloads and Mining Software An independent, experimental Proof-of-Work blockchain combining SHA-256d and RandomX Capacity Tickets. BTC Native2 provides an open-source Core node, Qt wallet and Windows Mining Studio for the BTCN2 network. This announcement covers software downloads, installation, Tor peer connections and validation status. For the CPU/ASIC architecture and ticket search-space model, use the separate mining discussion linked below. Start here  V4.1 maintenance prerelease, 5 December 2026 Download BTCN2 Qt wallet, Mining Studio, Core tools and SHA-256 checksums BTCN2 source code and installation README Documentation and setup guides 5 Decembe"
+      "snippet": "BTC Native2 (BTCN2) V4.1: Wallet, Downloads and Mining Software An independent, experimental Proof-of-Work blockchain combining SHA-256d and RandomX Capacity Tickets. BTC Native2 provides an open-source Core node, Qt wallet and Windows Mining Studio for the BTCN2 network. This announcement covers software downloads, installation, Tor peer connections and validation status. For the CPU/ASIC architecture and ticket search-space model, use the separate mining discussion linked below. Start here  V4.1 maintenance prerelease, 5 December 2026 Download BTCN2 Qt wallet, Mining Studio, Core tools and SHA-256 checksums BTCN2 source code and installation README Documentation and setup guides Latest Ex"
     },
     {
       "source": "bitcointalk:Mining (Altcoins)",
@@ -355,7 +354,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601492.0",
       "published": null,
       "first_seen": "2026-12-01T22:09:33.052850+00:00",
-      "last_seen": "2026-12-05T03:44:07.827159+00:00",
+      "last_seen": "2026-12-05T12:26:21.131448+00:00",
       "score": 35,
       "flags": [
         "+9:no premine",
@@ -649,7 +648,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600998.0",
       "published": null,
       "first_seen": "2026-11-26T12:48:52.345567+00:00",
-      "last_seen": "2026-12-05T03:44:12.496261+00:00",
+      "last_seen": "2026-12-05T12:26:25.734851+00:00",
       "score": 29,
       "flags": [
         "+5:mainnet",
@@ -1004,7 +1003,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-20745672886",
       "published": "2026-11-20T09:38:04Z",
       "first_seen": "2026-11-20T09:45:43.792789+00:00",
-      "last_seen": "2026-12-05T03:43:48.708774+00:00",
+      "last_seen": "2026-12-05T12:26:03.140062+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1232,7 +1231,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600221.0",
       "published": null,
       "first_seen": "2026-11-17T21:14:21.350155+00:00",
-      "last_seen": "2026-12-05T03:44:18.667254+00:00",
+      "last_seen": "2026-12-05T12:26:29.599089+00:00",
       "score": 15,
       "flags": [
         "+9:no premine",
@@ -1510,7 +1509,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5599608.0",
       "published": null,
       "first_seen": "2026-11-12T02:19:18.596520+00:00",
-      "last_seen": "2026-12-02T12:03:00.453699+00:00",
+      "last_seen": "2026-12-05T12:26:13.807793+00:00",
       "score": 17,
       "flags": [
         "+9:no premine",
@@ -1687,7 +1686,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5598502.0",
       "published": null,
       "first_seen": "2026-11-08T14:39:06.761519+00:00",
-      "last_seen": "2026-12-05T03:44:10.095380+00:00",
+      "last_seen": "2026-12-05T12:26:23.481871+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -1736,7 +1735,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5599218.0",
       "published": null,
       "first_seen": "2026-11-08T11:39:01.077125+00:00",
-      "last_seen": "2026-12-05T03:44:08.923270+00:00",
+      "last_seen": "2026-12-05T12:26:22.318797+00:00",
       "score": 26,
       "flags": [
         "+5:mainnet",
@@ -1791,7 +1790,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-05T03:44:31.962997+00:00",
+      "checked": "2026-12-05T12:26:43.121756+00:00",
       "last_state_change": null
     },
     {
@@ -1799,7 +1798,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-05T03:44:23.955437+00:00",
+      "checked": "2026-12-05T12:26:35.112098+00:00",
       "last_state_change": null
     },
     {
@@ -1807,7 +1806,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-05T03:44:27.958165+00:00",
+      "checked": "2026-12-05T12:26:39.117041+00:00",
       "last_state_change": null
     }
   ]
