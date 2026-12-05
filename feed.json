@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-04T22:48:36.441328+00:00",
+  "generated_at": "2026-12-05T03:52:23.416051+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,43 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] Q512 | NINJA LAUNCH | Post-quantum CPU coin | Encrypted cargo | No premine",
+      "url": "https://bitcointalk.org/index.php?topic=5601806.0",
+      "published": null,
+      "first_seen": "2026-12-05T03:13:12.182919+00:00",
+      "last_seen": "2026-12-05T03:44:04.248183+00:00",
+      "score": 23,
+      "flags": [
+        "+9:no premine",
+        "+7:fair launch",
+        "+7:no presale",
+        "+6:no ico",
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:launch",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+2:miner",
+        "+3:block reward",
+        "+3:compute",
+        "+2:storage",
+        "+2:post-quantum",
+        "+1:p2p",
+        "-8:presale",
+        "-7:ico",
+        "-8:dev fee",
+        "-8:developer fee",
+        "-8:premine"
+      ],
+      "snippet": "When the NSA says it's time, it's time. Q512. On 2 December 2026 the U.S. National Security Agency advised national security system owners, operators and vendors to accelerate the transition to post-quantum cryptography immediately: NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems . That headline is committed in the Q512 genesis block. What Q512 is Q512 is a new, CPU-mineable cryptocurrency from Q512 Developers. This is a fair launch: no premine, no ICO, no presale, no developer fee, no developer reward, no warm-up. Block 1 pays the full 25 Q512 to whoever mines it. Every coin is mined. The chain is built on CNSA 2.0 algorithms. Transactions "
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN] TrapCoin (TRAP) | RandomX CPU mining | Fair launch, no premine",
       "url": "https://bitcointalk.org/index.php?topic=5601754.0",
       "published": null,
       "first_seen": "2026-12-04T14:25:42.167108+00:00",
-      "last_seen": "2026-12-04T22:37:49.489792+00:00",
+      "last_seen": "2026-12-05T03:44:11.314559+00:00",
       "score": 30,
       "flags": [
         "+9:no premine",
@@ -39,7 +71,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601717.0",
       "published": null,
       "first_seen": "2026-12-04T08:16:59.184823+00:00",
-      "last_seen": "2026-12-04T22:37:37.565412+00:00",
+      "last_seen": "2026-12-05T03:43:57.053807+00:00",
       "score": 26,
       "flags": [
         "+5:mainnet",
@@ -62,7 +94,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601633.0",
       "published": null,
       "first_seen": "2026-12-04T02:06:10.318914+00:00",
-      "last_seen": "2026-12-04T22:37:53.262495+00:00",
+      "last_seen": "2026-12-05T02:42:58.099649+00:00",
       "score": 31,
       "flags": [
         "+9:no premine",
@@ -110,7 +142,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601714.0",
       "published": null,
       "first_seen": "2026-12-03T23:00:46.070064+00:00",
-      "last_seen": "2026-12-04T22:37:38.564309+00:00",
+      "last_seen": "2026-12-05T03:43:59.329750+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -158,7 +190,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-22185331826",
       "published": "2026-12-03T20:52:35Z",
       "first_seen": "2026-12-03T20:56:21.880413+00:00",
-      "last_seen": "2026-12-04T22:37:32.307250+00:00",
+      "last_seen": "2026-12-05T03:43:53.163564+00:00",
       "score": 13,
       "flags": [
         "+5:mainnet",
@@ -174,7 +206,7 @@
       "url": "https://github.com/qubiqoin/qubiqoin",
       "published": "2026-12-03T17:30:26Z",
       "first_seen": "2026-12-03T22:28:42.216821+00:00",
-      "last_seen": "2026-12-04T22:06:33.604706+00:00",
+      "last_seen": "2026-12-05T03:43:34.200978+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -192,7 +224,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601559.0",
       "published": null,
       "first_seen": "2026-12-03T15:45:46.262460+00:00",
-      "last_seen": "2026-12-04T16:28:49.743703+00:00",
+      "last_seen": "2026-12-05T03:44:05.420016+00:00",
       "score": 21,
       "flags": [
         "+5:mainnet",
@@ -260,7 +292,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601603.0",
       "published": null,
       "first_seen": "2026-12-03T03:57:31.150029+00:00",
-      "last_seen": "2026-12-04T22:37:47.120009+00:00",
+      "last_seen": "2026-12-05T03:44:06.604800+00:00",
       "score": 29,
       "flags": [
         "+5:mainnet",
@@ -273,10 +305,11 @@
         "+2:miner",
         "+2:mining",
         "+2:storage",
-        "-5:points",
+        "+2:privacy",
+        "-7:ico",
         "+3:runnable-artifact"
       ],
-      "snippet": "BTC Native2 (BTCN2) V4.1: Wallet, Downloads and Mining Software An independent, experimental Proof-of-Work blockchain combining SHA-256d and RandomX Capacity Tickets. BTC Native2 provides an open-source Core node, Qt wallet and Windows Mining Studio for the BTCN2 network. This announcement covers software downloads, installation, Tor peer connections and validation status. For the CPU/ASIC architecture and ticket search-space model, use the separate mining discussion linked below. Start here  V4.1 maintenance prerelease, 3 December 2026 Download BTCN2 Qt wallet, Mining Studio, Core tools and SHA-256 checksums BTCN2 source code and installation README Documentation and setup guides Windows b"
+      "snippet": "BTC Native2 (BTCN2) V4.1: Wallet, Downloads and Mining Software An independent, experimental Proof-of-Work blockchain combining SHA-256d and RandomX Capacity Tickets. BTC Native2 provides an open-source Core node, Qt wallet and Windows Mining Studio for the BTCN2 network. This announcement covers software downloads, installation, Tor peer connections and validation status. For the CPU/ASIC architecture and ticket search-space model, use the separate mining discussion linked below. Start here  V4.1 maintenance prerelease, 5 December 2026 Download BTCN2 Qt wallet, Mining Studio, Core tools and SHA-256 checksums BTCN2 source code and installation README Documentation and setup guides 5 Decembe"
     },
     {
       "source": "bitcointalk:Mining (Altcoins)",
@@ -322,7 +355,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601492.0",
       "published": null,
       "first_seen": "2026-12-01T22:09:33.052850+00:00",
-      "last_seen": "2026-12-04T22:37:44.858532+00:00",
+      "last_seen": "2026-12-05T03:44:07.827159+00:00",
       "score": 35,
       "flags": [
         "+9:no premine",
@@ -374,7 +407,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5595967.0",
       "published": null,
       "first_seen": "2026-12-01T11:54:46.475423+00:00",
-      "last_seen": "2026-12-04T22:37:54.580609+00:00",
+      "last_seen": "2026-12-05T02:42:59.337834+00:00",
       "score": 25,
       "flags": [
         "+5:mainnet",
@@ -529,7 +562,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601171.0",
       "published": null,
       "first_seen": "2026-11-28T14:10:16.842468+00:00",
-      "last_seen": "2026-12-04T22:37:40.979327+00:00",
+      "last_seen": "2026-12-04T23:38:39.178368+00:00",
       "score": 30,
       "flags": [
         "+9:no premine",
@@ -616,7 +649,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600998.0",
       "published": null,
       "first_seen": "2026-11-26T12:48:52.345567+00:00",
-      "last_seen": "2026-12-04T22:37:50.736306+00:00",
+      "last_seen": "2026-12-05T03:44:12.496261+00:00",
       "score": 29,
       "flags": [
         "+5:mainnet",
@@ -839,7 +872,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600728.0",
       "published": null,
       "first_seen": "2026-11-23T14:30:50.346695+00:00",
-      "last_seen": "2026-12-04T22:37:59.385388+00:00",
+      "last_seen": "2026-12-05T02:43:04.167526+00:00",
       "score": 39,
       "flags": [
         "+9:no premine",
@@ -971,7 +1004,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-20745672886",
       "published": "2026-11-20T09:38:04Z",
       "first_seen": "2026-11-20T09:45:43.792789+00:00",
-      "last_seen": "2026-12-04T22:37:27.625330+00:00",
+      "last_seen": "2026-12-05T03:43:48.708774+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1199,7 +1232,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600221.0",
       "published": null,
       "first_seen": "2026-11-17T21:14:21.350155+00:00",
-      "last_seen": "2026-12-04T22:37:58.378906+00:00",
+      "last_seen": "2026-12-05T03:44:18.667254+00:00",
       "score": 15,
       "flags": [
         "+9:no premine",
@@ -1654,7 +1687,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5598502.0",
       "published": null,
       "first_seen": "2026-11-08T14:39:06.761519+00:00",
-      "last_seen": "2026-12-04T22:37:48.451230+00:00",
+      "last_seen": "2026-12-05T03:44:10.095380+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -1703,7 +1736,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5599218.0",
       "published": null,
       "first_seen": "2026-11-08T11:39:01.077125+00:00",
-      "last_seen": "2026-12-04T22:37:45.987808+00:00",
+      "last_seen": "2026-12-05T03:44:08.923270+00:00",
       "score": 26,
       "flags": [
         "+5:mainnet",
@@ -1748,22 +1781,6 @@
         "+3:runnable-artifact"
       ],
       "snippet": "Update, 10 November 2026: Ting has its own website now, with the wiki, at ting-project.com . A third-party pool is running, the Discord link has changed, and the network has grown to around 220 GH/s. Ting A general-purpose proof-of-work blockchain with consensus rules that cannot be upgraded, even by its creator. Introduction video (3½ minutes) Website | Start mining | Block explorer | Android wallet | Wiki | Protocol rules | GitHub | Discord What is Ting? I've been working on Ting, a new proof-of-work blockchain that went live on 21 October 2026. The idea is to keep the underlying consensus as small as possible, and freeze it permanently. Consensus handles transaction ordering, proof of wor"
-    },
-    {
-      "source": "github-events",
-      "title": "btxchain/btx: IssueCommentEvent 19402740050",
-      "url": "https://github.com/btxchain/btx#event-19402740050",
-      "published": "2026-11-07T04:39:14Z",
-      "first_seen": "2026-11-07T04:55:56.914523+00:00",
-      "last_seen": "2026-11-07T16:10:17.197050+00:00",
-      "score": 12,
-      "flags": [
-        "+5:mainnet",
-        "+3:compute",
-        "+2:storage",
-        "+2:privacy"
-      ],
-      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/btxchain/btx/issues/305\", \"repository_url\": \"https://api.github.com/repos/btxchain/btx\", \"labels_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/comments\", \"events_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/events\", \"html_url\": \"https://github.com/btxchain/btx/issues/305\", \"id\": 6099224954, \"node_id\": \"I_kwDOR8Ja_88AAAABa4rJeg\", \"number\": 305, \"title\": \"One RC block without an exact-replay bit freezes authenticated_chainwork for the rest of the chain\", \"user\": {\"login\": \"repch1c\", \"id\": 116580311, \"node_id\": \"U"
     }
   ],
   "announcement_backtraces": [],
@@ -1774,7 +1791,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-04T22:38:13.223144+00:00",
+      "checked": "2026-12-05T03:44:31.962997+00:00",
       "last_state_change": null
     },
     {
@@ -1782,7 +1799,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-04T22:38:05.215555+00:00",
+      "checked": "2026-12-05T03:44:23.955437+00:00",
       "last_state_change": null
     },
     {
@@ -1790,7 +1807,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-04T22:38:09.220865+00:00",
+      "checked": "2026-12-05T03:44:27.958165+00:00",
       "last_state_change": null
     }
   ]
