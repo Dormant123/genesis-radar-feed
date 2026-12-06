@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-06T09:36:56.179698+00:00",
+  "generated_at": "2026-12-06T18:10:33.674073+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -14,7 +14,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601919.0",
       "published": null,
       "first_seen": "2026-12-06T08:23:21.890774+00:00",
-      "last_seen": "2026-12-06T09:25:32.767862+00:00",
+      "last_seen": "2026-12-06T17:41:43.469521+00:00",
       "score": 17,
       "flags": [
         "+9:no premine",
@@ -46,7 +46,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601888.0",
       "published": null,
       "first_seen": "2026-12-06T00:11:58.471850+00:00",
-      "last_seen": "2026-12-06T09:25:37.513075+00:00",
+      "last_seen": "2026-12-06T17:41:45.931901+00:00",
       "score": 37,
       "flags": [
         "+9:no premine",
@@ -74,7 +74,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-05T03:13:12.182919+00:00",
-      "last_seen": "2026-12-06T09:25:31.650696+00:00",
+      "last_seen": "2026-12-06T17:41:42.309376+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -106,7 +106,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-29250747163",
       "published": "2026-12-04T21:04:44Z",
       "first_seen": "2026-12-05T21:38:54.365078+00:00",
-      "last_seen": "2026-12-06T09:25:19.346031+00:00",
+      "last_seen": "2026-12-06T17:41:28.767675+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -124,7 +124,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601754.0",
       "published": null,
       "first_seen": "2026-12-04T14:25:42.167108+00:00",
-      "last_seen": "2026-12-06T09:25:43.586047+00:00",
+      "last_seen": "2026-12-06T10:59:42.973850+00:00",
       "score": 30,
       "flags": [
         "+9:no premine",
@@ -149,7 +149,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601717.0",
       "published": null,
       "first_seen": "2026-12-04T08:16:59.184823+00:00",
-      "last_seen": "2026-12-06T09:25:44.708258+00:00",
+      "last_seen": "2026-12-06T09:56:51.517882+00:00",
       "score": 26,
       "flags": [
         "+5:mainnet",
@@ -220,7 +220,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601714.0",
       "published": null,
       "first_seen": "2026-12-03T23:00:46.070064+00:00",
-      "last_seen": "2026-12-06T09:25:45.718972+00:00",
+      "last_seen": "2026-12-06T09:56:52.551378+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -284,7 +284,7 @@
       "url": "https://github.com/qubiqoin/qubiqoin",
       "published": "2026-12-03T17:30:26Z",
       "first_seen": "2026-12-03T22:28:42.216821+00:00",
-      "last_seen": "2026-12-06T09:25:05.079266+00:00",
+      "last_seen": "2026-12-06T17:41:16.088373+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -302,7 +302,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601559.0",
       "published": null,
       "first_seen": "2026-12-03T15:45:46.262460+00:00",
-      "last_seen": "2026-12-06T09:25:36.385980+00:00",
+      "last_seen": "2026-12-06T17:41:48.413366+00:00",
       "score": 21,
       "flags": [
         "+5:mainnet",
@@ -432,7 +432,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601492.0",
       "published": null,
       "first_seen": "2026-12-01T22:09:33.052850+00:00",
-      "last_seen": "2026-12-06T09:25:39.898811+00:00",
+      "last_seen": "2026-12-06T17:42:07.717212+00:00",
       "score": 35,
       "flags": [
         "+9:no premine",
@@ -459,7 +459,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601453.0",
       "published": null,
       "first_seen": "2026-12-01T14:59:04.507521+00:00",
-      "last_seen": "2026-12-06T09:25:33.924518+00:00",
+      "last_seen": "2026-12-06T17:41:39.654372+00:00",
       "score": 39,
       "flags": [
         "+7:fair launch",
@@ -484,7 +484,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5595967.0",
       "published": null,
       "first_seen": "2026-12-01T11:54:46.475423+00:00",
-      "last_seen": "2026-12-05T02:42:59.337834+00:00",
+      "last_seen": "2026-12-06T17:41:41.020258+00:00",
       "score": 25,
       "flags": [
         "+5:mainnet",
@@ -927,7 +927,7 @@
       "url": "https://bitcointalk.org/index.php?topic=735170.0",
       "published": null,
       "first_seen": "2026-11-23T23:45:17.069703+00:00",
-      "last_seen": "2026-12-06T09:25:29.184524+00:00",
+      "last_seen": "2026-12-06T17:41:38.438234+00:00",
       "score": 27,
       "flags": [
         "+2:launch",
@@ -1081,7 +1081,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-20745672886",
       "published": "2026-11-20T09:38:04Z",
       "first_seen": "2026-11-20T09:45:43.792789+00:00",
-      "last_seen": "2026-12-06T09:25:19.352521+00:00",
+      "last_seen": "2026-12-06T17:41:28.774185+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1309,7 +1309,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600221.0",
       "published": null,
       "first_seen": "2026-11-17T21:14:21.350155+00:00",
-      "last_seen": "2026-12-06T09:25:49.427380+00:00",
+      "last_seen": "2026-12-06T17:42:32.378411+00:00",
       "score": 15,
       "flags": [
         "+9:no premine",
@@ -1327,7 +1327,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600215.0",
       "published": null,
       "first_seen": "2026-11-17T19:42:57.524754+00:00",
-      "last_seen": "2026-12-06T09:25:27.871766+00:00",
+      "last_seen": "2026-12-06T17:41:36.985138+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -1797,7 +1797,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-06T09:26:02.803941+00:00",
+      "checked": "2026-12-06T17:42:51.024165+00:00",
       "last_state_change": null
     },
     {
@@ -1805,7 +1805,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-06T09:25:54.793766+00:00",
+      "checked": "2026-12-06T17:42:43.013816+00:00",
       "last_state_change": null
     },
     {
@@ -1813,7 +1813,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-06T09:25:58.798786+00:00",
+      "checked": "2026-12-06T17:42:47.019349+00:00",
       "last_state_change": null
     }
   ]
