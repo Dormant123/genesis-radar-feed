@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-05T20:52:20.882686+00:00",
+  "generated_at": "2026-12-06T01:54:38.642997+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,39 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[PRE-ANN] BTCQ  post-quantum Bitcoin Core fork | Testnet live | No premine.",
+      "url": "https://bitcointalk.org/index.php?topic=5601888.0",
+      "published": null,
+      "first_seen": "2026-12-06T00:11:58.471850+00:00",
+      "last_seen": "2026-12-06T01:44:16.078315+00:00",
+      "score": 37,
+      "flags": [
+        "+9:no premine",
+        "+6:no ico",
+        "+5:mainnet",
+        "+5:genesis",
+        "+5:block 0",
+        "+1:testnet",
+        "+4:proof of work",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+3:compute",
+        "+2:post-quantum",
+        "+1:p2p",
+        "+5:pre-ann",
+        "-7:ico",
+        "-8:dev fee"
+      ],
+      "snippet": "BTCQ  Bitcoin Quantum Proof Bitcoin's rules. Post-quantum signatures from block 0. Built together. Website | Download | Source code | Testnet | Explorer | Faucet | Pool | X: @btcqproof Hi everyone, We've been working on something we think matters, and today we want to open it up: BTCQ, a copy of Bitcoin that is safe against quantum computers from the very first block. The public testnet is live, the wallet works, and you can mine it in one click. Now we need you. Why we built it Bitcoin's signatures (ECDSA and Schnorr) can be broken by a large enough quantum computer. Nobody knows when that day comes, but when it does, every coin whose public key is visible on chain could be stolen. Fixing "
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN] Q512 | NINJA LAUNCH | Post-quantum CPU coin | Encrypted cargo | No premine",
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-05T03:13:12.182919+00:00",
-      "last_seen": "2026-12-05T20:36:54.767583+00:00",
+      "last_seen": "2026-12-06T01:44:17.237054+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -41,12 +69,30 @@
       "snippet": "When the NSA says it's time, it's time. Q512. On 2 December 2026 the U.S. National Security Agency advised national security system owners, operators and vendors to accelerate the transition to post-quantum cryptography immediately: NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems . That headline is committed in the Q512 genesis block. What Q512 is Q512 is a new, CPU-mineable cryptocurrency from Q512 Developers. This is a fair launch: no premine, no ICO, no presale, no developer fee, no developer reward, no warm-up. Block 1 pays the full 25 Q512 to whoever mines it. Every coin is mined. Block explorer: https://explorer.q512.dev/ The chain is "
     },
     {
+      "source": "github-events",
+      "title": "Rexemre/blockzero-core: CreateEvent 29250747163",
+      "url": "https://github.com/Rexemre/blockzero-core#event-29250747163",
+      "published": "2026-12-04T21:04:44Z",
+      "first_seen": "2026-12-05T21:38:54.365078+00:00",
+      "last_seen": "2026-12-06T01:43:59.337246+00:00",
+      "score": 29,
+      "flags": [
+        "+9:no premine",
+        "+7:fair launch",
+        "+5:block zero",
+        "+2:launch",
+        "+4:proof-of-work",
+        "+2:mining"
+      ],
+      "snippet": "{\"ref\": \"seeds/community-fixed-seeds-20261204\", \"ref_type\": \"branch\", \"full_ref\": \"refs/heads/seeds/community-fixed-seeds-20261204\", \"master_branch\": \"main\", \"description\": \"Block Zero (BLOZ): CPU-mineable proof-of-work blockchain on Bitcoin Core v31 + RandomX. Wallet with built-in mining for Windows, Linux, macOS. Fair launch, no premine.\", \"pusher_type\": \"user\"}"
+    },
+    {
       "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN] TrapCoin (TRAP) | RandomX CPU mining | Fair launch, no premine",
       "url": "https://bitcointalk.org/index.php?topic=5601754.0",
       "published": null,
       "first_seen": "2026-12-04T14:25:42.167108+00:00",
-      "last_seen": "2026-12-05T20:36:58.416195+00:00",
+      "last_seen": "2026-12-06T01:44:24.714061+00:00",
       "score": 30,
       "flags": [
         "+9:no premine",
@@ -71,7 +117,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601717.0",
       "published": null,
       "first_seen": "2026-12-04T08:16:59.184823+00:00",
-      "last_seen": "2026-12-05T20:37:00.928113+00:00",
+      "last_seen": "2026-12-06T01:44:27.145600+00:00",
       "score": 26,
       "flags": [
         "+5:mainnet",
@@ -142,7 +188,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601714.0",
       "published": null,
       "first_seen": "2026-12-03T23:00:46.070064+00:00",
-      "last_seen": "2026-12-05T20:37:02.674422+00:00",
+      "last_seen": "2026-12-06T01:44:28.164796+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -206,7 +252,7 @@
       "url": "https://github.com/qubiqoin/qubiqoin",
       "published": "2026-12-03T17:30:26Z",
       "first_seen": "2026-12-03T22:28:42.216821+00:00",
-      "last_seen": "2026-12-05T20:05:51.755674+00:00",
+      "last_seen": "2026-12-06T01:43:47.134752+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -216,7 +262,7 @@
         "+2:mining",
         "+2:post-quantum"
       ],
-      "snippet": "QUBIQOIN (QBQ): a mineable, transparent post-quantum cryptocurrency with its own network. Every spend requires two NIST-standardized signatures, ML-DSA-87 and SLH-DSA-SHAKE-256s. CPU and GPU mining, no premine. Pre-launch. created 2026-12-03T17:30:26Z updated 2026-12-05T06:39:57Z language Rust topics blockchain cryptocurrency gpu-mining mining ml-dsa post-quantum post-quantum-cryptography proof-of-work quantum-resistant rust slh-dsa utxo"
+      "snippet": "QUBIQOIN (QBQ): a mineable, transparent post-quantum cryptocurrency with its own network. Every spend requires two NIST-standardized signatures, ML-DSA-87 and SLH-DSA-SHAKE-256s. CPU and GPU mining, no premine. Pre-launch. created 2026-12-03T17:30:26Z updated 2026-12-05T23:00:14Z language Rust topics blockchain cryptocurrency gpu-mining mining ml-dsa post-quantum post-quantum-cryptography proof-of-work quantum-resistant rust slh-dsa utxo"
     },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
@@ -224,7 +270,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601559.0",
       "published": null,
       "first_seen": "2026-12-03T15:45:46.262460+00:00",
-      "last_seen": "2026-12-05T20:37:07.770463+00:00",
+      "last_seen": "2026-12-05T21:07:51.535070+00:00",
       "score": 21,
       "flags": [
         "+5:mainnet",
@@ -354,7 +400,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601492.0",
       "published": null,
       "first_seen": "2026-12-01T22:09:33.052850+00:00",
-      "last_seen": "2026-12-05T19:35:47.060080+00:00",
+      "last_seen": "2026-12-06T01:44:19.639201+00:00",
       "score": 35,
       "flags": [
         "+9:no premine",
@@ -381,7 +427,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601453.0",
       "published": null,
       "first_seen": "2026-12-01T14:59:04.507521+00:00",
-      "last_seen": "2026-12-05T20:36:57.346000+00:00",
+      "last_seen": "2026-12-06T01:44:23.709502+00:00",
       "score": 39,
       "flags": [
         "+7:fair launch",
@@ -849,7 +895,7 @@
       "url": "https://bitcointalk.org/index.php?topic=735170.0",
       "published": null,
       "first_seen": "2026-11-23T23:45:17.069703+00:00",
-      "last_seen": "2026-12-04T18:00:44.378246+00:00",
+      "last_seen": "2026-12-06T01:44:13.738534+00:00",
       "score": 27,
       "flags": [
         "+2:launch",
@@ -1003,7 +1049,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-20745672886",
       "published": "2026-11-20T09:38:04Z",
       "first_seen": "2026-11-20T09:45:43.792789+00:00",
-      "last_seen": "2026-12-05T20:36:43.626211+00:00",
+      "last_seen": "2026-12-06T01:43:59.341999+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1231,7 +1277,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600221.0",
       "published": null,
       "first_seen": "2026-11-17T21:14:21.350155+00:00",
-      "last_seen": "2026-12-05T20:37:13.051138+00:00",
+      "last_seen": "2026-12-06T01:44:33.130082+00:00",
       "score": 15,
       "flags": [
         "+9:no premine",
@@ -1249,7 +1295,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600215.0",
       "published": null,
       "first_seen": "2026-11-17T19:42:57.524754+00:00",
-      "last_seen": "2026-12-05T20:36:52.212893+00:00",
+      "last_seen": "2026-12-06T01:44:12.378576+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -1509,7 +1555,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5599608.0",
       "published": null,
       "first_seen": "2026-11-12T02:19:18.596520+00:00",
-      "last_seen": "2026-12-05T20:37:03.921031+00:00",
+      "last_seen": "2026-12-06T01:44:29.311931+00:00",
       "score": 17,
       "flags": [
         "+9:no premine",
@@ -1728,58 +1774,6 @@
         "+1:decentralized"
       ],
       "snippet": "SOLIDUM (SLD) Secure, Scalable, and Mobile-First Decentralized Ecosystem [ WEBSITE ] [ DISCORD ] [ X / TWITTER ] [ GITHUB ] [ REDDIT ] [ EXPLORER ] INTRODUCTION Solidum is a next-generation blockchain infrastructure designed for high-performance security and ultimate user accessibility. By focusing on mobile-first integration and community-driven governance, Solidum bridges the gap between complex decentralized protocols and real-world financial utility. OFFICIAL ROADMAP: 2026  2027  2026: THE FOUNDATION  Q1 2026 | Genesis Phase Deployment of the Genesis block and launch of primary seed nodes. Release of Solidum Core v1.0 for Windows, Linux, and macOS. Q2 2026 | Infrastructure Public Bloc"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "NEB roadmap: testnet 2 to mainnet",
-      "url": "https://bitcointalk.org/index.php?topic=5599218.0",
-      "published": null,
-      "first_seen": "2026-11-08T11:39:01.077125+00:00",
-      "last_seen": "2026-12-05T17:33:42.218011+00:00",
-      "score": 26,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:launch",
-        "+1:testnet",
-        "+2:open source",
-        "+2:miner",
-        "+2:mining",
-        "+4:dated-launch",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "NEB roadmap: from testnet 2 to mainnet On NEB, one mining attempt is one training step of a neural network that belongs to the chain. Every node replays that training bit for bit from the genesis, so every weight of the model can be traced to the blocks that moved it. The roadmap below takes those ideas as far as they go. The dates are targets: they move when the measurements say so. Q4 2026: science on the chain, then mainnet Testnet 2 started on November 7. Mining now trains two models on public science data: transit signals from NASA's Kepler mission, sorted into planet candidates and false positives, and retinal OCT scans, sorted into three diseases and normal. Mainnet launches this quar"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] Ting | General-purpose PoW blockchain | CPU/GPU mining | No premine",
-      "url": "https://bitcointalk.org/index.php?topic=5599158.0",
-      "published": null,
-      "first_seen": "2026-11-07T16:40:57.357304+00:00",
-      "last_seen": "2026-11-11T14:58:58.620974+00:00",
-      "score": 53,
-      "flags": [
-        "+9:no premine",
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:launch",
-        "+2:open source",
-        "+4:proof of work",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+4:cpu mining",
-        "+4:gpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+2:emission",
-        "+3:compute",
-        "+2:storage",
-        "+3:no exchange",
-        "-8:premine",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "Update, 10 November 2026: Ting has its own website now, with the wiki, at ting-project.com . A third-party pool is running, the Discord link has changed, and the network has grown to around 220 GH/s. Ting A general-purpose proof-of-work blockchain with consensus rules that cannot be upgraded, even by its creator. Introduction video (3½ minutes) Website | Start mining | Block explorer | Android wallet | Wiki | Protocol rules | GitHub | Discord What is Ting? I've been working on Ting, a new proof-of-work blockchain that went live on 21 October 2026. The idea is to keep the underlying consensus as small as possible, and freeze it permanently. Consensus handles transaction ordering, proof of wor"
     }
   ],
   "announcement_backtraces": [],
@@ -1790,7 +1784,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-05T20:37:26.492085+00:00",
+      "checked": "2026-12-06T01:44:46.620387+00:00",
       "last_state_change": null
     },
     {
@@ -1798,7 +1792,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-05T20:37:18.481164+00:00",
+      "checked": "2026-12-06T01:44:38.609827+00:00",
       "last_state_change": null
     },
     {
@@ -1806,7 +1800,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-05T20:37:22.486962+00:00",
+      "checked": "2026-12-06T01:44:42.615185+00:00",
       "last_state_change": null
     }
   ]
