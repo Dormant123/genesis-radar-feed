@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-06T01:54:38.642997+00:00",
+  "generated_at": "2026-12-06T09:36:56.179698+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,43 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[PRE-ANN] PowMachina (POWM) | CPU + GPU PoW | No premine | Mainnet Dec 21, 2026",
+      "url": "https://bitcointalk.org/index.php?topic=5601919.0",
+      "published": null,
+      "first_seen": "2026-12-06T08:23:21.890774+00:00",
+      "last_seen": "2026-12-06T09:25:32.767862+00:00",
+      "score": 17,
+      "flags": [
+        "+9:no premine",
+        "+7:no presale",
+        "+6:no ico",
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:launch",
+        "+1:testnet",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+2:emission",
+        "+5:pre-ann",
+        "-8:presale",
+        "-7:ico",
+        "-10:founder allocation",
+        "-8:dev fee",
+        "-8:premine",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "CPU + GPU proof-of-work. Two algorithms, each with its own difficulty. Mainnet genesis: December 21, 2026, 09:00 UTC. The testnet is open now. Website | Source (GitHub) | Downloads | Explorer (testnet) | Docs | Discord | X Code: Premine 0 no ICO, no presale, no founder allocation Dev fee 5 % of the block subsidy, blocks 1  2,099,999 (~2 years) then 0 %  the end is written into consensus from genesis Dev fee total 1,045,001 POWM (~1.2 % of the ~84 M halving supply) Transaction fees never touched  they belong to the miner in full Dev fee address one key, generated offline, published in this thread before genesis; changing it takes a hard fork While it runs, the dev fee is the first output o"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[PRE-ANN] BTCQ  post-quantum Bitcoin Core fork | Testnet live | No premine.",
       "url": "https://bitcointalk.org/index.php?topic=5601888.0",
       "published": null,
       "first_seen": "2026-12-06T00:11:58.471850+00:00",
-      "last_seen": "2026-12-06T01:44:16.078315+00:00",
+      "last_seen": "2026-12-06T09:25:37.513075+00:00",
       "score": 37,
       "flags": [
         "+9:no premine",
@@ -42,7 +74,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-05T03:13:12.182919+00:00",
-      "last_seen": "2026-12-06T01:44:17.237054+00:00",
+      "last_seen": "2026-12-06T09:25:31.650696+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -74,7 +106,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-29250747163",
       "published": "2026-12-04T21:04:44Z",
       "first_seen": "2026-12-05T21:38:54.365078+00:00",
-      "last_seen": "2026-12-06T01:43:59.337246+00:00",
+      "last_seen": "2026-12-06T09:25:19.346031+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -92,7 +124,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601754.0",
       "published": null,
       "first_seen": "2026-12-04T14:25:42.167108+00:00",
-      "last_seen": "2026-12-06T01:44:24.714061+00:00",
+      "last_seen": "2026-12-06T09:25:43.586047+00:00",
       "score": 30,
       "flags": [
         "+9:no premine",
@@ -117,7 +149,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601717.0",
       "published": null,
       "first_seen": "2026-12-04T08:16:59.184823+00:00",
-      "last_seen": "2026-12-06T01:44:27.145600+00:00",
+      "last_seen": "2026-12-06T09:25:44.708258+00:00",
       "score": 26,
       "flags": [
         "+5:mainnet",
@@ -188,7 +220,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601714.0",
       "published": null,
       "first_seen": "2026-12-03T23:00:46.070064+00:00",
-      "last_seen": "2026-12-06T01:44:28.164796+00:00",
+      "last_seen": "2026-12-06T09:25:45.718972+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -252,7 +284,7 @@
       "url": "https://github.com/qubiqoin/qubiqoin",
       "published": "2026-12-03T17:30:26Z",
       "first_seen": "2026-12-03T22:28:42.216821+00:00",
-      "last_seen": "2026-12-06T01:43:47.134752+00:00",
+      "last_seen": "2026-12-06T09:25:05.079266+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -270,7 +302,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601559.0",
       "published": null,
       "first_seen": "2026-12-03T15:45:46.262460+00:00",
-      "last_seen": "2026-12-05T21:07:51.535070+00:00",
+      "last_seen": "2026-12-06T09:25:36.385980+00:00",
       "score": 21,
       "flags": [
         "+5:mainnet",
@@ -286,7 +318,7 @@
         "-7:ico",
         "+4:dated-launch"
       ],
-      "snippet": "[ANN][TESTNET] Veylith (VYLT) v0.10.0-alpha - Pure Rust Post-Quantum Privacy L1 Alright, I'll say it before you do: yes, another privacy L1 thread on Bitcointalk. Feel free to raise an eyebrow. Here's the honest story. A lot of us watched Discreet (BDIS) fall apart and disappear, and the annoying part wasn't just getting burned - it was that the core idea was actually good. Fast, default-private digital cash that doesn't make exchanges run screaming from compliance. The team quit on it, not the math. So instead of forking some dusty C#/.NET repo or trying to patch someone else's abandoned mess, we opened a blank folder and started writing in pure Rust. No reused Discreet code, no shared bran"
+      "snippet": "[ANN][TESTNET] Veylith (VYLT) v0.13.0-alpha - Pure Rust Post-Quantum Privacy L1 Alright, I'll say it before you do: yes, another privacy L1 thread on Bitcointalk. Feel free to raise an eyebrow. Here's the honest story. A lot of us watched Discreet (BDIS) fall apart and disappear, and the annoying part wasn't just getting burned - it was that the core idea was actually good. Fast, default-private digital cash that doesn't make exchanges run screaming from compliance. The team quit on it, not the math. So instead of forking some dusty C#/.NET repo or trying to patch someone else's abandoned mess, we opened a blank folder and started writing in pure Rust. No reused Discreet code, no shared bran"
     },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
@@ -400,7 +432,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601492.0",
       "published": null,
       "first_seen": "2026-12-01T22:09:33.052850+00:00",
-      "last_seen": "2026-12-06T01:44:19.639201+00:00",
+      "last_seen": "2026-12-06T09:25:39.898811+00:00",
       "score": 35,
       "flags": [
         "+9:no premine",
@@ -427,7 +459,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601453.0",
       "published": null,
       "first_seen": "2026-12-01T14:59:04.507521+00:00",
-      "last_seen": "2026-12-06T01:44:23.709502+00:00",
+      "last_seen": "2026-12-06T09:25:33.924518+00:00",
       "score": 39,
       "flags": [
         "+7:fair launch",
@@ -895,7 +927,7 @@
       "url": "https://bitcointalk.org/index.php?topic=735170.0",
       "published": null,
       "first_seen": "2026-11-23T23:45:17.069703+00:00",
-      "last_seen": "2026-12-06T01:44:13.738534+00:00",
+      "last_seen": "2026-12-06T09:25:29.184524+00:00",
       "score": 27,
       "flags": [
         "+2:launch",
@@ -1049,7 +1081,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-20745672886",
       "published": "2026-11-20T09:38:04Z",
       "first_seen": "2026-11-20T09:45:43.792789+00:00",
-      "last_seen": "2026-12-06T01:43:59.341999+00:00",
+      "last_seen": "2026-12-06T09:25:19.352521+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1277,7 +1309,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600221.0",
       "published": null,
       "first_seen": "2026-11-17T21:14:21.350155+00:00",
-      "last_seen": "2026-12-06T01:44:33.130082+00:00",
+      "last_seen": "2026-12-06T09:25:49.427380+00:00",
       "score": 15,
       "flags": [
         "+9:no premine",
@@ -1295,7 +1327,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600215.0",
       "published": null,
       "first_seen": "2026-11-17T19:42:57.524754+00:00",
-      "last_seen": "2026-12-06T01:44:12.378576+00:00",
+      "last_seen": "2026-12-06T09:25:27.871766+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -1555,7 +1587,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5599608.0",
       "published": null,
       "first_seen": "2026-11-12T02:19:18.596520+00:00",
-      "last_seen": "2026-12-06T01:44:29.311931+00:00",
+      "last_seen": "2026-12-06T06:51:33.830072+00:00",
       "score": 17,
       "flags": [
         "+9:no premine",
@@ -1755,25 +1787,6 @@
         "+4:dated-launch"
       ],
       "snippet": "Opacra (OPCA) Private money that settles in minutes, mined fairly by anyone with a computer. opacra.org | Explorer | Source code | X: @opacra_org | Discord Mainnet is live: launched Sunday 8 November 2026 at 14:00 UTC Mining opened to everyone at the same minute. The genesis block was made that morning and carries this headline: Code: Opacra genesis | 2026-11-08 | Sao Paulo Grand Prix: Lando Norris and George Russell hoping for more rain in race after wet qualifying Genesis block hash: Code: 64a7ed2d529301d4b355358c159eaa980a7faccf0f336b5359053c1a8245d356 The code refuses any block dated before 14:00 UTC, so nobody, the project included, could mine a single block early. No premine. No ICO, p"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] Solidum (SLD) | SHA256 PoW | Genesis Block Incoming",
-      "url": "https://bitcointalk.org/index.php?topic=5575371.0",
-      "published": null,
-      "first_seen": "2026-11-08T13:38:28.721365+00:00",
-      "last_seen": "2026-11-18T19:47:10.247425+00:00",
-      "score": 19,
-      "flags": [
-        "+5:genesis",
-        "+2:launch",
-        "+4:proof of work",
-        "+2:pow",
-        "+2:mining",
-        "+3:optimization",
-        "+1:decentralized"
-      ],
-      "snippet": "SOLIDUM (SLD) Secure, Scalable, and Mobile-First Decentralized Ecosystem [ WEBSITE ] [ DISCORD ] [ X / TWITTER ] [ GITHUB ] [ REDDIT ] [ EXPLORER ] INTRODUCTION Solidum is a next-generation blockchain infrastructure designed for high-performance security and ultimate user accessibility. By focusing on mobile-first integration and community-driven governance, Solidum bridges the gap between complex decentralized protocols and real-world financial utility. OFFICIAL ROADMAP: 2026  2027  2026: THE FOUNDATION  Q1 2026 | Genesis Phase Deployment of the Genesis block and launch of primary seed nodes. Release of Solidum Core v1.0 for Windows, Linux, and macOS. Q2 2026 | Infrastructure Public Bloc"
     }
   ],
   "announcement_backtraces": [],
@@ -1784,7 +1797,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-06T01:44:46.620387+00:00",
+      "checked": "2026-12-06T09:26:02.803941+00:00",
       "last_state_change": null
     },
     {
@@ -1792,7 +1805,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-06T01:44:38.609827+00:00",
+      "checked": "2026-12-06T09:25:54.793766+00:00",
       "last_state_change": null
     },
     {
@@ -1800,7 +1813,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-06T01:44:42.615185+00:00",
+      "checked": "2026-12-06T09:25:58.798786+00:00",
       "last_state_change": null
     }
   ]
