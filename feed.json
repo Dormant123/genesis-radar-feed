@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-07T07:55:57.146213+00:00",
+  "generated_at": "2026-12-07T21:14:55.917143+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -9,12 +9,53 @@
   },
   "public_findings": [
     {
+      "source": "bitcointalk:Mining (Altcoins)",
+      "title": "[PRE-ANN] BTCQ | Your Bitaxe finds blocks | Post-quantum Bitcoin, SHA-256",
+      "url": "https://bitcointalk.org/index.php?topic=5601896.0",
+      "published": null,
+      "first_seen": "2026-12-07T15:45:00.982878+00:00",
+      "last_seen": "2026-12-07T20:51:16.935166+00:00",
+      "score": 27,
+      "flags": [
+        "+5:mainnet",
+        "+5:block 0",
+        "+1:testnet",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+3:compute",
+        "+2:post-quantum",
+        "+5:pre-ann"
+      ],
+      "snippet": "Every Bitcoin address you have ever spent from has its public key on chain. A big enough quantum computer turns that key back into the private key. Here's a chain where that can't happen, and you can mine it today. Hi miners, Look at what happened this week: Coins from early mining rewards, untouched since 20092010, were reported moving after 15+ years of silence. Binance moved hundreds of thousands of BTC from old cold wallets to fresh addresses whose public keys have never been revealed, and committed $10M to a post-quantum support program. Nobody can break Bitcoin's signatures today. But the biggest custodians in the industry are no longer willing to bet that it stays that way. And hidin"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[BTCN2] v4.2.0  A New Chapter, Not a New Genesis",
+      "url": "https://bitcointalk.org/index.php?topic=5602031.0",
+      "published": null,
+      "first_seen": "2026-12-07T10:34:45.003915+00:00",
+      "last_seen": "2026-12-07T20:51:11.777681+00:00",
+      "score": 24,
+      "flags": [
+        "+5:mainnet",
+        "+5:genesis",
+        "+5:block zero",
+        "+2:launch",
+        "+1:testnet",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining"
+      ],
+      "snippet": "1. Current Network Status BTC Native2 (BTCN2) launched with low mining difficulty. During the early stages of the network, blocks were discovered rapidly, causing the mining difficulty to increase significantly. My node currently reports that the blockchain is stalled at block 18,923. One possible explanation is that substantial hashrate joined the network while difficulty was low and subsequently left after difficulty increased, leaving insufficient mining capacity to maintain the intended block production rate. However, the exact cause and the identities of those who participated in early mining have not been independently verified. BTCN2 currently has no established market price. Therefor"
+    },
+    {
       "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN][TESTNET] Eonproof (EPROOF) - post-quantum proof of work, fair launch",
       "url": "https://bitcointalk.org/index.php?topic=5602010.0",
       "published": null,
       "first_seen": "2026-12-07T04:25:05.334103+00:00",
-      "last_seen": "2026-12-07T07:29:42.646752+00:00",
+      "last_seen": "2026-12-07T20:51:01.103731+00:00",
       "score": 51,
       "flags": [
         "+9:no premine",
@@ -42,7 +83,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601985.0",
       "published": null,
       "first_seen": "2026-12-06T20:13:47.956385+00:00",
-      "last_seen": "2026-12-07T07:29:35.198499+00:00",
+      "last_seen": "2026-12-07T17:47:14.936957+00:00",
       "score": 22,
       "flags": [
         "+9:no premine",
@@ -65,7 +106,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601988.0",
       "published": null,
       "first_seen": "2026-12-06T20:13:46.921398+00:00",
-      "last_seen": "2026-12-07T07:29:45.009297+00:00",
+      "last_seen": "2026-12-07T12:07:06.981138+00:00",
       "score": 22,
       "flags": [
         "+7:fair launch",
@@ -90,7 +131,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601984.0",
       "published": null,
       "first_seen": "2026-12-06T19:43:27.623387+00:00",
-      "last_seen": "2026-12-07T07:29:49.963797+00:00",
+      "last_seen": "2026-12-07T10:03:18.663813+00:00",
       "score": 24,
       "flags": [
         "+5:mainnet",
@@ -143,7 +184,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601888.0",
       "published": null,
       "first_seen": "2026-12-06T00:11:58.471850+00:00",
-      "last_seen": "2026-12-07T07:29:48.915381+00:00",
+      "last_seen": "2026-12-07T20:51:12.944581+00:00",
       "score": 37,
       "flags": [
         "+9:no premine",
@@ -163,7 +204,7 @@
         "-7:ico",
         "-8:dev fee"
       ],
-      "snippet": "BTCQ  Bitcoin Quantum Proof Bitcoin's rules. Post-quantum signatures from block 0. Built together. Website | Download | Source code | Testnet | Explorer | Faucet | Pool | X: @btcqproof Hi everyone, We've been working on something we think matters, and today we want to open it up: BTCQ, a copy of Bitcoin that is safe against quantum computers from the very first block. The public testnet is live, the wallet works, and you can mine it in one click. Now we need you. Why we built it Bitcoin's signatures (ECDSA and Schnorr) can be broken by a large enough quantum computer. Nobody knows when that day comes, but when it does, every coin whose public key is visible on chain could be stolen. Fixing "
+      "snippet": "BTCQ  Bitcoin Quantum Proof Bitcoin's rules. Post-quantum signatures from block 0. Built together. Website | Download | Source code | Testnet | Explorer | Faucet | Pool | Discord | X: @btcqproof Hi everyone, We've been working on something we think matters, and today we want to open it up: BTCQ, a copy of Bitcoin that is safe against quantum computers from the very first block. The public testnet is live, the wallet works, and you can mine it in one click. Now we need you. Why we built it Bitcoin's signatures (ECDSA and Schnorr) can be broken by a large enough quantum computer. Nobody knows when that day comes, but when it does, every coin whose public key is visible on chain could be stole"
     },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
@@ -171,7 +212,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-05T03:13:12.182919+00:00",
-      "last_seen": "2026-12-06T23:16:38.902371+00:00",
+      "last_seen": "2026-12-07T20:51:09.219751+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -203,7 +244,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-29250747163",
       "published": "2026-12-04T21:04:44Z",
       "first_seen": "2026-12-05T21:38:54.365078+00:00",
-      "last_seen": "2026-12-07T07:29:26.632578+00:00",
+      "last_seen": "2026-12-07T20:50:46.466789+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -246,7 +287,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601717.0",
       "published": null,
       "first_seen": "2026-12-04T08:16:59.184823+00:00",
-      "last_seen": "2026-12-07T07:29:37.897035+00:00",
+      "last_seen": "2026-12-07T20:51:02.342874+00:00",
       "score": 26,
       "flags": [
         "+5:mainnet",
@@ -381,7 +422,7 @@
       "url": "https://github.com/qubiqoin/qubiqoin",
       "published": "2026-12-03T17:30:26Z",
       "first_seen": "2026-12-03T22:28:42.216821+00:00",
-      "last_seen": "2026-12-07T06:58:55.855545+00:00",
+      "last_seen": "2026-12-07T20:50:35.871047+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -399,7 +440,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601559.0",
       "published": null,
       "first_seen": "2026-12-03T15:45:46.262460+00:00",
-      "last_seen": "2026-12-07T07:29:41.612369+00:00",
+      "last_seen": "2026-12-07T13:39:32.359676+00:00",
       "score": 25,
       "flags": [
         "+5:mainnet",
@@ -533,7 +574,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601492.0",
       "published": null,
       "first_seen": "2026-12-01T22:09:33.052850+00:00",
-      "last_seen": "2026-12-06T18:12:27.799644+00:00",
+      "last_seen": "2026-12-07T20:51:04.858701+00:00",
       "score": 35,
       "flags": [
         "+9:no premine",
@@ -585,7 +626,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5595967.0",
       "published": null,
       "first_seen": "2026-12-01T11:54:46.475423+00:00",
-      "last_seen": "2026-12-07T07:29:36.620639+00:00",
+      "last_seen": "2026-12-07T20:50:56.201924+00:00",
       "score": 25,
       "flags": [
         "+5:mainnet",
@@ -690,7 +731,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600276.0",
       "published": null,
       "first_seen": "2026-11-28T17:46:06.913698+00:00",
-      "last_seen": "2026-12-07T07:29:39.034441+00:00",
+      "last_seen": "2026-12-07T20:51:03.563131+00:00",
       "score": 18,
       "flags": [
         "+9:no premine",
@@ -1028,7 +1069,7 @@
       "url": "https://bitcointalk.org/index.php?topic=735170.0",
       "published": null,
       "first_seen": "2026-11-23T23:45:17.069703+00:00",
-      "last_seen": "2026-12-07T07:29:40.455666+00:00",
+      "last_seen": "2026-12-07T20:51:06.367058+00:00",
       "score": 27,
       "flags": [
         "+2:launch",
@@ -1095,7 +1136,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600629.0",
       "published": null,
       "first_seen": "2026-11-22T10:54:44.002337+00:00",
-      "last_seen": "2026-12-01T03:41:59.092841+00:00",
+      "last_seen": "2026-12-07T20:50:58.755639+00:00",
       "score": 28,
       "flags": [
         "+5:genesis",
@@ -1182,7 +1223,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-20745672886",
       "published": "2026-11-20T09:38:04Z",
       "first_seen": "2026-11-20T09:45:43.792789+00:00",
-      "last_seen": "2026-12-07T07:29:26.639875+00:00",
+      "last_seen": "2026-12-07T20:50:46.473257+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1410,7 +1451,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600221.0",
       "published": null,
       "first_seen": "2026-11-17T21:14:21.350155+00:00",
-      "last_seen": "2026-12-07T07:29:56.373294+00:00",
+      "last_seen": "2026-12-07T20:51:17.987029+00:00",
       "score": 15,
       "flags": [
         "+9:no premine",
@@ -1428,7 +1469,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600215.0",
       "published": null,
       "first_seen": "2026-11-17T19:42:57.524754+00:00",
-      "last_seen": "2026-12-07T06:28:05.715590+00:00",
+      "last_seen": "2026-12-07T18:48:32.748608+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -1573,7 +1614,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5599947.0",
       "published": null,
       "first_seen": "2026-11-15T15:18:41.651045+00:00",
-      "last_seen": "2026-11-26T20:03:34.237809+00:00",
+      "last_seen": "2026-12-07T20:51:10.533689+00:00",
       "score": 23,
       "flags": [
         "+5:mainnet",
@@ -1761,53 +1802,6 @@
         "+2:privacy"
       ],
       "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/btxchain/btx/issues/272\", \"repository_url\": \"https://api.github.com/repos/btxchain/btx\", \"labels_url\": \"https://api.github.com/repos/btxchain/btx/issues/272/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/btxchain/btx/issues/272/comments\", \"events_url\": \"https://api.github.com/repos/btxchain/btx/issues/272/events\", \"html_url\": \"https://github.com/btxchain/btx/pull/272\", \"id\": 6025238009, \"node_id\": \"PR_kwDOR8Ja_88AAAABKlf9Nw\", \"number\": 272, \"title\": \"swarm: check the unshield velocity cap only on blocks with a shielded bundle (a sync from genesis stops at 126,978)\", \"user\": {\"login\": \"Jpp-matata\", \"id\": 31616"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] [XDAG] Community Driven - First Mineable DAG | CPU Mining",
-      "url": "https://bitcointalk.org/index.php?topic=2552368.0",
-      "published": null,
-      "first_seen": "2026-11-10T09:46:04.363853+00:00",
-      "last_seen": "2026-11-11T02:07:25.613688+00:00",
-      "score": 32,
-      "flags": [
-        "+9:no premine",
-        "+6:no ico",
-        "+2:launch",
-        "+4:proof of work",
-        "+4:cpu mining",
-        "+4:gpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "-7:ico",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "Overview \"THE FIRST MINEABLE DAG BASED COIN\" DAG works differently than the blockchain. Where the blockchain requires Proof of Work from miners on each transaction the DAG gets around this by getting rid of the block entirely. Instead, DAG transactions are linked from one to another, meaning one transaction confirms the next and so on. These links are where the term DAG comes from, just like blocks getting hashed are where the blockchain receives its name. MAX SUPPLY 1.412 Billion Block Explorer MINING & DISTRIBUTION CPU/GPU mining, no ICO, no pre-mine Block Reward: 164 Informative Presentation About XDAG List of Mining Pools XDAG How-To Download PC Cross Platform XDAG GUI Wallet Download An"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] Chipcoin (CHC) | Mainnet Live | PoW, Post-Quantum Signatures & Node Reward",
-      "url": "https://bitcointalk.org/index.php?topic=5599411.0",
-      "published": null,
-      "first_seen": "2026-11-10T09:46:03.037709+00:00",
-      "last_seen": "2026-11-30T17:57:29.769865+00:00",
-      "score": 22,
-      "flags": [
-        "+5:mainnet",
-        "+1:testnet",
-        "+2:open source",
-        "+4:proof of work",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+2:miner",
-        "+2:mining",
-        "+3:compute",
-        "+2:post-quantum",
-        "-8:developer fee",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "Why Chipcoin? Hi everyone, I'm Claudio, founder of Chipcoin. Our mainnet is live, and I'd like to introduce the project to miners, node operators, and developers interested in getting involved. What drew many of us to Bitcoin was the possibility of downloading software, running a node, and participating directly in an independent network. Chipcoin builds on that spirit with its own combination of features: PC-friendly Proof-of-Work mining, post-quantum transaction signatures, and native rewards for eligible verified nodes. POST-QUANTUM SIGNATURES Chipcoin uses ML-DSA-44 post-quantum signatures to address the threat that future quantum computers could pose to conventional signature schemes. T"
     }
   ],
   "announcement_backtraces": [],
@@ -1818,7 +1812,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-07T07:30:12.902892+00:00",
+      "checked": "2026-12-07T20:51:38.431026+00:00",
       "last_state_change": null
     },
     {
@@ -1826,7 +1820,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-07T07:30:04.893030+00:00",
+      "checked": "2026-12-07T20:51:30.424395+00:00",
       "last_state_change": null
     },
     {
@@ -1834,7 +1828,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-07T07:30:08.897949+00:00",
+      "checked": "2026-12-07T20:51:34.429754+00:00",
       "last_state_change": null
     }
   ]
