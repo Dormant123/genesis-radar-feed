@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-06T18:10:33.674073+00:00",
+  "generated_at": "2026-12-07T00:08:48.627139+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,80 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] GRAO (Grão) | Fair launch, no premine | Mineable token on Base",
+      "url": "https://bitcointalk.org/index.php?topic=5601985.0",
+      "published": null,
+      "first_seen": "2026-12-06T20:13:47.956385+00:00",
+      "last_seen": "2026-12-06T23:47:27.349319+00:00",
+      "score": 22,
+      "flags": [
+        "+9:no premine",
+        "+7:fair launch",
+        "+6:no ico",
+        "+2:launch",
+        "+4:proof of work",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+2:emission",
+        "-7:ico",
+        "-8:team allocation"
+      ],
+      "snippet": "GRAO (Grão) A mineable token on Base. Fair launch. No premine. No ICO. Website | Mine | Live view | Block explorer | Transparency | Basescan What is it GRAO is an experimental ERC-20 token on Base that can only be created by mining. Supply started at zero on 6 December 2026 (00:00 UTC-3). There was no premine, no sale and no team allocation. One block per minute. Everyone who mines during that minute splits the reward in proportion to their work. If nobody mines in a minute, there is no block. The block reward depends only on the block number, so nothing is lost or burned while the chain \"sleeps\". Proof of work: sha256(challenge[32] || address[20] || nonce[8]) with a minimum number of leadin"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN][KRSS] Korsis | Post-Quantum PoW | 0% Premine | BTC #979,988 Fair Launch",
+      "url": "https://bitcointalk.org/index.php?topic=5601988.0",
+      "published": null,
+      "first_seen": "2026-12-06T20:13:46.921398+00:00",
+      "last_seen": "2026-12-06T23:47:29.562415+00:00",
+      "score": 22,
+      "flags": [
+        "+7:fair launch",
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:launch",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:mining",
+        "+3:compute",
+        "+2:storage",
+        "+2:post-quantum",
+        "-7:ico",
+        "-8:premine",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "Korsis ( KRSS ) is an independent, open-source post-quantum Proof-of-Work Layer-1 blockchain written in Rust. This post opens the 7-day public review and preparation window ahead of mainnet genesis. Fair-Launch Parameters Supply: 21,000,000 KRSS hard cap Premine / Dev Tax / ICO: 0% Genesis Anchor: Bitcoin Block #979,988 (+1,008 BTC blocks from #978,980, estimated ~December 13, 2026) Software Release: v1.0.1 (commit 1dab75d8e7dbd12b7d54af4eedbf2b3b2782b0c4 ) No genesis block exists yet. The mainnet genesis hash cannot be computed until Bitcoin Block #979,988 is mined, preventing any secret pre-mining before launch. Technical Overview Post-Quantum Primitives: NIST FIPS 203 (ML-KEM-768), FIPS 2"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN][RIC] Riecoin Reborn - Riecoin Core 2612 & rieMiner 2612 (CPU mining)",
+      "url": "https://bitcointalk.org/index.php?topic=5601984.0",
+      "published": null,
+      "first_seen": "2026-12-06T19:43:27.623387+00:00",
+      "last_seen": "2026-12-06T23:47:30.612779+00:00",
+      "score": 24,
+      "flags": [
+        "+5:mainnet",
+        "+1:testnet",
+        "+4:proof of work",
+        "+4:cpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+2:post-quantum",
+        "+1:p2p",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "Riecoin Reborn  community maintenance of Riecoin Core and rieMiner Riecoin Core 2612 (Bitcoin Core 32.1 base) and rieMiner 2612  test builds available Hello everyone, I would like to help bring the Riecoin project back to life. I tried to reach Pttn, the developer who maintained Riecoin Core and rieMiner over the last years, but could not get in contact through any channel. Because the software should not fall behind, I started publishing updates from a new GitHub repository. If Pttn returns, all of this work is open and can be merged back. Nothing changes for the network. There is no fork and no rule change. The chain, the addresses (ric1 ), wallets, pools and exchanges keep working exact"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[PRE-ANN] PowMachina (POWM) | CPU + GPU PoW | No premine | Mainnet Dec 21, 2026",
       "url": "https://bitcointalk.org/index.php?topic=5601919.0",
       "published": null,
       "first_seen": "2026-12-06T08:23:21.890774+00:00",
-      "last_seen": "2026-12-06T17:41:43.469521+00:00",
+      "last_seen": "2026-12-06T21:45:17.526916+00:00",
       "score": 17,
       "flags": [
         "+9:no premine",
@@ -46,7 +115,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601888.0",
       "published": null,
       "first_seen": "2026-12-06T00:11:58.471850+00:00",
-      "last_seen": "2026-12-06T17:41:45.931901+00:00",
+      "last_seen": "2026-12-06T23:47:28.545844+00:00",
       "score": 37,
       "flags": [
         "+9:no premine",
@@ -74,7 +143,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-05T03:13:12.182919+00:00",
-      "last_seen": "2026-12-06T17:41:42.309376+00:00",
+      "last_seen": "2026-12-06T23:16:38.902371+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -106,7 +175,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-29250747163",
       "published": "2026-12-04T21:04:44Z",
       "first_seen": "2026-12-05T21:38:54.365078+00:00",
-      "last_seen": "2026-12-06T17:41:28.767675+00:00",
+      "last_seen": "2026-12-06T23:47:13.742598+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -149,7 +218,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601717.0",
       "published": null,
       "first_seen": "2026-12-04T08:16:59.184823+00:00",
-      "last_seen": "2026-12-06T09:56:51.517882+00:00",
+      "last_seen": "2026-12-06T23:47:31.833635+00:00",
       "score": 26,
       "flags": [
         "+5:mainnet",
@@ -284,7 +353,7 @@
       "url": "https://github.com/qubiqoin/qubiqoin",
       "published": "2026-12-03T17:30:26Z",
       "first_seen": "2026-12-03T22:28:42.216821+00:00",
-      "last_seen": "2026-12-06T17:41:16.088373+00:00",
+      "last_seen": "2026-12-06T23:47:03.257923+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -294,7 +363,7 @@
         "+2:mining",
         "+2:post-quantum"
       ],
-      "snippet": "QUBIQOIN (QBQ): a mineable, transparent post-quantum cryptocurrency with its own network. Every spend requires two NIST-standardized signatures, ML-DSA-87 and SLH-DSA-SHAKE-256s. CPU and GPU mining, no premine. Pre-launch. created 2026-12-03T17:30:26Z updated 2026-12-05T23:00:14Z language Rust topics blockchain cryptocurrency gpu-mining mining ml-dsa post-quantum post-quantum-cryptography proof-of-work quantum-resistant rust slh-dsa utxo"
+      "snippet": "QUBIQOIN (QBQ): a mineable, transparent post-quantum cryptocurrency with its own network. Every spend requires two NIST-standardized signatures, ML-DSA-87 and SLH-DSA-SHAKE-256s. CPU and GPU mining, no premine. Pre-launch. created 2026-12-03T17:30:26Z updated 2026-12-06T18:03:54Z language Rust topics blockchain cryptocurrency gpu-mining mining ml-dsa post-quantum post-quantum-cryptography proof-of-work quantum-resistant rust slh-dsa utxo"
     },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
@@ -302,7 +371,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601559.0",
       "published": null,
       "first_seen": "2026-12-03T15:45:46.262460+00:00",
-      "last_seen": "2026-12-06T17:41:48.413366+00:00",
+      "last_seen": "2026-12-06T19:13:23.871027+00:00",
       "score": 21,
       "flags": [
         "+5:mainnet",
@@ -432,7 +501,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601492.0",
       "published": null,
       "first_seen": "2026-12-01T22:09:33.052850+00:00",
-      "last_seen": "2026-12-06T17:42:07.717212+00:00",
+      "last_seen": "2026-12-06T18:12:27.799644+00:00",
       "score": 35,
       "flags": [
         "+9:no premine",
@@ -459,7 +528,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601453.0",
       "published": null,
       "first_seen": "2026-12-01T14:59:04.507521+00:00",
-      "last_seen": "2026-12-06T17:41:39.654372+00:00",
+      "last_seen": "2026-12-06T23:47:35.620801+00:00",
       "score": 39,
       "flags": [
         "+7:fair launch",
@@ -484,7 +553,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5595967.0",
       "published": null,
       "first_seen": "2026-12-01T11:54:46.475423+00:00",
-      "last_seen": "2026-12-06T17:41:41.020258+00:00",
+      "last_seen": "2026-12-06T23:47:37.180367+00:00",
       "score": 25,
       "flags": [
         "+5:mainnet",
@@ -589,7 +658,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600276.0",
       "published": null,
       "first_seen": "2026-11-28T17:46:06.913698+00:00",
-      "last_seen": "2026-12-04T19:33:17.031879+00:00",
+      "last_seen": "2026-12-06T23:47:22.260244+00:00",
       "score": 18,
       "flags": [
         "+9:no premine",
@@ -927,7 +996,7 @@
       "url": "https://bitcointalk.org/index.php?topic=735170.0",
       "published": null,
       "first_seen": "2026-11-23T23:45:17.069703+00:00",
-      "last_seen": "2026-12-06T17:41:38.438234+00:00",
+      "last_seen": "2026-12-06T23:47:24.970082+00:00",
       "score": 27,
       "flags": [
         "+2:launch",
@@ -1081,7 +1150,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-20745672886",
       "published": "2026-11-20T09:38:04Z",
       "first_seen": "2026-11-20T09:45:43.792789+00:00",
-      "last_seen": "2026-12-06T17:41:28.774185+00:00",
+      "last_seen": "2026-12-06T23:47:13.750551+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1309,7 +1378,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600221.0",
       "published": null,
       "first_seen": "2026-11-17T21:14:21.350155+00:00",
-      "last_seen": "2026-12-06T17:42:32.378411+00:00",
+      "last_seen": "2026-12-06T23:47:41.058909+00:00",
       "score": 15,
       "flags": [
         "+9:no premine",
@@ -1327,7 +1396,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600215.0",
       "published": null,
       "first_seen": "2026-11-17T19:42:57.524754+00:00",
-      "last_seen": "2026-12-06T17:41:36.985138+00:00",
+      "last_seen": "2026-12-06T23:47:23.480713+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -1723,70 +1792,6 @@
         "+2:privacy"
       ],
       "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/btxchain/btx/issues/272\", \"repository_url\": \"https://api.github.com/repos/btxchain/btx\", \"labels_url\": \"https://api.github.com/repos/btxchain/btx/issues/272/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/btxchain/btx/issues/272/comments\", \"events_url\": \"https://api.github.com/repos/btxchain/btx/issues/272/events\", \"html_url\": \"https://github.com/btxchain/btx/pull/272\", \"id\": 6025238009, \"node_id\": \"PR_kwDOR8Ja_88AAAABKlf9Nw\", \"number\": 272, \"title\": \"swarm: check the unshield velocity cap only on blocks with a shielded bundle (a sync from genesis stops at 126,978)\", \"user\": {\"login\": \"Jpp-matata\", \"id\": 31616"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] Torvyon (tBit) | Post-Quantum Layer 1 | UTXO | Live Mainnet | Explorer & SDK",
-      "url": "https://bitcointalk.org/index.php?topic=5599346.0",
-      "published": null,
-      "first_seen": "2026-11-09T18:49:54.554826+00:00",
-      "last_seen": "2026-11-10T19:59:36.990822+00:00",
-      "score": 17,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+1:testnet",
-        "+2:mining",
-        "+2:emission",
-        "+2:post-quantum"
-      ],
-      "snippet": "Torvyon is an independent Layer 1 blockchain focused on post-quantum security, a UTXO ledger, and programmable conditional transactions. tBit (ₜBit) is the native asset of the Torvyon network. Torvyon is not affiliated with Bitcoin. PROJECT LINKS Website: https://torvyon.tech/ Explorer: https://explorer.torvyon.tech/ Whitepaper: https://bit.torvyon.tech/whitepaper.pdf Documentation / supply and vesting: https://bit.torvyon.tech/book.html Live supply API: https://api.torvyon.tech/api/supply Testnet: https://testnet.torvyon.tech/ Wallet: https://wallet.torvyon.tech/ CURRENT STATUS  Mainnet is live and advancing.  The public explorer and supply API are operational.  A public testnet is avail"
-    },
-    {
-      "source": "github-events",
-      "title": "btxchain/btx: IssueCommentEvent 19492153127",
-      "url": "https://github.com/btxchain/btx#event-19492153127",
-      "published": "2026-11-08T18:32:25Z",
-      "first_seen": "2026-11-08T18:45:12.767810+00:00",
-      "last_seen": "2026-11-09T02:58:10.452241+00:00",
-      "score": 12,
-      "flags": [
-        "+5:mainnet",
-        "+3:compute",
-        "+2:storage",
-        "+2:privacy"
-      ],
-      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/btxchain/btx/issues/305\", \"repository_url\": \"https://api.github.com/repos/btxchain/btx\", \"labels_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/comments\", \"events_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/events\", \"html_url\": \"https://github.com/btxchain/btx/issues/305\", \"id\": 6099224954, \"node_id\": \"I_kwDOR8Ja_88AAAABa4rJeg\", \"number\": 305, \"title\": \"One RC block without an exact-replay bit freezes authenticated_chainwork for the rest of the chain\", \"user\": {\"login\": \"repch1c\", \"id\": 116580311, \"node_id\": \"U"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] Opacra (OPCA) | Private, CPU-mined | Mainnet live since 8 Nov",
-      "url": "https://bitcointalk.org/index.php?topic=5598502.0",
-      "published": null,
-      "first_seen": "2026-11-08T14:39:06.761519+00:00",
-      "last_seen": "2026-12-05T13:58:34.898171+00:00",
-      "score": 19,
-      "flags": [
-        "+9:no premine",
-        "+6:no ico",
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:launch",
-        "+1:testnet",
-        "+4:proof-of-work",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+3:compute",
-        "+2:privacy",
-        "+1:p2p",
-        "-8:presale",
-        "-10:private sale",
-        "-7:ico",
-        "-5:points",
-        "+4:dated-launch"
-      ],
-      "snippet": "Opacra (OPCA) Private money that settles in minutes, mined fairly by anyone with a computer. opacra.org | Explorer | Source code | X: @opacra_org | Discord Mainnet is live: launched Sunday 8 November 2026 at 14:00 UTC Mining opened to everyone at the same minute. The genesis block was made that morning and carries this headline: Code: Opacra genesis | 2026-11-08 | Sao Paulo Grand Prix: Lando Norris and George Russell hoping for more rain in race after wet qualifying Genesis block hash: Code: 64a7ed2d529301d4b355358c159eaa980a7faccf0f336b5359053c1a8245d356 The code refuses any block dated before 14:00 UTC, so nobody, the project included, could mine a single block early. No premine. No ICO, p"
     }
   ],
   "announcement_backtraces": [],
@@ -1797,7 +1802,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-06T17:42:51.024165+00:00",
+      "checked": "2026-12-06T23:47:54.540315+00:00",
       "last_state_change": null
     },
     {
@@ -1805,7 +1810,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-06T17:42:43.013816+00:00",
+      "checked": "2026-12-06T23:47:46.529242+00:00",
       "last_state_change": null
     },
     {
@@ -1813,7 +1818,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-06T17:42:47.019349+00:00",
+      "checked": "2026-12-06T23:47:50.535303+00:00",
       "last_state_change": null
     }
   ]
