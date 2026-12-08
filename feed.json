@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-08T07:05:52.453084+00:00",
+  "generated_at": "2026-12-08T19:26:08.736028+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -9,12 +9,95 @@
   },
   "public_findings": [
     {
+      "source": "github-search",
+      "title": "vidichain/vidi",
+      "url": "https://github.com/vidichain/vidi",
+      "published": "2026-12-08T13:43:09Z",
+      "first_seen": "2026-12-08T15:21:30.138876+00:00",
+      "last_seen": "2026-12-08T18:27:18.476254+00:00",
+      "score": 16,
+      "flags": [
+        "+2:launch",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:mining",
+        "+4:inference",
+        "+2:post-quantum"
+      ],
+      "snippet": "VIDI - Mine on the level. AI work, human vidi. Fair-launch PoW where mining is real LLM inference, verified bit-for-bit. created 2026-12-08T13:43:09Z updated 2026-12-08T14:02:00Z language None topics blockchain fair-launch llm ml-dsa post-quantum proof-of-work rust"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN][TESTNET][PoW] AveraChain  Mine Alongside Bitcoin | Genesis Miners Wanted",
+      "url": "https://bitcointalk.org/index.php?topic=5602144.0",
+      "published": null,
+      "first_seen": "2026-12-08T11:46:08.833092+00:00",
+      "last_seen": "2026-12-08T18:28:00.864529+00:00",
+      "score": 40,
+      "flags": [
+        "+9:no premine",
+        "+6:no ico",
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:launch",
+        "+1:testnet",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+2:emission",
+        "+2:storage",
+        "+1:decentralized",
+        "-7:ico"
+      ],
+      "snippet": "# AveraChain  One Chain. Everything Native. **What if you could mine a new blockchain without giving up your Bitcoin mining operations?** Hello, BitcoinTalk community! Over the past several months, I have been designing and developing AveraChain, a new independent blockchain built from scratch with an ambitious vision: to become the decentralized infrastructure for the next generation of blockchain builders. AveraChain is not a Bitcoin fork, another memecoin, or a token running on an existing blockchain. It is an independent Layer 1 protocol designed to bring an entire blockchain infrastructure into a single ecosystem. The Core is currently running in a local environment, undergoing securit"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] Filopow | GPU Mineable | Fair Launch | Smartnode Support",
+      "url": "https://bitcointalk.org/index.php?topic=5587690.0",
+      "published": null,
+      "first_seen": "2026-12-08T09:11:03.903993+00:00",
+      "last_seen": "2026-12-08T17:26:00.982636+00:00",
+      "score": 18,
+      "flags": [
+        "+7:fair launch",
+        "+5:genesis",
+        "+2:launch",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "-8:dev fee",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "FILOPOW ($FPOW) Fair-launch KawPoW PoW coin with Dash-class smartnodes Genesis: 07 July 2026, 13:00 UTC Part of the FILO ecosystem . GPU-mined KawPoW , Dash-class smartnodes with ChainLocks (51%-attack immune) and InstantSend . Time-locked fair launch  nobody can mine before genesis, every coin comes from block 1. ⏱ Fair launch The chain is time-locked. Download the wallet, prep your rig or smartnode, and everyone starts together at 13:00 UTC on 07 July 2026. 📊 Key facts Ticker: FPOW Algorithm: KawPoW (GPU, ASIC-resistant) Block time: 60 seconds Block reward: 5 FPOW Halving: ~4 years Max supply: 21,000,000 Address prefix: F Smartnode collateral: 5,000 FPOW (locked, not spent) 💰 Reward split"
+    },
+    {
+      "source": "github-events",
+      "title": "btxchain/btx: IssueCommentEvent 22659101247",
+      "url": "https://github.com/btxchain/btx#event-22659101247",
+      "published": "2026-12-08T08:49:56Z",
+      "first_seen": "2026-12-08T09:10:39.920872+00:00",
+      "last_seen": "2026-12-08T11:14:51.203986+00:00",
+      "score": 13,
+      "flags": [
+        "+5:mainnet",
+        "+2:miner",
+        "+2:mining",
+        "+2:privacy",
+        "+2:otc"
+      ],
+      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/btxchain/btx/issues/1165\", \"repository_url\": \"https://api.github.com/repos/btxchain/btx\", \"labels_url\": \"https://api.github.com/repos/btxchain/btx/issues/1165/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/btxchain/btx/issues/1165/comments\", \"events_url\": \"https://api.github.com/repos/btxchain/btx/issues/1165/events\", \"html_url\": \"https://github.com/btxchain/btx/pull/1165\", \"id\": 6817570315, \"node_id\": \"PR_kwDOR8Ja_88AAAABUdN4xg\", \"number\": 1165, \"title\": \"doc: fix the build guides and two contrib READMEs that no longer match the code\", \"user\": {\"login\": \"Jpp-matata\", \"id\": 316162885, \"node_id\": \"U_kgDOEthDRQ"
+    },
+    {
       "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN] Latens (LTNS) | Private payments with Halo2 zero-knowledge proofs | Mainnet Beta (unaudited)",
       "url": "https://bitcointalk.org/index.php?topic=5602090.0",
       "published": null,
       "first_seen": "2026-12-07T22:24:24.334334+00:00",
-      "last_seen": "2026-12-08T06:36:27.717050+00:00",
+      "last_seen": "2026-12-08T18:57:43.696969+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -29,7 +112,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5451885.0",
       "published": null,
       "first_seen": "2026-12-07T22:24:12.288358+00:00",
-      "last_seen": "2026-12-08T06:36:33.771058+00:00",
+      "last_seen": "2026-12-08T18:57:55.457810+00:00",
       "score": 33,
       "flags": [
         "+9:no premine",
@@ -57,7 +140,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601896.0",
       "published": null,
       "first_seen": "2026-12-07T15:45:00.982878+00:00",
-      "last_seen": "2026-12-08T06:36:46.365003+00:00",
+      "last_seen": "2026-12-08T18:58:10.522008+00:00",
       "score": 27,
       "flags": [
         "+5:mainnet",
@@ -78,7 +161,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602031.0",
       "published": null,
       "first_seen": "2026-12-07T10:34:45.003915+00:00",
-      "last_seen": "2026-12-08T06:36:28.952736+00:00",
+      "last_seen": "2026-12-08T18:57:56.748002+00:00",
       "score": 24,
       "flags": [
         "+5:mainnet",
@@ -98,7 +181,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602010.0",
       "published": null,
       "first_seen": "2026-12-07T04:25:05.334103+00:00",
-      "last_seen": "2026-12-08T06:36:29.987668+00:00",
+      "last_seen": "2026-12-08T18:57:44.862103+00:00",
       "score": 51,
       "flags": [
         "+9:no premine",
@@ -195,7 +278,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601919.0",
       "published": null,
       "first_seen": "2026-12-06T08:23:21.890774+00:00",
-      "last_seen": "2026-12-06T21:45:17.526916+00:00",
+      "last_seen": "2026-12-08T18:58:04.440255+00:00",
       "score": 17,
       "flags": [
         "+9:no premine",
@@ -227,7 +310,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601888.0",
       "published": null,
       "first_seen": "2026-12-06T00:11:58.471850+00:00",
-      "last_seen": "2026-12-07T21:22:33.600816+00:00",
+      "last_seen": "2026-12-08T18:57:42.660053+00:00",
       "score": 37,
       "flags": [
         "+9:no premine",
@@ -255,7 +338,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-05T03:13:12.182919+00:00",
-      "last_seen": "2026-12-08T04:33:00.184386+00:00",
+      "last_seen": "2026-12-08T18:58:05.701865+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -287,7 +370,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-29250747163",
       "published": "2026-12-04T21:04:44Z",
       "first_seen": "2026-12-05T21:38:54.365078+00:00",
-      "last_seen": "2026-12-08T06:36:17.645636+00:00",
+      "last_seen": "2026-12-08T18:57:33.565582+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -305,7 +388,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601754.0",
       "published": null,
       "first_seen": "2026-12-04T14:25:42.167108+00:00",
-      "last_seen": "2026-12-06T10:59:42.973850+00:00",
+      "last_seen": "2026-12-08T18:58:07.953001+00:00",
       "score": 30,
       "flags": [
         "+9:no premine",
@@ -330,7 +413,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601717.0",
       "published": null,
       "first_seen": "2026-12-04T08:16:59.184823+00:00",
-      "last_seen": "2026-12-08T06:36:38.653550+00:00",
+      "last_seen": "2026-12-08T14:51:27.627089+00:00",
       "score": 26,
       "flags": [
         "+5:mainnet",
@@ -465,7 +548,7 @@
       "url": "https://github.com/qubiqoin/qubiqoin",
       "published": "2026-12-03T17:30:26Z",
       "first_seen": "2026-12-03T22:28:42.216821+00:00",
-      "last_seen": "2026-12-08T06:36:02.201030+00:00",
+      "last_seen": "2026-12-08T18:57:22.697682+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -483,7 +566,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601559.0",
       "published": null,
       "first_seen": "2026-12-03T15:45:46.262460+00:00",
-      "last_seen": "2026-12-07T13:39:32.359676+00:00",
+      "last_seen": "2026-12-08T13:49:17.105327+00:00",
       "score": 25,
       "flags": [
         "+5:mainnet",
@@ -617,7 +700,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601492.0",
       "published": null,
       "first_seen": "2026-12-01T22:09:33.052850+00:00",
-      "last_seen": "2026-12-08T06:36:41.207974+00:00",
+      "last_seen": "2026-12-08T18:58:03.237704+00:00",
       "score": 35,
       "flags": [
         "+9:no premine",
@@ -669,7 +752,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5595967.0",
       "published": null,
       "first_seen": "2026-12-01T11:54:46.475423+00:00",
-      "last_seen": "2026-12-08T06:36:26.696695+00:00",
+      "last_seen": "2026-12-08T18:57:48.287261+00:00",
       "score": 25,
       "flags": [
         "+5:mainnet",
@@ -774,7 +857,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600276.0",
       "published": null,
       "first_seen": "2026-11-28T17:46:06.913698+00:00",
-      "last_seen": "2026-12-08T06:36:39.965762+00:00",
+      "last_seen": "2026-12-08T11:15:12.229261+00:00",
       "score": 18,
       "flags": [
         "+9:no premine",
@@ -1179,7 +1262,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600629.0",
       "published": null,
       "first_seen": "2026-11-22T10:54:44.002337+00:00",
-      "last_seen": "2026-12-08T06:36:36.196053+00:00",
+      "last_seen": "2026-12-08T18:58:00.419687+00:00",
       "score": 28,
       "flags": [
         "+5:genesis",
@@ -1266,7 +1349,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-20745672886",
       "published": "2026-11-20T09:38:04Z",
       "first_seen": "2026-11-20T09:45:43.792789+00:00",
-      "last_seen": "2026-12-08T06:36:17.654612+00:00",
+      "last_seen": "2026-12-08T18:57:33.571799+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1415,7 +1498,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600319.0",
       "published": null,
       "first_seen": "2026-11-19T01:25:09.835208+00:00",
-      "last_seen": "2026-12-08T06:36:31.212177+00:00",
+      "last_seen": "2026-12-08T18:57:52.202468+00:00",
       "score": 44,
       "flags": [
         "+9:no premine",
@@ -1494,7 +1577,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600221.0",
       "published": null,
       "first_seen": "2026-11-17T21:14:21.350155+00:00",
-      "last_seen": "2026-12-08T06:36:47.430261+00:00",
+      "last_seen": "2026-12-08T18:58:11.567684+00:00",
       "score": 15,
       "flags": [
         "+9:no premine",
@@ -1727,91 +1810,6 @@
         "+3:runnable-artifact"
       ],
       "snippet": "Bitcoin Coin Series (Half / Quarter / Dime / Nickel / Cent) CPU-mined Bitcoin forks | no premine | mainnet live since 2026-11-06 Bitcoin Coin Series is an experimental, unofficial set of five Bitcoin Core forks. It is not affiliated with Bitcoin, Bitcoin Core or any Bitcoin organization. Why Bitcoin's supply is fixed at 21 million. As its value grows, one coin moves further away from everyday amounts: a cup of coffee is 0.000034 BTC. Sub-units like satoshis are one answer. This project tests a different one: five separate coins with different unit sizes (1/2, 1/4, 1/10, 1/20 and 1/100 of a bitcoin, like US coins). All five start at the same moment under the same rules, are mined together on "
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] KawaidCoin (KWD) Mainnet  210M Cap, PoW, CPU Miner & Faucet",
-      "url": "https://bitcointalk.org/index.php?topic=5599140.0",
-      "published": null,
-      "first_seen": "2026-11-12T12:28:15.856062+00:00",
-      "last_seen": "2026-11-17T07:54:15.110022+00:00",
-      "score": 21,
-      "flags": [
-        "+5:mainnet",
-        "+4:permissionless",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+1:p2p",
-        "-5:points",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "KawaidCoin (KWD) Mainnet is Officially Live! KawaidCoin is an open-source, permissionless SHA-256 Proof-of-Work cryptocurrency designed with a hard-coded, Bitcoin-inspired monetary policy and autonomous difficulty retargeting. Network Specifications:  Ticker: KWD  Consensus: SHA-256 Proof-of-Work  Total Supply Cap: 210,000,000.00 KWD (Hard-coded ceiling)  Block Target: 60 seconds  Initial Block Reward: 50.0 KWD  Halving Interval: Every 2,100,000 blocks (~4 years)  Difficulty Retargeting: Every 1,440 blocks (~24 hours)  Cryptography: SECP256k1 ECDSA signatures Official Network Endpoints:  Live Block Explorer & Faucet: https://kawaidcoin.xyz/explorer  Web Wallet & P2P Transfers: http"
-    },
-    {
-      "source": "github-events",
-      "title": "btxchain/btx: IssueCommentEvent 19878538810",
-      "url": "https://github.com/btxchain/btx#event-19878538810",
-      "published": "2026-11-12T09:15:35Z",
-      "first_seen": "2026-11-12T09:25:52.527611+00:00",
-      "last_seen": "2026-11-12T10:27:15.285927+00:00",
-      "score": 12,
-      "flags": [
-        "+5:mainnet",
-        "+3:compute",
-        "+2:storage",
-        "+2:privacy"
-      ],
-      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/btxchain/btx/issues/305\", \"repository_url\": \"https://api.github.com/repos/btxchain/btx\", \"labels_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/comments\", \"events_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/events\", \"html_url\": \"https://github.com/btxchain/btx/issues/305\", \"id\": 6099224954, \"node_id\": \"I_kwDOR8Ja_88AAAABa4rJeg\", \"number\": 305, \"title\": \"One RC block without an exact-replay bit freezes authenticated_chainwork for the rest of the chain\", \"user\": {\"login\": \"repch1c\", \"id\": 116580311, \"node_id\": \"U"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN][NORTH] TrueNorth | CPU-mined Bitcoin Core fork | RandomX | No premine",
-      "url": "https://bitcointalk.org/index.php?topic=5599608.0",
-      "published": null,
-      "first_seen": "2026-11-12T02:19:18.596520+00:00",
-      "last_seen": "2026-12-06T06:51:33.830072+00:00",
-      "score": 17,
-      "flags": [
-        "+9:no premine",
-        "+7:no presale",
-        "+5:mainnet",
-        "+5:genesis",
-        "+1:testnet",
-        "+4:proof of work",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+2:emission",
-        "+2:post-quantum",
-        "+1:p2p",
-        "-8:presale",
-        "-7:ico",
-        "-10:founder allocation",
-        "-8:dev fee",
-        "+4:dated-launch",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "TrueNorth (NORTH) A Canadian coin you mine with a CPU No premine · No presale · No founder allocation · No protocol dev fee Mainnet live since 2026-10-12 00:00 UTC What it is TrueNorth is a fork of Bitcoin Core with its own proof of work, RandomNorth. That's RandomX with a custom salt and a seed key that changes every 2048 blocks, and it's built so ordinary CPUs can mine it. Otherwise it works similar to Bitcoin, with the same wallet and RPC tools. New addresses start with north1z . They're P2QRH, so an output only holds a hash and unspent coins aren't exposed to a future quantum attacker. Signatures are Schnorr for now and post-quantum schemes can come later by soft fork. Supply gets to abo"
-    },
-    {
-      "source": "github-events",
-      "title": "pearl-research-labs/pearl: PullRequestReviewCommentEvent 19855075728",
-      "url": "https://github.com/pearl-research-labs/pearl#event-19855075728",
-      "published": "2026-11-11T13:16:03Z",
-      "first_seen": "2026-11-12T03:50:41.196448+00:00",
-      "last_seen": "2026-11-12T14:31:58.460172+00:00",
-      "score": 15,
-      "flags": [
-        "+4:proof of work",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+3:optimization",
-        "+2:privacy"
-      ],
-      "snippet": "{\"action\": \"created\", \"comment\": {\"url\": \"https://api.github.com/repos/pearl-research-labs/pearl/pulls/comments/4538334505\", \"pull_request_review_id\": 5859315337, \"id\": 4538334505, \"node_id\": \"PRRC_kwDOSGtMDc8AAAABDoF9KQ\", \"diff_hunk\": \"@@ -224,8 +236,9 @@ pub(crate) fn proof_of_work<\\n }\\n None\\n })\\n- .map(F::from_canonical_u64)\\n- .expect(\\\"Proof of work failed. This is highly unlikely!\\\");\\n+ }\\n+ .map(F::from_canonical_u64)\\n+ .expect(\\\"Proof-of-work nonce space exhausted\\\");\", \"path\": \"plonky2/plonky2/src/fri/prover.rs\", \"commit_id\": \"56705df9ff7b58cea348da61139cee34cf4f9a24\", \"original_commit_id\": \"56705df9ff7b58cea348da61139cee34cf4f9a24\", \"user\": {\"login\": \"o-k-d\", \"id\": 191916550, "
     }
   ],
   "announcement_backtraces": [],
@@ -1822,7 +1820,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-08T06:37:02.458400+00:00",
+      "checked": "2026-12-08T18:58:31.472186+00:00",
       "last_state_change": null
     },
     {
@@ -1830,7 +1828,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-08T06:36:54.448218+00:00",
+      "checked": "2026-12-08T18:58:23.462387+00:00",
       "last_state_change": null
     },
     {
@@ -1838,7 +1836,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-08T06:36:58.453446+00:00",
+      "checked": "2026-12-08T18:58:27.467437+00:00",
       "last_state_change": null
     }
   ]
