@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-08T19:26:08.736028+00:00",
+  "generated_at": "2026-12-09T04:12:06.481936+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -9,12 +9,39 @@
   },
   "public_findings": [
     {
+      "source": "bitcointalk:Mining (Altcoins)",
+      "title": "[ANN][TESTNET][PoW] AveraChain  Mine Alongside Bitcoin | Genesis Miners Wanted",
+      "url": "https://bitcointalk.org/index.php?topic=5602198.0",
+      "published": null,
+      "first_seen": "2026-12-09T03:39:33.683283+00:00",
+      "last_seen": "2026-12-09T04:10:49.220578+00:00",
+      "score": 40,
+      "flags": [
+        "+9:no premine",
+        "+6:no ico",
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:launch",
+        "+1:testnet",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+2:emission",
+        "+2:storage",
+        "+1:decentralized",
+        "-7:ico"
+      ],
+      "snippet": "# AveraChain  One Chain. Everything Native. **What if you could mine a new blockchain without giving up your Bitcoin mining operations?** Hello, BitcoinTalk community! Over the past several months, I have been designing and developing AveraChain, a new independent blockchain built from scratch with an ambitious vision: to become the decentralized infrastructure for the next generation of blockchain builders. AveraChain is not a Bitcoin fork, another memecoin, or a token running on an existing blockchain. It is an independent Layer 1 protocol designed to bring an entire blockchain infrastructure into a single ecosystem. The Core is currently running in a local environment, undergoing securit"
+    },
+    {
       "source": "github-search",
       "title": "vidichain/vidi",
       "url": "https://github.com/vidichain/vidi",
       "published": "2026-12-08T13:43:09Z",
       "first_seen": "2026-12-08T15:21:30.138876+00:00",
-      "last_seen": "2026-12-08T18:27:18.476254+00:00",
+      "last_seen": "2026-12-09T04:10:09.695229+00:00",
       "score": 16,
       "flags": [
         "+2:launch",
@@ -97,7 +124,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602090.0",
       "published": null,
       "first_seen": "2026-12-07T22:24:24.334334+00:00",
-      "last_seen": "2026-12-08T18:57:43.696969+00:00",
+      "last_seen": "2026-12-09T04:10:36.772606+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -112,7 +139,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5451885.0",
       "published": null,
       "first_seen": "2026-12-07T22:24:12.288358+00:00",
-      "last_seen": "2026-12-08T18:57:55.457810+00:00",
+      "last_seen": "2026-12-09T04:10:39.221896+00:00",
       "score": 33,
       "flags": [
         "+9:no premine",
@@ -140,7 +167,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601896.0",
       "published": null,
       "first_seen": "2026-12-07T15:45:00.982878+00:00",
-      "last_seen": "2026-12-08T18:58:10.522008+00:00",
+      "last_seen": "2026-12-09T04:10:50.261722+00:00",
       "score": 27,
       "flags": [
         "+5:mainnet",
@@ -161,7 +188,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602031.0",
       "published": null,
       "first_seen": "2026-12-07T10:34:45.003915+00:00",
-      "last_seen": "2026-12-08T18:57:56.748002+00:00",
+      "last_seen": "2026-12-09T04:10:40.495920+00:00",
       "score": 24,
       "flags": [
         "+5:mainnet",
@@ -181,7 +208,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602010.0",
       "published": null,
       "first_seen": "2026-12-07T04:25:05.334103+00:00",
-      "last_seen": "2026-12-08T18:57:44.862103+00:00",
+      "last_seen": "2026-12-09T04:10:35.740189+00:00",
       "score": 51,
       "flags": [
         "+9:no premine",
@@ -278,7 +305,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601919.0",
       "published": null,
       "first_seen": "2026-12-06T08:23:21.890774+00:00",
-      "last_seen": "2026-12-08T18:58:04.440255+00:00",
+      "last_seen": "2026-12-08T22:01:46.528884+00:00",
       "score": 17,
       "flags": [
         "+9:no premine",
@@ -310,7 +337,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601888.0",
       "published": null,
       "first_seen": "2026-12-06T00:11:58.471850+00:00",
-      "last_seen": "2026-12-08T18:57:42.660053+00:00",
+      "last_seen": "2026-12-09T04:10:31.984437+00:00",
       "score": 37,
       "flags": [
         "+9:no premine",
@@ -330,7 +357,7 @@
         "-7:ico",
         "-8:dev fee"
       ],
-      "snippet": "BTCQ  Bitcoin Quantum Proof Bitcoin's rules. Post-quantum signatures from block 0. Built together. Website | Download | Source code | Testnet | Explorer | Faucet | Pool | Discord | X: @btcqproof Hi everyone, We've been working on something we think matters, and today we want to open it up: BTCQ, a copy of Bitcoin that is safe against quantum computers from the very first block. The public testnet is live, the wallet works, and you can mine it in one click. Now we need you. Why we built it Bitcoin's signatures (ECDSA and Schnorr) can be broken by a large enough quantum computer. Nobody knows when that day comes, but when it does, every coin whose public key is visible on chain could be stole"
+      "snippet": "BTCQ  Bitcoin Quantum Proof Bitcoin's rules. Post-quantum signatures from block 0. Built together. Website | Download | Source code | Testnet | Explorer | Faucet | Pool | Discord | X: @btcqproof Hi everyone, We've been working on something we think matters, and today we want to open it up: BTCQ, a copy of Bitcoin that is safe against quantum computers from the very first block. The public testnet is live, the wallet works, and you can mine it in one click. Now we need you. Why we built it Bitcoin's signatures (ECDSA and Schnorr) can be broken by a large enough quantum computer. Nobody knows when that day comes, but when it does, any coin that only needs a signature from a public key visible"
     },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
@@ -338,7 +365,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-05T03:13:12.182919+00:00",
-      "last_seen": "2026-12-08T18:58:05.701865+00:00",
+      "last_seen": "2026-12-08T20:29:57.818040+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -370,7 +397,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-29250747163",
       "published": "2026-12-04T21:04:44Z",
       "first_seen": "2026-12-05T21:38:54.365078+00:00",
-      "last_seen": "2026-12-08T18:57:33.565582+00:00",
+      "last_seen": "2026-12-09T04:10:23.290122+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -388,7 +415,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601754.0",
       "published": null,
       "first_seen": "2026-12-04T14:25:42.167108+00:00",
-      "last_seen": "2026-12-08T18:58:07.953001+00:00",
+      "last_seen": "2026-12-08T19:59:24.027566+00:00",
       "score": 30,
       "flags": [
         "+9:no premine",
@@ -484,7 +511,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601714.0",
       "published": null,
       "first_seen": "2026-12-03T23:00:46.070064+00:00",
-      "last_seen": "2026-12-06T09:56:52.551378+00:00",
+      "last_seen": "2026-12-09T04:10:46.690161+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -548,7 +575,7 @@
       "url": "https://github.com/qubiqoin/qubiqoin",
       "published": "2026-12-03T17:30:26Z",
       "first_seen": "2026-12-03T22:28:42.216821+00:00",
-      "last_seen": "2026-12-08T18:57:22.697682+00:00",
+      "last_seen": "2026-12-09T04:10:07.183754+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -700,7 +727,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601492.0",
       "published": null,
       "first_seen": "2026-12-01T22:09:33.052850+00:00",
-      "last_seen": "2026-12-08T18:58:03.237704+00:00",
+      "last_seen": "2026-12-08T19:59:19.300438+00:00",
       "score": 35,
       "flags": [
         "+9:no premine",
@@ -752,7 +779,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5595967.0",
       "published": null,
       "first_seen": "2026-12-01T11:54:46.475423+00:00",
-      "last_seen": "2026-12-08T18:57:48.287261+00:00",
+      "last_seen": "2026-12-09T01:37:12.565611+00:00",
       "score": 25,
       "flags": [
         "+5:mainnet",
@@ -1262,7 +1289,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600629.0",
       "published": null,
       "first_seen": "2026-11-22T10:54:44.002337+00:00",
-      "last_seen": "2026-12-08T18:58:00.419687+00:00",
+      "last_seen": "2026-12-09T03:39:28.669459+00:00",
       "score": 28,
       "flags": [
         "+5:genesis",
@@ -1349,7 +1376,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-20745672886",
       "published": "2026-11-20T09:38:04Z",
       "first_seen": "2026-11-20T09:45:43.792789+00:00",
-      "last_seen": "2026-12-08T18:57:33.571799+00:00",
+      "last_seen": "2026-12-09T04:10:23.297916+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1498,7 +1525,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600319.0",
       "published": null,
       "first_seen": "2026-11-19T01:25:09.835208+00:00",
-      "last_seen": "2026-12-08T18:57:52.202468+00:00",
+      "last_seen": "2026-12-09T04:10:37.939155+00:00",
       "score": 44,
       "flags": [
         "+9:no premine",
@@ -1577,7 +1604,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600221.0",
       "published": null,
       "first_seen": "2026-11-17T21:14:21.350155+00:00",
-      "last_seen": "2026-12-08T18:58:11.567684+00:00",
+      "last_seen": "2026-12-09T04:10:51.313331+00:00",
       "score": 15,
       "flags": [
         "+9:no premine",
@@ -1595,7 +1622,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600215.0",
       "published": null,
       "first_seen": "2026-11-17T19:42:57.524754+00:00",
-      "last_seen": "2026-12-07T18:48:32.748608+00:00",
+      "last_seen": "2026-12-09T04:10:45.661808+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -1784,32 +1811,6 @@
         "+2:privacy"
       ],
       "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/btxchain/btx/issues/272\", \"repository_url\": \"https://api.github.com/repos/btxchain/btx\", \"labels_url\": \"https://api.github.com/repos/btxchain/btx/issues/272/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/btxchain/btx/issues/272/comments\", \"events_url\": \"https://api.github.com/repos/btxchain/btx/issues/272/events\", \"html_url\": \"https://github.com/btxchain/btx/pull/272\", \"id\": 6025238009, \"node_id\": \"PR_kwDOR8Ja_88AAAABKlf9Nw\", \"number\": 272, \"title\": \"swarm: check the unshield velocity cap only on blocks with a shielded bundle (a sync from genesis stops at 126,978)\", \"user\": {\"login\": \"Jpp-matata\", \"id\": 31616"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] Bitcoin Coin Series (Half/Quarter/Dime/Nickel/Cent) | CPU, no premine",
-      "url": "https://bitcointalk.org/index.php?topic=5599778.0",
-      "published": null,
-      "first_seen": "2026-11-13T12:35:38.579337+00:00",
-      "last_seen": "2026-12-01T14:59:10.463418+00:00",
-      "score": 44,
-      "flags": [
-        "+9:no premine",
-        "+7:no presale",
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:launch",
-        "+4:proof of work",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+3:compute",
-        "+3:no exchange",
-        "-8:presale",
-        "+4:dated-launch",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "Bitcoin Coin Series (Half / Quarter / Dime / Nickel / Cent) CPU-mined Bitcoin forks | no premine | mainnet live since 2026-11-06 Bitcoin Coin Series is an experimental, unofficial set of five Bitcoin Core forks. It is not affiliated with Bitcoin, Bitcoin Core or any Bitcoin organization. Why Bitcoin's supply is fixed at 21 million. As its value grows, one coin moves further away from everyday amounts: a cup of coffee is 0.000034 BTC. Sub-units like satoshis are one answer. This project tests a different one: five separate coins with different unit sizes (1/2, 1/4, 1/10, 1/20 and 1/100 of a bitcoin, like US coins). All five start at the same moment under the same rules, are mined together on "
     }
   ],
   "announcement_backtraces": [],
@@ -1820,7 +1821,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-08T18:58:31.472186+00:00",
+      "checked": "2026-12-09T04:11:11.180272+00:00",
       "last_state_change": null
     },
     {
@@ -1828,7 +1829,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-08T18:58:23.462387+00:00",
+      "checked": "2026-12-09T04:11:03.169537+00:00",
       "last_state_change": null
     },
     {
@@ -1836,7 +1837,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-08T18:58:27.467437+00:00",
+      "checked": "2026-12-09T04:11:07.175318+00:00",
       "last_state_change": null
     }
   ]
