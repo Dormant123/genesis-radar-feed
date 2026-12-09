@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-09T04:12:06.481936+00:00",
+  "generated_at": "2026-12-09T17:52:58.628936+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -9,12 +9,149 @@
   },
   "public_findings": [
     {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] Bitcoin-03 (BTC03) | SHA-256 | Bitcoin Core fork, calibrated genesis",
+      "url": "https://bitcointalk.org/index.php?topic=5602281.0",
+      "published": null,
+      "first_seen": "2026-12-09T17:33:45.484804+00:00",
+      "last_seen": "2026-12-09T17:33:45.484804+00:00",
+      "score": 19,
+      "flags": [
+        "+9:no premine",
+        "+5:genesis",
+        "+5:block 0",
+        "+2:launch",
+        "+2:mining",
+        "+3:block reward",
+        "+3:compute",
+        "+3:not listed",
+        "+1:p2p",
+        "-8:dev fee",
+        "-5:points",
+        "-8:premine",
+        "+4:dated-launch",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "Bitcoin-03 (BTC03) A fork of Bitcoin Core v31.3 with a calibrated genesis block and an improved difficulty adjustment that works like Bitcoin's in calm conditions. Welcome to yet another Bitcoin fork. In one paragraph Bitcoin-03 is Bitcoin Core v31.3 with a new genesis block. Coins, block reward, halving, 10-minute blocks, SHA-256: all as in Bitcoin. Two things are adjusted so that a small network can survive: the chain starts at a real difficulty instead of 1, so there were no near-free early blocks, and in normal conditions difficulty can react within about a day instead of waiting up to two weeks. The full list of changes against Bitcoin Core is in section 4. 1. Launch parameters Genesis "
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[PRE-ANN] AURA | Post-Quantum | RandomX CPU Mining | 70M Supply | Public Testnet",
+      "url": "https://bitcointalk.org/index.php?topic=5602283.0",
+      "published": null,
+      "first_seen": "2026-12-09T17:33:44.318811+00:00",
+      "last_seen": "2026-12-09T17:33:44.318811+00:00",
+      "score": 17,
+      "flags": [
+        "+5:mainnet",
+        "+2:launch",
+        "+1:testnet",
+        "+4:cpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+2:emission",
+        "+2:post-quantum",
+        "+5:pre-ann",
+        "-7:ico",
+        "-8:premine",
+        "+4:dated-launch"
+      ],
+      "snippet": "AURA CORE Built for the Post-Quantum Era INTRODUCTION AURA is an open-source cryptocurrency built on Bitcoin Core, designed around post-quantum cryptography and accessible CPU mining. TECHNICAL SPECIFICATIONS Algorithm: RandomX (rx/0) Maximum supply: 70,000,000 AURA Block time: 2.5 minutes Initial reward: 40 AURA Halving: Every 875,000 blocks Coinbase maturity: 400 blocks Signatures: ML-DSA-65 Network encryption: BIP324 + ML-KEM-768 Premine: Zero ICO: None DEVELOPMENT FUND 10% of block rewards during the first emission era is allocated to a public 2-of-3 post-quantum multisignature development fund. TARGET MAINNET LAUNCH 14 December 2026 13:30 UTC | 7:00 PM IST Subject to testnet results and"
+    },
+    {
+      "source": "bitcointalk:Mining (Altcoins)",
+      "title": "[POW] Quidcoin (QDC)  Post-Quantum Signatures | RandomX CPU Mining |",
+      "url": "https://bitcointalk.org/index.php?topic=5602219.0",
+      "published": null,
+      "first_seen": "2026-12-09T13:58:47.645428+00:00",
+      "last_seen": "2026-12-09T17:33:56.606244+00:00",
+      "score": 13,
+      "flags": [
+        "+9:no premine",
+        "+2:pow",
+        "+4:cpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+2:emission",
+        "+2:post-quantum",
+        "-8:dev fee",
+        "-5:points",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "**What it is** Quidcoin is a Bitcoin Core fork in which every coin is locked by a post-quantum signature from block 1. The name comes from *quid pro quo*: something for something. There's no company, no team wallet and no roadmap of promises. The chain runs, and you can mine it. **Why it is different** - **Safest post-quantum choice:** SLH-DSA-256s (NIST FIPS 205, Level 5). It relies only on hash functions, with no new maths to trust. Lattice and isogeny schemes give smaller signatures but rest on younger assumptions. - **Home CPU mining:** RandomX. No ASIC exists for it, and a normal PC can take part. - **Fair:** no premine, no admin keys, no dev fee, no checkpoints. - **Simple:** Bitcoin U"
+    },
+    {
+      "source": "bitcointalk:Mining (Altcoins)",
+      "title": "[POW] Kryvon  Exploring Post-Quantum Proof-of-Work Mining",
+      "url": "https://bitcointalk.org/index.php?topic=5602244.0",
+      "published": null,
+      "first_seen": "2026-12-09T12:57:27.976791+00:00",
+      "last_seen": "2026-12-09T17:33:57.631525+00:00",
+      "score": 18,
+      "flags": [
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+2:post-quantum",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "[POW] Kryvon  Post-Quantum Proof-of-Work Blockchain | SQIsign Hi everyone, I would like to introduce Kryvon (KRVN) , a new Proof-of-Work blockchain focused on post-quantum cryptography. Kryvon aims to explore a Bitcoin alternative using post-quantum signatures while maintaining a lightweight UTXO-based architecture. Key Features Post-Quantum Signatures: Uses SQIsign, an isogeny-based post-quantum signature scheme. Compact Signatures: Approximately 200 bytes per signature and 83 bytes per public key. Proof-of-Work: Uses Eaglesong as its mining algorithm. UTXO Architecture: Based on the UTXO transaction model. Open Participation: Anyone can run a node and explore the network. Mining Specifica"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] 8TC | SHA-256 | Merged with BCH | 30s blocks | No premine",
+      "url": "https://bitcointalk.org/index.php?topic=5602222.0",
+      "published": null,
+      "first_seen": "2026-12-09T07:15:43.533239+00:00",
+      "last_seen": "2026-12-09T12:57:25.090840+00:00",
+      "score": 33,
+      "flags": [
+        "+9:no premine",
+        "+6:no ico",
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:launch",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+1:p2p",
+        "-7:ico",
+        "-8:premine",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "8TC  a SHA-256 coin in the B0RG family, merge mined with Bitcoin Cash b0rgcoin.com What is 8TC? 8TC is a new proof-of-work coin from the B0RG Collective. The node is built from Bitcoin Core 29.1 with Namecoin's merge-mining (AuxPoW) code. It uses SHA-256 proof of work and is merge mined with Bitcoin Cash, so SHA-256 miners such as Bitaxes and Bitcoin or Bitcoin Cash ASICs can mine 8TC alongside BCH: the same work counts for both chains. Mainnet launched December 8, 2026, 11:16 PM CST. Specs Ticker: 8TC Algorithm: SHA-256 (SHA256d), AuxPoW merge mined with Bitcoin Cash AuxPoW chain ID: 0x0838 (2104) Block time: 30 seconds Block reward: 1,750 8TC, halving every 2,000,000 blocks (~1.9 years) M"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] [XNV] NERVA: 'Cryptonight adaptive' algo CPU mining GPU/NH/ASIC resistant",
+      "url": "https://bitcointalk.org/index.php?topic=4312695.0",
+      "published": null,
+      "first_seen": "2026-12-09T06:44:38.992187+00:00",
+      "last_seen": "2026-12-09T17:33:39.156499+00:00",
+      "score": 15,
+      "flags": [
+        "+2:launch",
+        "+2:pow",
+        "+4:cpu mining",
+        "+2:mining",
+        "+3:block reward",
+        "+2:emission"
+      ],
+      "snippet": "The original NERVA announcement is here: https://bitcointalk.org/index.php?topic=3464367.0 I am a NERVA community member that created this thread to provide a presence on Bitcointalk for this coin with up-to-date information and links. I strongly suggest joining the Discord to keep up with the latest news about NERVA and to join the NERVA community. DISCLAIMER: This thread is for information purposes only. It is not investment advice. I take no responsibility for the use of any of the links provided, nor do I take any responsibility for any download and/or the use of any software. APR. 21 / 2022 maintenance update: Cleaned up dead links - added new website, github links etc. Reminder to foll"
+    },
+    {
       "source": "bitcointalk:Mining (Altcoins)",
       "title": "[ANN][TESTNET][PoW] AveraChain  Mine Alongside Bitcoin | Genesis Miners Wanted",
       "url": "https://bitcointalk.org/index.php?topic=5602198.0",
       "published": null,
       "first_seen": "2026-12-09T03:39:33.683283+00:00",
-      "last_seen": "2026-12-09T04:10:49.220578+00:00",
+      "last_seen": "2026-12-09T17:33:58.652256+00:00",
       "score": 40,
       "flags": [
         "+9:no premine",
@@ -41,7 +178,7 @@
       "url": "https://github.com/vidichain/vidi",
       "published": "2026-12-08T13:43:09Z",
       "first_seen": "2026-12-08T15:21:30.138876+00:00",
-      "last_seen": "2026-12-09T04:10:09.695229+00:00",
+      "last_seen": "2026-12-09T17:33:13.721366+00:00",
       "score": 16,
       "flags": [
         "+2:launch",
@@ -59,7 +196,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602144.0",
       "published": null,
       "first_seen": "2026-12-08T11:46:08.833092+00:00",
-      "last_seen": "2026-12-08T18:28:00.864529+00:00",
+      "last_seen": "2026-12-09T17:33:52.788207+00:00",
       "score": 40,
       "flags": [
         "+9:no premine",
@@ -124,7 +261,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602090.0",
       "published": null,
       "first_seen": "2026-12-07T22:24:24.334334+00:00",
-      "last_seen": "2026-12-09T04:10:36.772606+00:00",
+      "last_seen": "2026-12-09T17:33:50.555130+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -139,7 +276,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5451885.0",
       "published": null,
       "first_seen": "2026-12-07T22:24:12.288358+00:00",
-      "last_seen": "2026-12-09T04:10:39.221896+00:00",
+      "last_seen": "2026-12-09T09:50:22.397969+00:00",
       "score": 33,
       "flags": [
         "+9:no premine",
@@ -167,7 +304,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601896.0",
       "published": null,
       "first_seen": "2026-12-07T15:45:00.982878+00:00",
-      "last_seen": "2026-12-09T04:10:50.261722+00:00",
+      "last_seen": "2026-12-09T17:33:59.728893+00:00",
       "score": 27,
       "flags": [
         "+5:mainnet",
@@ -188,7 +325,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602031.0",
       "published": null,
       "first_seen": "2026-12-07T10:34:45.003915+00:00",
-      "last_seen": "2026-12-09T04:10:40.495920+00:00",
+      "last_seen": "2026-12-09T09:19:42.107109+00:00",
       "score": 24,
       "flags": [
         "+5:mainnet",
@@ -208,7 +345,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602010.0",
       "published": null,
       "first_seen": "2026-12-07T04:25:05.334103+00:00",
-      "last_seen": "2026-12-09T04:10:35.740189+00:00",
+      "last_seen": "2026-12-09T17:33:43.248719+00:00",
       "score": 51,
       "flags": [
         "+9:no premine",
@@ -337,7 +474,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601888.0",
       "published": null,
       "first_seen": "2026-12-06T00:11:58.471850+00:00",
-      "last_seen": "2026-12-09T04:10:31.984437+00:00",
+      "last_seen": "2026-12-09T17:33:34.320011+00:00",
       "score": 37,
       "flags": [
         "+9:no premine",
@@ -365,7 +502,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-05T03:13:12.182919+00:00",
-      "last_seen": "2026-12-08T20:29:57.818040+00:00",
+      "last_seen": "2026-12-09T17:33:48.334374+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -397,7 +534,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-29250747163",
       "published": "2026-12-04T21:04:44Z",
       "first_seen": "2026-12-05T21:38:54.365078+00:00",
-      "last_seen": "2026-12-09T04:10:23.290122+00:00",
+      "last_seen": "2026-12-09T17:33:25.928198+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -415,7 +552,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601754.0",
       "published": null,
       "first_seen": "2026-12-04T14:25:42.167108+00:00",
-      "last_seen": "2026-12-08T19:59:24.027566+00:00",
+      "last_seen": "2026-12-09T17:33:37.886324+00:00",
       "score": 30,
       "flags": [
         "+9:no premine",
@@ -440,7 +577,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601717.0",
       "published": null,
       "first_seen": "2026-12-04T08:16:59.184823+00:00",
-      "last_seen": "2026-12-08T14:51:27.627089+00:00",
+      "last_seen": "2026-12-09T14:29:07.751826+00:00",
       "score": 26,
       "flags": [
         "+5:mainnet",
@@ -511,7 +648,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601714.0",
       "published": null,
       "first_seen": "2026-12-03T23:00:46.070064+00:00",
-      "last_seen": "2026-12-09T04:10:46.690161+00:00",
+      "last_seen": "2026-12-09T05:11:31.561868+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -575,7 +712,7 @@
       "url": "https://github.com/qubiqoin/qubiqoin",
       "published": "2026-12-03T17:30:26Z",
       "first_seen": "2026-12-03T22:28:42.216821+00:00",
-      "last_seen": "2026-12-09T04:10:07.183754+00:00",
+      "last_seen": "2026-12-09T17:33:11.140044+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -779,7 +916,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5595967.0",
       "published": null,
       "first_seen": "2026-12-01T11:54:46.475423+00:00",
-      "last_seen": "2026-12-09T01:37:12.565611+00:00",
+      "last_seen": "2026-12-09T17:33:47.102698+00:00",
       "score": 25,
       "flags": [
         "+5:mainnet",
@@ -1073,7 +1210,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600938.0",
       "published": null,
       "first_seen": "2026-11-25T19:21:32.786901+00:00",
-      "last_seen": "2026-12-01T10:22:33.397506+00:00",
+      "last_seen": "2026-12-09T17:33:49.513195+00:00",
       "score": 24,
       "flags": [
         "+9:zero premine",
@@ -1087,7 +1224,7 @@
         "+1:p2p",
         "-8:premine"
       ],
-      "snippet": "LiAura Coin (LIA) Independent Layer-1 Privacy Cryptocurrency  RandomX PoW  Mainnet Live LiAura Coin (LIA) is an independent Layer-1 privacy cryptocurrency based on CryptoNote / Monero (v0.18.5.4), featuring RandomX Proof of Work , CLSAG , Bulletproofs+ , and View Tags , with a fixed-cap monetary policy and zero premine. Network & Monetary Specifications Name / Symbol: LiAura Coin (LIA) Algorithm: RandomX (rx/0) Maximum Supply: 5,000,000 LIA (12 decimal places, no tail emission) Genesis Premine: None (0) P2P / RPC Ports: 19080 / 19081 Official Links & Live Infrastructure GitHub Repository: https://github.com/Cesardum/liaura-coin Block Explorer: https://node.serviupedidos.com.br/explorer/ Pu"
+      "snippet": "LiAura Coin (LIA) Independent Layer-1 Privacy Cryptocurrency  RandomX PoW  Mainnet Live Wallet service notice  4 December 2026 The old public wallet RPC at https://node.serviupedidos.com.br is offline. The browser redirect leads to our website, not to a wallet node. The wallet may show an outdated balance or fail to send until it syncs with a trusted LiAura node. This outage does not erase or move any LIA. If a send failed or is pending, check its status after syncing before retrying. Keep your recovery phrase offline and never share it. No replacement public wallet RPC has been verified. LiAura Coin (LIA) is an independent Layer-1 privacy cryptocurrency based on CryptoNote / Monero (v0.1"
     },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
@@ -1376,7 +1513,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-20745672886",
       "published": "2026-11-20T09:38:04Z",
       "first_seen": "2026-11-20T09:45:43.792789+00:00",
-      "last_seen": "2026-12-09T04:10:23.297916+00:00",
+      "last_seen": "2026-12-09T17:33:25.935596+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1525,7 +1662,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600319.0",
       "published": null,
       "first_seen": "2026-11-19T01:25:09.835208+00:00",
-      "last_seen": "2026-12-09T04:10:37.939155+00:00",
+      "last_seen": "2026-12-09T10:22:00.478904+00:00",
       "score": 44,
       "flags": [
         "+9:no premine",
@@ -1604,7 +1741,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600221.0",
       "published": null,
       "first_seen": "2026-11-17T21:14:21.350155+00:00",
-      "last_seen": "2026-12-09T04:10:51.313331+00:00",
+      "last_seen": "2026-12-09T17:34:00.778386+00:00",
       "score": 15,
       "flags": [
         "+9:no premine",
@@ -1622,7 +1759,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600215.0",
       "published": null,
       "first_seen": "2026-11-17T19:42:57.524754+00:00",
-      "last_seen": "2026-12-09T04:10:45.661808+00:00",
+      "last_seen": "2026-12-09T17:33:54.008162+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -1649,7 +1786,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600208.0",
       "published": null,
       "first_seen": "2026-11-17T18:40:34.198009+00:00",
-      "last_seen": "2026-11-22T08:22:11.102947+00:00",
+      "last_seen": "2026-12-09T17:33:35.383345+00:00",
       "score": 26,
       "flags": [
         "+7:no presale",
@@ -1689,128 +1826,6 @@
         "+3:runnable-artifact"
       ],
       "snippet": "ABOUT PSYROB PSYROB is an independent cryptocurrency project focused on accessible CPU mining, modern blockchain technology, and fair participation. Our goal is to make cryptocurrency mining accessible to ordinary users, allowing anyone with a compatible computer to participate in securing the network and earning PSY coins. PSYROB combines GHOSTDAG consensus with the Argon2d Proof-of-Work algorithm to create a blockchain built around parallel block processing and CPU mining. TECHNICAL FEATURES Consensus: GHOSTDAG (BlockDAG architecture). Mining Algorithm: Argon2d. Mining: CPU only. Block Time: Approximately 10 seconds. GHOSTDAG Parameter: k = 18. Maximum Supply: 1,000,000,000 PSY. Open Sourc"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN][NVL] Nival | RandomX PoW | RingCT privacy | Zero premine | Conditional pay",
-      "url": "https://bitcointalk.org/index.php?topic=5600090.0",
-      "published": null,
-      "first_seen": "2026-11-16T18:32:25.877176+00:00",
-      "last_seen": "2026-12-03T05:30:06.028689+00:00",
-      "score": 34,
-      "flags": [
-        "+9:zero premine",
-        "+5:mainnet",
-        "+5:genesis",
-        "+4:proof of work",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+2:privacy",
-        "+1:p2p",
-        "-8:premine",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "NIVAL (NVL) Independent Proof-of-Work blockchain with private transfers and two-signature conditional payments. Website | Documentation | Explorer | Mining pool | Roadmap | GitLab | X (Twitter) What is Nival? Nival is an independent coin forked from Zephyr, with its own genesis, network ID and native NVL currency. It uses RandomX Proof of Work. Ordinary transfers use 16-member rings, stealth outputs and RingCT. A public address does not reveal its ordinary balance or payment history. The second payment type is a conditional payment. Sender and recipient sign the amount, recipient, refund address and refund block height before funding. Before that height, settlement requires both parties to s"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] BOUND | CPU-mined, no premine | launched 16 Nov 2026 | written from scratc",
-      "url": "https://bitcointalk.org/index.php?topic=5600075.0",
-      "published": null,
-      "first_seen": "2026-11-16T15:27:37.885457+00:00",
-      "last_seen": "2026-12-02T16:09:34.858352+00:00",
-      "score": 26,
-      "flags": [
-        "+9:no premine",
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:launch",
-        "+1:testnet",
-        "+4:proof of work",
-        "+4:proof-of-work",
-        "+2:mining",
-        "+2:storage",
-        "+3:no exchange",
-        "+1:p2p",
-        "-8:dev fee",
-        "-8:premine",
-        "+4:dated-launch"
-      ],
-      "snippet": "BOUND A proof-of-work coin written from scratch in C++20, mined on ordinary CPUs. Mainnet launched 16 November 2026. No premine, no dev fee. Why BOUND Its own proof of work, BoundHash : half a megabyte of memory and 64-bit multiplications per hash. PCs mine it; Bitcoin's ASICs can't. Bitcoin's money rules: 10-minute blocks, 50 BOUND a block, halving every 210,000 blocks, 20,999,999.9769 BOUND in all. A fair start: the genesis block quotes that day's front page of The Indian Express, and its reward can never be spent. Block 1 was mined by someone else minutes after the release. Everything written for this coin: UTXO ledger, Ed25519 signatures, P2P network, LevelDB storage, wallet, desktop app"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN][COSA] Cosanta POW + POS / CPU mining [English]",
-      "url": "https://bitcointalk.org/index.php?topic=5333014.0",
-      "published": null,
-      "first_seen": "2026-11-15T18:24:14.863697+00:00",
-      "last_seen": "2026-11-17T05:49:42.240511+00:00",
-      "score": 22,
-      "flags": [
-        "+5:mainnet",
-        "+2:launch",
-        "+1:testnet",
-        "+4:proof of work",
-        "+2:pow",
-        "+4:cpu mining",
-        "+2:miner",
-        "+2:mining"
-      ],
-      "snippet": "Cosanta in Irish - Protection, ticker is COSA https://cosa.is / https://cosanta.net Pool: http://pool.cosanta.net - Proof of Work (PoW) is no longer effective for 100% of the blocks; however, the Proof of Stake (PoS) algorithm is still available. Example: Code: cpuminer -a cosa -o stratum+tcp://node1.cosanta.net:6006 -u YOUR_COSA_WALLET_ADDRESS -p c=COSA At the moment, testnet coins have been launched 2021-04-12 and test coins can be exchanged for PirateCash (PIRATE). The purpose of the project: 1) in 2018, the PirateCash project was launched and through the efforts of one developer, and later the team was brought to a full-fledged project, but in order to avoid a swap, it was decided to cre"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN][MAINNET] NEB: mining trains a neural network, starts Nov 18, 14:00 UTC",
-      "url": "https://bitcointalk.org/index.php?topic=5599947.0",
-      "published": null,
-      "first_seen": "2026-11-15T15:18:41.651045+00:00",
-      "last_seen": "2026-12-07T21:22:31.227458+00:00",
-      "score": 23,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+5:block 0",
-        "+1:testnet",
-        "+2:miner",
-        "+2:mining",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "NEB mainnet starts on Wednesday, November 18, 2026, at 14:00 UTC. After two testnets, the chain starts from block 0 and trains its two networks from the first block: KEP1 on Kepler transit signals, RET2 on retinal scans. 10 % of your testnet coins carry over. The first block pays each address 10 % of what it holds on the two testnets. For the second testnet the balances are read at block 12900, expected on Monday, November 16, around 15:00 UTC. Coins mined after that block are not carried over. There is nothing to claim: the same wallet file spends them, 100 blocks after the start. Release 1.0.0 comes out on Monday. Node operators, pools and miners install it before the start, with the new n"
-    },
-    {
-      "source": "github-events",
-      "title": "btxchain/btx: IssueCommentEvent 20175721210",
-      "url": "https://github.com/btxchain/btx#event-20175721210",
-      "published": "2026-11-15T11:44:32Z",
-      "first_seen": "2026-11-15T12:12:21.196837+00:00",
-      "last_seen": "2026-11-15T17:52:24.361912+00:00",
-      "score": 15,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+3:compute",
-        "+2:privacy"
-      ],
-      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/btxchain/btx/issues/272\", \"repository_url\": \"https://api.github.com/repos/btxchain/btx\", \"labels_url\": \"https://api.github.com/repos/btxchain/btx/issues/272/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/btxchain/btx/issues/272/comments\", \"events_url\": \"https://api.github.com/repos/btxchain/btx/issues/272/events\", \"html_url\": \"https://github.com/btxchain/btx/pull/272\", \"id\": 6025238009, \"node_id\": \"PR_kwDOR8Ja_88AAAABKlf9Nw\", \"number\": 272, \"title\": \"swarm: check the unshield velocity cap only on blocks with a shielded bundle (a sync from genesis stops at 126,978)\", \"user\": {\"login\": \"Jpp-matata\", \"id\": 31616"
-    },
-    {
-      "source": "github-events",
-      "title": "btxchain/btx: IssueCommentEvent 20175408246",
-      "url": "https://github.com/btxchain/btx#event-20175408246",
-      "published": "2026-11-15T11:37:17Z",
-      "first_seen": "2026-11-15T11:40:54.939847+00:00",
-      "last_seen": "2026-11-15T17:52:24.384918+00:00",
-      "score": 15,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+3:compute",
-        "+2:privacy"
-      ],
-      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/btxchain/btx/issues/272\", \"repository_url\": \"https://api.github.com/repos/btxchain/btx\", \"labels_url\": \"https://api.github.com/repos/btxchain/btx/issues/272/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/btxchain/btx/issues/272/comments\", \"events_url\": \"https://api.github.com/repos/btxchain/btx/issues/272/events\", \"html_url\": \"https://github.com/btxchain/btx/pull/272\", \"id\": 6025238009, \"node_id\": \"PR_kwDOR8Ja_88AAAABKlf9Nw\", \"number\": 272, \"title\": \"swarm: check the unshield velocity cap only on blocks with a shielded bundle (a sync from genesis stops at 126,978)\", \"user\": {\"login\": \"Jpp-matata\", \"id\": 31616"
     }
   ],
   "announcement_backtraces": [],
@@ -1821,7 +1836,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-09T04:11:11.180272+00:00",
+      "checked": "2026-12-09T17:34:16.915832+00:00",
       "last_state_change": null
     },
     {
@@ -1829,7 +1844,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-09T04:11:03.169537+00:00",
+      "checked": "2026-12-09T17:34:08.905619+00:00",
       "last_state_change": null
     },
     {
@@ -1837,7 +1852,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-09T04:11:07.175318+00:00",
+      "checked": "2026-12-09T17:34:12.911159+00:00",
       "last_state_change": null
     }
   ]
