@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-09T17:52:58.628936+00:00",
+  "generated_at": "2026-12-10T07:08:28.779839+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,95 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] Shbeeb Coin (SHBC) | GPU mining that trains AI | no premine, no ICO",
+      "url": "https://bitcointalk.org/index.php?topic=5602341.0",
+      "published": null,
+      "first_seen": "2026-12-10T02:50:01.266219+00:00",
+      "last_seen": "2026-12-10T06:57:01.674895+00:00",
+      "score": 40,
+      "flags": [
+        "+9:no premine",
+        "+7:fair launch",
+        "+6:no ico",
+        "+5:mainnet",
+        "+2:launch",
+        "+4:proof of work",
+        "+4:gpu mining",
+        "+2:mining",
+        "+3:block reward",
+        "+1:p2p",
+        "-7:ico",
+        "+4:dated-launch"
+      ],
+      "snippet": "Shbeeb Coin is a Bitcoin Core v32.1 fork that tries to make mining useful. Its proof of work, ShbeebHash, is built on matrix multiplication, the same math AI models run on, so graphics cards mine it. On top of that, a proof of training layer runs in consensus: every 60 blocks, trainers train a small shared language model on a fixed text, randomly chosen checkers replay slices of their work, and accepted trainers get 25% of the next round's block rewards. From block 3,600, every accepted trainer's work is averaged into the next model; from block 4,800 the network trains its first transformer. Specs Block time 2 min; ASERT difficulty every block Reward 10 SHBC, halving every 1,050,000 blocks; "
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN][TESTNET] NAU (New Gold) - CPU-mined, 21M supply, no premine",
+      "url": "https://bitcointalk.org/index.php?topic=5602343.0",
+      "published": null,
+      "first_seen": "2026-12-10T02:50:00.093588+00:00",
+      "last_seen": "2026-12-10T06:57:00.652127+00:00",
+      "score": 27,
+      "flags": [
+        "+9:no premine",
+        "+2:launch",
+        "+1:testnet",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+2:miner",
+        "+2:mining",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "EXPERIMENTAL TESTNET: the code is not audited and the coins have no value. They will not carry over to any launch. NAU (New Gold) is an open-source proof-of-work coin written in Python that can be mined on an ordinary CPU. I'm looking for people to run it, report bugs and review the code. Rules: Max supply: 21,000,000 NAU Reward: 1.25 NAU per block, halving every 8,400,000 blocks (about 4 years) Block time: 15 seconds, difficulty adjusts every block Argon2id proof of work (16 MiB), no premine, no admin keys Minimum fee: 0.0001 NAU How to try it (Windows): download from GitHub, unzip, and double-click start-mining.bat. It creates a wallet and starts mining. Code (MIT-0): https://github.com/SE"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] [GOOSE]🪿GOOSECOIN🪿MAINNET LIVE🪿CPU/GPU POW🪿KESSLER@HOME PRODUCTIVE POW🪿",
+      "url": "https://bitcointalk.org/index.php?topic=5601297.0",
+      "published": null,
+      "first_seen": "2026-12-10T00:15:23.910096+00:00",
+      "last_seen": "2026-12-10T06:57:05.287450+00:00",
+      "score": 22,
+      "flags": [
+        "+9:no premine",
+        "+5:mainnet",
+        "+2:launch",
+        "+2:pow",
+        "+2:miner",
+        "+2:post-quantum"
+      ],
+      "snippet": "GOOSECOIN WEBSITE DOWNLOAD THE WALLET 1.0.0 cpu grinds blocks for teh chain & gpu helps track space trash. no premine. no fee. !!!!! what even is space trash anyways mainnet launches wednesday 9 dec 2026, 8:00 pm eastern (7:00 pm central · 01:00 utc 10 dec) · chain goosecoin-main get the wallet · explorer · discord · code every block ████ ██████ ██████████ 20% cpu miners 30% goose pool 50% science vault 20% is for cpu miners. the other 80% is for gpu science contributors. the science vault holds 12 hours, then drips out over 24 more hours. how it works 1. mine same as the rest of em. run your cpu, do randomx shit, nothin new. but hey, whatever gets the job done. 2. science time. gots the gpu"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[POW] Quidcoin (QDC)  Post-Quantum Signatures | RandomX CPU Mining |",
+      "url": "https://bitcointalk.org/index.php?topic=5602219.0",
+      "published": null,
+      "first_seen": "2026-12-09T21:41:19.644097+00:00",
+      "last_seen": "2026-12-10T06:56:55.550902+00:00",
+      "score": 13,
+      "flags": [
+        "+9:no premine",
+        "+2:pow",
+        "+4:cpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+2:emission",
+        "+2:post-quantum",
+        "-8:dev fee",
+        "-5:points",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "**What it is** Quidcoin is a Bitcoin Core fork in which every coin is locked by a post-quantum signature from block 1. The name comes from *quid pro quo*: something for something. There's no company, no team wallet and no roadmap of promises. The chain runs, and you can mine it. **Why it is different** - **Safest post-quantum choice:** SLH-DSA-256s (NIST FIPS 205, Level 5). It relies only on hash functions, with no new maths to trust. Lattice and isogeny schemes give smaller signatures but rest on younger assumptions. - **Home CPU mining:** RandomX. No ASIC exists for it, and a normal PC can take part. - **Fair:** no premine, no admin keys, no dev fee, no checkpoints. - **Simple:** Bitcoin U"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN] Bitcoin-03 (BTC03) | SHA-256 | Bitcoin Core fork, calibrated genesis",
       "url": "https://bitcointalk.org/index.php?topic=5602281.0",
       "published": null,
       "first_seen": "2026-12-09T17:33:45.484804+00:00",
-      "last_seen": "2026-12-09T17:33:45.484804+00:00",
+      "last_seen": "2026-12-10T06:56:44.855166+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -40,7 +124,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602283.0",
       "published": null,
       "first_seen": "2026-12-09T17:33:44.318811+00:00",
-      "last_seen": "2026-12-09T17:33:44.318811+00:00",
+      "last_seen": "2026-12-09T23:44:32.396202+00:00",
       "score": 17,
       "flags": [
         "+5:mainnet",
@@ -65,7 +149,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602219.0",
       "published": null,
       "first_seen": "2026-12-09T13:58:47.645428+00:00",
-      "last_seen": "2026-12-09T17:33:56.606244+00:00",
+      "last_seen": "2026-12-09T20:40:05.134270+00:00",
       "score": 13,
       "flags": [
         "+9:no premine",
@@ -87,7 +171,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602244.0",
       "published": null,
       "first_seen": "2026-12-09T12:57:27.976791+00:00",
-      "last_seen": "2026-12-09T17:33:57.631525+00:00",
+      "last_seen": "2026-12-10T06:57:10.648713+00:00",
       "score": 18,
       "flags": [
         "+4:proof-of-work",
@@ -106,7 +190,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602222.0",
       "published": null,
       "first_seen": "2026-12-09T07:15:43.533239+00:00",
-      "last_seen": "2026-12-09T12:57:25.090840+00:00",
+      "last_seen": "2026-12-10T01:16:44.451336+00:00",
       "score": 33,
       "flags": [
         "+9:no premine",
@@ -133,7 +217,7 @@
       "url": "https://bitcointalk.org/index.php?topic=4312695.0",
       "published": null,
       "first_seen": "2026-12-09T06:44:38.992187+00:00",
-      "last_seen": "2026-12-09T17:33:39.156499+00:00",
+      "last_seen": "2026-12-10T06:56:50.775014+00:00",
       "score": 15,
       "flags": [
         "+2:launch",
@@ -151,7 +235,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602198.0",
       "published": null,
       "first_seen": "2026-12-09T03:39:33.683283+00:00",
-      "last_seen": "2026-12-09T17:33:58.652256+00:00",
+      "last_seen": "2026-12-09T20:08:48.229576+00:00",
       "score": 40,
       "flags": [
         "+9:no premine",
@@ -178,7 +262,7 @@
       "url": "https://github.com/vidichain/vidi",
       "published": "2026-12-08T13:43:09Z",
       "first_seen": "2026-12-08T15:21:30.138876+00:00",
-      "last_seen": "2026-12-09T17:33:13.721366+00:00",
+      "last_seen": "2026-12-10T06:56:24.358934+00:00",
       "score": 16,
       "flags": [
         "+2:launch",
@@ -188,7 +272,7 @@
         "+4:inference",
         "+2:post-quantum"
       ],
-      "snippet": "VIDI - Mine on the level. AI work, human vidi. Fair-launch PoW where mining is real LLM inference, verified bit-for-bit. created 2026-12-08T13:43:09Z updated 2026-12-08T14:02:00Z language None topics blockchain fair-launch llm ml-dsa post-quantum proof-of-work rust"
+      "snippet": "VIDI - Mine on the level. AI work, human vidi. Fair-launch PoW where mining is real LLM inference, verified bit-for-bit. created 2026-12-08T13:43:09Z updated 2026-12-09T19:58:45Z language None topics blockchain fair-launch llm ml-dsa post-quantum proof-of-work rust"
     },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
@@ -196,7 +280,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602144.0",
       "published": null,
       "first_seen": "2026-12-08T11:46:08.833092+00:00",
-      "last_seen": "2026-12-09T17:33:52.788207+00:00",
+      "last_seen": "2026-12-09T19:07:19.498042+00:00",
       "score": 40,
       "flags": [
         "+9:no premine",
@@ -261,7 +345,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602090.0",
       "published": null,
       "first_seen": "2026-12-07T22:24:24.334334+00:00",
-      "last_seen": "2026-12-09T17:33:50.555130+00:00",
+      "last_seen": "2026-12-09T20:40:01.044705+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -304,7 +388,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601896.0",
       "published": null,
       "first_seen": "2026-12-07T15:45:00.982878+00:00",
-      "last_seen": "2026-12-09T17:33:59.728893+00:00",
+      "last_seen": "2026-12-10T06:57:11.679463+00:00",
       "score": 27,
       "flags": [
         "+5:mainnet",
@@ -345,7 +429,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602010.0",
       "published": null,
       "first_seen": "2026-12-07T04:25:05.334103+00:00",
-      "last_seen": "2026-12-09T17:33:43.248719+00:00",
+      "last_seen": "2026-12-10T02:18:33.621586+00:00",
       "score": 51,
       "flags": [
         "+9:no premine",
@@ -474,7 +558,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601888.0",
       "published": null,
       "first_seen": "2026-12-06T00:11:58.471850+00:00",
-      "last_seen": "2026-12-09T17:33:34.320011+00:00",
+      "last_seen": "2026-12-10T06:56:54.486867+00:00",
       "score": 37,
       "flags": [
         "+9:no premine",
@@ -502,7 +586,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-05T03:13:12.182919+00:00",
-      "last_seen": "2026-12-09T17:33:48.334374+00:00",
+      "last_seen": "2026-12-09T21:41:20.861818+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -534,7 +618,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-29250747163",
       "published": "2026-12-04T21:04:44Z",
       "first_seen": "2026-12-05T21:38:54.365078+00:00",
-      "last_seen": "2026-12-09T17:33:25.928198+00:00",
+      "last_seen": "2026-12-10T06:56:35.718387+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -552,7 +636,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601754.0",
       "published": null,
       "first_seen": "2026-12-04T14:25:42.167108+00:00",
-      "last_seen": "2026-12-09T17:33:37.886324+00:00",
+      "last_seen": "2026-12-10T06:56:49.511912+00:00",
       "score": 30,
       "flags": [
         "+9:no premine",
@@ -577,7 +661,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601717.0",
       "published": null,
       "first_seen": "2026-12-04T08:16:59.184823+00:00",
-      "last_seen": "2026-12-09T14:29:07.751826+00:00",
+      "last_seen": "2026-12-10T06:56:43.699125+00:00",
       "score": 26,
       "flags": [
         "+5:mainnet",
@@ -712,7 +796,7 @@
       "url": "https://github.com/qubiqoin/qubiqoin",
       "published": "2026-12-03T17:30:26Z",
       "first_seen": "2026-12-03T22:28:42.216821+00:00",
-      "last_seen": "2026-12-09T17:33:11.140044+00:00",
+      "last_seen": "2026-12-10T06:56:21.856290+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -916,8 +1000,8 @@
       "url": "https://bitcointalk.org/index.php?topic=5595967.0",
       "published": null,
       "first_seen": "2026-12-01T11:54:46.475423+00:00",
-      "last_seen": "2026-12-09T17:33:47.102698+00:00",
-      "score": 25,
+      "last_seen": "2026-12-10T06:56:58.371268+00:00",
+      "score": 19,
       "flags": [
         "+5:mainnet",
         "+5:genesis",
@@ -930,8 +1014,6 @@
         "+2:mining",
         "+3:block reward",
         "+2:emission",
-        "+3:compute",
-        "+3:optimization",
         "+2:post-quantum",
         "+1:decentralized",
         "+1:p2p",
@@ -1210,7 +1292,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600938.0",
       "published": null,
       "first_seen": "2026-11-25T19:21:32.786901+00:00",
-      "last_seen": "2026-12-09T17:33:49.513195+00:00",
+      "last_seen": "2026-12-10T06:56:47.113021+00:00",
       "score": 24,
       "flags": [
         "+9:zero premine",
@@ -1513,7 +1595,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-20745672886",
       "published": "2026-11-20T09:38:04Z",
       "first_seen": "2026-11-20T09:45:43.792789+00:00",
-      "last_seen": "2026-12-09T17:33:25.935596+00:00",
+      "last_seen": "2026-12-10T06:56:35.725535+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1662,7 +1744,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600319.0",
       "published": null,
       "first_seen": "2026-11-19T01:25:09.835208+00:00",
-      "last_seen": "2026-12-09T10:22:00.478904+00:00",
+      "last_seen": "2026-12-10T06:57:04.074860+00:00",
       "score": 44,
       "flags": [
         "+9:no premine",
@@ -1734,98 +1816,6 @@
         "-8:premine"
       ],
       "snippet": "Hey everyone! Using LLMs, I've been working on a new cryptocurrency called Monario (MONAR) and wanted to introduce it here before the official launch. Monario is a Proof-of-Work cryptocurrency focused on CPU mining, financial privacy, and fair distribution. The goal is to build something practical and sustainable, without unnecessary hype or complicated tokenomics. Current specifications: Algorithm: RandomX (CPU-friendly) Block time: 90 seconds Maximum block size: 5 MB Initial reward: 7.7 MONAR Main emission: 21 million MONAR over approximately 15 years Tail emission: 0.2 MONAR/block thereafter (less than a million coin emission per decade) Difficulty adjustment: ASERT with a 6-hour half-lif"
-    },
-    {
-      "source": "bitcointalk:Mining (Altcoins)",
-      "title": "Quinvium (QU)  new Ethash GPU coin, solo or pool, no premine",
-      "url": "https://bitcointalk.org/index.php?topic=5600221.0",
-      "published": null,
-      "first_seen": "2026-11-17T21:14:21.350155+00:00",
-      "last_seen": "2026-12-09T17:34:00.778386+00:00",
-      "score": 15,
-      "flags": [
-        "+9:no premine",
-        "+5:mainnet",
-        "+4:proof-of-work",
-        "+2:miner",
-        "-8:dev fee",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "Quinvium is a new Ethash proof-of-work chain (mainnet since 14 Nov 2026, no premine, no dev fee). Network hashrate is still low, so a single GPU finds blocks. How to mine: - Easiest: the Quinvium app (macOS, Windows) has a wallet, full node and GPU miner: https://quinvium.com/download/ - Pool (1% fee, payouts by the contract on chain): stratum+tcp://pool.quinvium.com:4444, user = your wallet address - Solo: run a node (app or CLI) and point any Ethash Stratum miner (lolMiner, T-Rex, TeamRedMiner) at it, port 3333 Specs: 15 s blocks, 4 QU reward, halving every 8M blocks, max supply 64M. Explorer with pool and miner stats: https://explorer.quinvium.com/pools Full announcement: https://bitcoint"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] Quinvium (QU) | GPU PoW (Ethash) | EVM smart contracts | No premine | Main",
-      "url": "https://bitcointalk.org/index.php?topic=5600215.0",
-      "published": null,
-      "first_seen": "2026-11-17T19:42:57.524754+00:00",
-      "last_seen": "2026-12-09T17:33:54.008162+00:00",
-      "score": 32,
-      "flags": [
-        "+9:no premine",
-        "+7:fair launch",
-        "+6:no ico",
-        "+5:mainnet",
-        "+2:launch",
-        "+1:testnet",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+1:p2p",
-        "-7:ico",
-        "-8:dev fee",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "Quinvium (QU) A programmable proof-of-work blockchain mined on graphics cards No company, no owner, no marketing budget. Please do not send offers for paid listings, promotion, bounties, audits or market making: the answer is always no, and nobody can sell anything \"on behalf of Quinvium\". What it is Quinvium is its own Layer 1 network: Ethash proof-of-work for GPU miners and an EVM, so Solidity contracts, MetaMask, ethers.js and Hardhat work as they are. The network ships with apps for everyday use: notary, credentials, supply chain, escrow, voting, .qu names, NFTs, multisig and tokens. Fair launch Mainnet since 14 November 2026, 00:00 CET No premine, no dev fee, no ICO, no admin keys Fees "
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[PRE-ANN] Spek | Post-quantum unbonded proof of stake | Testnet soon",
-      "url": "https://bitcointalk.org/index.php?topic=5600208.0",
-      "published": null,
-      "first_seen": "2026-11-17T18:40:34.198009+00:00",
-      "last_seen": "2026-12-09T17:33:35.383345+00:00",
-      "score": 26,
-      "flags": [
-        "+7:no presale",
-        "+6:no ico",
-        "+6:no token sale",
-        "+5:genesis",
-        "+2:launch",
-        "+1:testnet",
-        "+2:open source",
-        "+2:miner",
-        "+3:block reward",
-        "+2:post-quantum",
-        "+5:pre-ann",
-        "-8:presale",
-        "-7:ico"
-      ],
-      "snippet": "This post was drafted by me and edited by Claude. The whole project was built with Claude Code. Spek is a new blockchain, written from scratch in Rust, built entirely with Claude Code over the last 18 months. The code was built and reviewed only by Claude. There has been no independent human security audit. Anthropic is not a partner and doesn't endorse it. Unbonded stake After the 45-day launch phase, a key is eligible while its stake address holds one output worth at least 80% of the block reward, at least about a day old. A block reward is 50 coins. Nothing is locked and nothing is slashed. The output stays an ordinary coin; spending it ends eligibility. No validator set, no registration,"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] (PSY) PSYROB - block-DAG network with CPU mining (Argon2d/Fair launch)",
-      "url": "https://bitcointalk.org/index.php?topic=5600164.0",
-      "published": null,
-      "first_seen": "2026-11-17T10:27:40.787672+00:00",
-      "last_seen": "2026-11-20T16:57:15.854214+00:00",
-      "score": 31,
-      "flags": [
-        "+7:fair launch",
-        "+2:launch",
-        "+2:open source",
-        "+4:proof-of-work",
-        "+4:cpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+2:emission",
-        "+3:compute",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "ABOUT PSYROB PSYROB is an independent cryptocurrency project focused on accessible CPU mining, modern blockchain technology, and fair participation. Our goal is to make cryptocurrency mining accessible to ordinary users, allowing anyone with a compatible computer to participate in securing the network and earning PSY coins. PSYROB combines GHOSTDAG consensus with the Argon2d Proof-of-Work algorithm to create a blockchain built around parallel block processing and CPU mining. TECHNICAL FEATURES Consensus: GHOSTDAG (BlockDAG architecture). Mining Algorithm: Argon2d. Mining: CPU only. Block Time: Approximately 10 seconds. GHOSTDAG Parameter: k = 18. Maximum Supply: 1,000,000,000 PSY. Open Sourc"
     }
   ],
   "announcement_backtraces": [],
@@ -1836,7 +1826,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-09T17:34:16.915832+00:00",
+      "checked": "2026-12-10T06:57:26.166031+00:00",
       "last_state_change": null
     },
     {
@@ -1844,7 +1834,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-09T17:34:08.905619+00:00",
+      "checked": "2026-12-10T06:57:18.156563+00:00",
       "last_state_change": null
     },
     {
@@ -1852,7 +1842,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-09T17:34:12.911159+00:00",
+      "checked": "2026-12-10T06:57:22.162138+00:00",
       "last_state_change": null
     }
   ]
