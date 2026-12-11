@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-10T07:08:28.779839+00:00",
+  "generated_at": "2026-12-10T23:59:26.106183+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,155 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN][KawPoW|Scrypt|SHA-256] Altbase Network Mainnet Launch | ALTB / ALTCS",
+      "url": "https://bitcointalk.org/index.php?topic=5602499.0",
+      "published": null,
+      "first_seen": "2026-12-10T22:51:35.588884+00:00",
+      "last_seen": "2026-12-10T23:53:01.548018+00:00",
+      "score": 20,
+      "flags": [
+        "+5:mainnet",
+        "+2:launch",
+        "+4:proof of work",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "Altbase Network mainnet is live ◆ ◆ ◆ Public mining is open. You can run your own node and browse blocks, transactions, and addresses in the explorer. Altbase Network uses proof of work. Network details Altbase (ALTB) uses an account-based ledger. It is used for transfers, gas fees, and EVM smart contracts, with 18 decimal places. Altbase Cash (ALTCS) is designed for payments. It uses an unspent transaction output (UTXO) model, with 3 decimal places. The target block interval is 5 seconds . The Chain ID is 746202601 . Coin issuance began with mining. The network documentation covers reward unlocks, conversions between ALTB and ALTCS, and manual ALTB burns. Mining and Stratum settings KawPoW "
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN][PoW] Altbase Network Mainnet Launch | ALTB / ALTCS",
+      "url": "https://bitcointalk.org/index.php?topic=5602499.0",
+      "published": null,
+      "first_seen": "2026-12-10T22:20:32.577000+00:00",
+      "last_seen": "2026-12-10T22:20:32.577000+00:00",
+      "score": 20,
+      "flags": [
+        "+5:mainnet",
+        "+2:launch",
+        "+4:proof of work",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "Altbase Network mainnet is live ◆ ◆ ◆ Public mining is open. You can run your own node and browse blocks, transactions, and addresses in the explorer. Altbase Network uses proof of work. Network details Altbase (ALTB) uses an account-based ledger. It is used for transfers, gas fees, and EVM smart contracts, with 18 decimal places. Altbase Cash (ALTCS) is designed for payments. It uses an unspent transaction output (UTXO) model, with 3 decimal places. The target block interval is 5 seconds . The Chain ID is 746202601 . Coin issuance began with mining. The network documentation covers reward unlocks, conversions between ALTB and ALTCS, and manual ALTB burns. Mining and Stratum settings KawPoW "
+    },
+    {
+      "source": "bitcointalk:Mining (Altcoins)",
+      "title": "[BLOZ] CPU mining income per kH/s on an ordinary PC - method and public numbers (RandomX, 10 Dec 202",
+      "url": "https://bitcointalk.org/index.php?topic=5602493.0",
+      "published": null,
+      "first_seen": "2026-12-10T20:48:48.323837+00:00",
+      "last_seen": "2026-12-10T23:53:08.757972+00:00",
+      "score": 15,
+      "flags": [
+        "+5:block zero",
+        "+2:pow",
+        "+4:cpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+2:emission",
+        "-5:points"
+      ],
+      "snippet": "Estimating CPU mining income per kH/s for Block Zero (BLOZ), with the inputs so you can check them This is a method note for people who want to judge CPU mining of a small RandomX chain before they start. The project announcement is in the BLOZ thread: https://bitcointalk.org/index.php?topic=5586152.0 . Numbers below were read on 10 Dec 2026, ~20:30 UTC from public endpoints. Inputs Algorithm: RandomX variant (rx/blockzero), CPU only, no GPU or ASIC needed. Network hashrate, 24 h average (144 blocks): 1.338 MH/s (pool.bloz.org/api/ui/overview, network_windows). Short windows (5 min, 60 min) swing between roughly 0.9 and 26 MH/s because of single blocks, so they are not usable for planning. B"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] z0 | Post-Quantum Privacy | Native ZK | Merged PoW | PoS Finality | 12 Dec",
+      "url": "https://bitcointalk.org/index.php?topic=5601717.0",
+      "published": null,
+      "first_seen": "2026-12-10T19:45:49.727998+00:00",
+      "last_seen": "2026-12-10T23:52:52.336285+00:00",
+      "score": 24,
+      "flags": [
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:launch",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+2:privacy",
+        "+2:post-quantum",
+        "-5:points"
+      ],
+      "snippet": "z0 Private cash. Protected by design. Website | Docs | Explorer | Pool | GitHub | Discord | X z0 is an independent Layer 1 payment network written in Rust. Every payment is shielded by a zero-knowledge proof, every primitive in the spending path is chosen to resist a quantum adversary, and settlement becomes final through stake checkpoints on top of merge-mined Proof-of-Work. This post describes the design, the launch and the path ahead. Mainnet launches on 12 December at 00:00 UTC. Why A payment network makes two promises. Only the owner can spend, and a settled payment stays settled. The first promise rests on the hardness of a signature scheme. The second rests on the cost of rewriting hi"
+    },
+    {
+      "source": "github-events",
+      "title": "nockchain/nockchain: PullRequestReviewEvent 22982733710",
+      "url": "https://github.com/nockchain/nockchain#event-22982733710",
+      "published": "2026-12-10T16:05:52Z",
+      "first_seen": "2026-12-10T16:09:49.574133+00:00",
+      "last_seen": "2026-12-10T17:11:31.920378+00:00",
+      "score": 13,
+      "flags": [
+        "+5:mainnet",
+        "+2:launch",
+        "+2:pow",
+        "+2:mining",
+        "+2:privacy"
+      ],
+      "snippet": "{\"review\": {\"id\": 6283552823, \"node_id\": \"PRR_kwDOOiend88AAAABdodoNw\", \"user\": {\"login\": \"tacryt-socryp\", \"id\": 1377557, \"node_id\": \"MDQ6VXNlcjEzNzc1NTc=\", \"avatar_url\": \"https://avatars.githubusercontent.com/u/1377557?v=4\", \"gravatar_id\": \"\", \"url\": \"https://api.github.com/users/tacryt-socryp\", \"html_url\": \"https://github.com/tacryt-socryp\", \"followers_url\": \"https://api.github.com/users/tacryt-socryp/followers\", \"following_url\": \"https://api.github.com/users/tacryt-socryp/following{/other_user}\", \"gists_url\": \"https://api.github.com/users/tacryt-socryp/gists{/gist_id}\", \"starred_url\": \"https://api.github.com/users/tacryt-socryp/starred{/owner}{/repo}\", \"subscriptions_url\": \"https://api.git"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN][FDCX] FearDC - fair-launch GPU proof-of-work, no premine, no dev tax",
+      "url": "https://bitcointalk.org/index.php?topic=5602424.0",
+      "published": null,
+      "first_seen": "2026-12-10T14:37:28.607953+00:00",
+      "last_seen": "2026-12-10T23:53:03.767988+00:00",
+      "score": 45,
+      "flags": [
+        "+9:no premine",
+        "+7:fair launch",
+        "+6:no ico",
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:launch",
+        "+1:testnet",
+        "+4:proof-of-work",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+2:emission",
+        "+1:p2p",
+        "-7:ico",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "FearDC (FDCX) A fair-launch proof-of-work coin mined on home GPUs, with its own hash. No premine, no ICO, no dev tax. Every coin is mined. Website | Explorer | Pool & Miner | FearDC Client | GitHub | Discord Specs Name / Ticker FearDC / FDCX Algorithm FDCXHash, made for graphics cards Block time 60 seconds Difficulty ASERT, new difficulty every block, half-life 288 blocks (4.8 hours) Block reward 64 FDCX, the same for every block (no halving) Emission Blocks 1 to 52,116,287 (about 99 years), after that fees only Max supply 3,335,442,368 FDCX Smallest unit 0.00000001 FDCX (8 decimals) Launch 6 December 2026, 18:00 UTC. The genesis block pays 0 FDCX. Addresses fdcx1... (bech32) Ports P2P 3327,"
+    },
+    {
+      "source": "bitcointalk:Mining (Altcoins)",
+      "title": "[ANN] Progminer, our first mining software for ProgPoW is now ready to roll!",
+      "url": "https://bitcointalk.org/index.php?topic=5095346.0",
+      "published": null,
+      "first_seen": "2026-12-10T09:31:11.064718+00:00",
+      "last_seen": "2026-12-10T23:53:09.945997+00:00",
+      "score": 16,
+      "flags": [
+        "+5:mainnet",
+        "+2:launch",
+        "+1:testnet",
+        "+2:open source",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining"
+      ],
+      "snippet": "original post: https://medium.com/ethereumprogpow/progminer-our-first-mining-software-to-support-progpow-is-now-ready-to-roll-fbb2d02797ca Dear GPU miners! Today, I am pleased to announce the public launch of Progminer, mining software to support ProgPoW mining! Based on the latest version of Ethminer software Progminer provides a powerful, stable, open source mining tool to connect mining pools and mine coins on ProgPoW. Currently Progminer is the only mining software that supports the latest spec of ProgPoW ( v0.9.2 ) , and Progminer is the only software to support mining on ethereum-like networks with commodity hardwares. As wed some QAs and bug fixes since the first version of Progminer"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN] Shbeeb Coin (SHBC) | GPU mining that trains AI | no premine, no ICO",
       "url": "https://bitcointalk.org/index.php?topic=5602341.0",
       "published": null,
       "first_seen": "2026-12-10T02:50:01.266219+00:00",
-      "last_seen": "2026-12-10T06:57:01.674895+00:00",
+      "last_seen": "2026-12-10T13:36:00.915934+00:00",
       "score": 40,
       "flags": [
         "+9:no premine",
@@ -38,7 +182,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602343.0",
       "published": null,
       "first_seen": "2026-12-10T02:50:00.093588+00:00",
-      "last_seen": "2026-12-10T06:57:00.652127+00:00",
+      "last_seen": "2026-12-10T13:35:59.895254+00:00",
       "score": 27,
       "flags": [
         "+9:no premine",
@@ -58,7 +202,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601297.0",
       "published": null,
       "first_seen": "2026-12-10T00:15:23.910096+00:00",
-      "last_seen": "2026-12-10T06:57:05.287450+00:00",
+      "last_seen": "2026-12-10T13:05:18.190274+00:00",
       "score": 22,
       "flags": [
         "+9:no premine",
@@ -76,8 +220,8 @@
       "url": "https://bitcointalk.org/index.php?topic=5602219.0",
       "published": null,
       "first_seen": "2026-12-09T21:41:19.644097+00:00",
-      "last_seen": "2026-12-10T06:56:55.550902+00:00",
-      "score": 13,
+      "last_seen": "2026-12-10T15:08:36.936789+00:00",
+      "score": 16,
       "flags": [
         "+9:no premine",
         "+2:pow",
@@ -86,11 +230,12 @@
         "+2:mining",
         "+2:emission",
         "+2:post-quantum",
+        "+3:no exchange",
         "-8:dev fee",
         "-5:points",
         "+3:runnable-artifact"
       ],
-      "snippet": "**What it is** Quidcoin is a Bitcoin Core fork in which every coin is locked by a post-quantum signature from block 1. The name comes from *quid pro quo*: something for something. There's no company, no team wallet and no roadmap of promises. The chain runs, and you can mine it. **Why it is different** - **Safest post-quantum choice:** SLH-DSA-256s (NIST FIPS 205, Level 5). It relies only on hash functions, with no new maths to trust. Lattice and isogeny schemes give smaller signatures but rest on younger assumptions. - **Home CPU mining:** RandomX. No ASIC exists for it, and a normal PC can take part. - **Fair:** no premine, no admin keys, no dev fee, no checkpoints. - **Simple:** Bitcoin U"
+      "snippet": "Community-based and decentralised. Quidcoin started with one person and a few nodes. The goal is to move it from one or a few people to many. There's no company, and the developer runs no exchange or market and takes no part in pricing. Please help spread it: run a node, host a mirror of the files, run an explorer, review the code, and set up trading if you want it. Mined QDC unlocks after 500 blocks (~42 h). If you run an always-on node, please post its onion address in this topic. Report bugs here. Essential files (all at https://github.com/ninigem74-source/quidcoin/tree/HEAD/release-files ) Windows x64: Quidcoin-windows-x64.zip Linux x86_64: Quidcoin-linux-x86_64.tar.gz Linux ARM64: Quidc"
     },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
@@ -98,7 +243,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602281.0",
       "published": null,
       "first_seen": "2026-12-09T17:33:45.484804+00:00",
-      "last_seen": "2026-12-10T06:56:44.855166+00:00",
+      "last_seen": "2026-12-10T23:52:54.667900+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -171,7 +316,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602244.0",
       "published": null,
       "first_seen": "2026-12-09T12:57:27.976791+00:00",
-      "last_seen": "2026-12-10T06:57:10.648713+00:00",
+      "last_seen": "2026-12-10T23:53:12.234845+00:00",
       "score": 18,
       "flags": [
         "+4:proof-of-work",
@@ -190,7 +335,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602222.0",
       "published": null,
       "first_seen": "2026-12-09T07:15:43.533239+00:00",
-      "last_seen": "2026-12-10T01:16:44.451336+00:00",
+      "last_seen": "2026-12-10T23:53:04.925067+00:00",
       "score": 33,
       "flags": [
         "+9:no premine",
@@ -217,7 +362,7 @@
       "url": "https://bitcointalk.org/index.php?topic=4312695.0",
       "published": null,
       "first_seen": "2026-12-09T06:44:38.992187+00:00",
-      "last_seen": "2026-12-10T06:56:50.775014+00:00",
+      "last_seen": "2026-12-10T18:13:13.758627+00:00",
       "score": 15,
       "flags": [
         "+2:launch",
@@ -262,7 +407,7 @@
       "url": "https://github.com/vidichain/vidi",
       "published": "2026-12-08T13:43:09Z",
       "first_seen": "2026-12-08T15:21:30.138876+00:00",
-      "last_seen": "2026-12-10T06:56:24.358934+00:00",
+      "last_seen": "2026-12-10T23:21:38.179671+00:00",
       "score": 16,
       "flags": [
         "+2:launch",
@@ -388,7 +533,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601896.0",
       "published": null,
       "first_seen": "2026-12-07T15:45:00.982878+00:00",
-      "last_seen": "2026-12-10T06:57:11.679463+00:00",
+      "last_seen": "2026-12-10T23:53:13.258831+00:00",
       "score": 27,
       "flags": [
         "+5:mainnet",
@@ -558,7 +703,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601888.0",
       "published": null,
       "first_seen": "2026-12-06T00:11:58.471850+00:00",
-      "last_seen": "2026-12-10T06:56:54.486867+00:00",
+      "last_seen": "2026-12-10T11:03:18.417539+00:00",
       "score": 37,
       "flags": [
         "+9:no premine",
@@ -586,7 +731,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-05T03:13:12.182919+00:00",
-      "last_seen": "2026-12-09T21:41:20.861818+00:00",
+      "last_seen": "2026-12-10T23:53:06.325556+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -618,7 +763,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-29250747163",
       "published": "2026-12-04T21:04:44Z",
       "first_seen": "2026-12-05T21:38:54.365078+00:00",
-      "last_seen": "2026-12-10T06:56:35.718387+00:00",
+      "last_seen": "2026-12-10T23:52:44.471394+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -636,7 +781,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601754.0",
       "published": null,
       "first_seen": "2026-12-04T14:25:42.167108+00:00",
-      "last_seen": "2026-12-10T06:56:49.511912+00:00",
+      "last_seen": "2026-12-10T23:52:58.365150+00:00",
       "score": 30,
       "flags": [
         "+9:no premine",
@@ -661,7 +806,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601717.0",
       "published": null,
       "first_seen": "2026-12-04T08:16:59.184823+00:00",
-      "last_seen": "2026-12-10T06:56:43.699125+00:00",
+      "last_seen": "2026-12-10T19:15:06.074138+00:00",
       "score": 26,
       "flags": [
         "+5:mainnet",
@@ -796,7 +941,7 @@
       "url": "https://github.com/qubiqoin/qubiqoin",
       "published": "2026-12-03T17:30:26Z",
       "first_seen": "2026-12-03T22:28:42.216821+00:00",
-      "last_seen": "2026-12-10T06:56:21.856290+00:00",
+      "last_seen": "2026-12-10T23:21:35.613685+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -1000,7 +1145,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5595967.0",
       "published": null,
       "first_seen": "2026-12-01T11:54:46.475423+00:00",
-      "last_seen": "2026-12-10T06:56:58.371268+00:00",
+      "last_seen": "2026-12-10T14:06:20.408989+00:00",
       "score": 19,
       "flags": [
         "+5:mainnet",
@@ -1292,7 +1437,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600938.0",
       "published": null,
       "first_seen": "2026-11-25T19:21:32.786901+00:00",
-      "last_seen": "2026-12-10T06:56:47.113021+00:00",
+      "last_seen": "2026-12-10T23:52:53.481208+00:00",
       "score": 24,
       "flags": [
         "+9:zero premine",
@@ -1508,7 +1653,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600629.0",
       "published": null,
       "first_seen": "2026-11-22T10:54:44.002337+00:00",
-      "last_seen": "2026-12-09T03:39:28.669459+00:00",
+      "last_seen": "2026-12-10T23:53:00.534897+00:00",
       "score": 28,
       "flags": [
         "+5:genesis",
@@ -1595,7 +1740,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-20745672886",
       "published": "2026-11-20T09:38:04Z",
       "first_seen": "2026-11-20T09:45:43.792789+00:00",
-      "last_seen": "2026-12-10T06:56:35.725535+00:00",
+      "last_seen": "2026-12-10T23:52:44.478165+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1647,175 +1792,6 @@
         "-8:treasury allocation"
       ],
       "snippet": "FLINTCHAIN (FLINT) Where Worlds Ignite. Gaming First. Decentralization by Design. ━━━━━━━━━━━━━━━━━━━━━━━━━━━━ A GAMING ECOSYSTEM POWERED BY DECENTRALIZED PROOF-OF-WORK MAINNET LAUNCH  DATE TO BE ANNOUNCED GPU-Mineable PoW  ASIC-Resistant Design  EVM Compatible  5-Second Target Blocks ━━━━━━━━━━━━━━━━━━━━━━━━━━━━ X / Twitter | Discord | Telegram Announcements | Telegram Community INTRODUCING FLINTCHAIN FlintChain is an independent, gaming-focused Layer 1 blockchain built around decentralized Proof-of-Work. Our vision is to create an interconnected gaming ecosystem where players can explore persistent worlds, build civilizations, compete, trade, and participate in digital economies powere"
-    },
-    {
-      "source": "github-events",
-      "title": "btxchain/btx: PullRequestReviewEvent 20647709409",
-      "url": "https://github.com/btxchain/btx#event-20647709409",
-      "published": "2026-11-19T13:56:34Z",
-      "first_seen": "2026-11-19T14:15:26.640500+00:00",
-      "last_seen": "2026-11-20T09:45:46.452809+00:00",
-      "score": 14,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:pow",
-        "+2:privacy"
-      ],
-      "snippet": "{\"review\": {\"id\": 5976325489, \"node_id\": \"PRR_kwDOR8Ja_88AAAABZDd9cQ\", \"user\": {\"login\": \"dr-chambre\", \"id\": 181110879, \"node_id\": \"U_kgDOCsuIXw\", \"avatar_url\": \"https://avatars.githubusercontent.com/u/181110879?v=4\", \"gravatar_id\": \"\", \"url\": \"https://api.github.com/users/dr-chambre\", \"html_url\": \"https://github.com/dr-chambre\", \"followers_url\": \"https://api.github.com/users/dr-chambre/followers\", \"following_url\": \"https://api.github.com/users/dr-chambre/following{/other_user}\", \"gists_url\": \"https://api.github.com/users/dr-chambre/gists{/gist_id}\", \"starred_url\": \"https://api.github.com/users/dr-chambre/starred{/owner}{/repo}\", \"subscriptions_url\": \"https://api.github.com/users/dr-chambre/"
-    },
-    {
-      "source": "github-events",
-      "title": "btxchain/btx: PullRequestReviewEvent 20647707039",
-      "url": "https://github.com/btxchain/btx#event-20647707039",
-      "published": "2026-11-19T13:56:33Z",
-      "first_seen": "2026-11-19T14:15:26.644645+00:00",
-      "last_seen": "2026-11-20T07:13:46.250343+00:00",
-      "score": 14,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:pow",
-        "+2:privacy"
-      ],
-      "snippet": "{\"review\": {\"id\": 5976325489, \"node_id\": \"PRR_kwDOR8Ja_88AAAABZDd9cQ\", \"user\": {\"login\": \"dr-chambre\", \"id\": 181110879, \"node_id\": \"U_kgDOCsuIXw\", \"avatar_url\": \"https://avatars.githubusercontent.com/u/181110879?v=4\", \"gravatar_id\": \"\", \"url\": \"https://api.github.com/users/dr-chambre\", \"html_url\": \"https://github.com/dr-chambre\", \"followers_url\": \"https://api.github.com/users/dr-chambre/followers\", \"following_url\": \"https://api.github.com/users/dr-chambre/following{/other_user}\", \"gists_url\": \"https://api.github.com/users/dr-chambre/gists{/gist_id}\", \"starred_url\": \"https://api.github.com/users/dr-chambre/starred{/owner}{/repo}\", \"subscriptions_url\": \"https://api.github.com/users/dr-chambre/"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[MAINNET DEC 1] Mercatura (MCA) | MercaHash | ML-DSA-65 PQ | Adaptive Emission",
-      "url": "https://bitcointalk.org/index.php?topic=5595967.0",
-      "published": null,
-      "first_seen": "2026-11-19T04:29:57.254070+00:00",
-      "last_seen": "2026-12-01T11:23:35.512137+00:00",
-      "score": 23,
-      "flags": [
-        "+9:no premine",
-        "+6:no ico",
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:launch",
-        "+1:testnet",
-        "+4:proof of work",
-        "+4:proof-of-work",
-        "+4:gpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+2:emission",
-        "+2:post-quantum",
-        "+1:decentralized",
-        "+1:p2p",
-        "-7:ico",
-        "-10:founder allocation",
-        "-8:developer fee",
-        "-8:premine",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "MERCATURA MCA Proof of Work  MercaHash  ML-DSA-65 Post-Quantum Authorization  Adaptive Emission MAINNET LAUNCH SCHEDULED: DECEMBER 1, 2026  05:00 UTC Tuesday  05:00 UTC  The announced December 1 launch schedule remains subject to final consensus and genesis validation, CI checks, network infrastructure, release testing and launch readiness. PUBLIC TESTNET LIVE  CORE v0.1.4 Mainnet is not live yet. Testnet MCA is for testing only and has no monetary value. What is Mercatura? Mercatura (MCA) is an independent proof-of-work cryptocurrency developed from a modern Bitcoin Core foundation. The network is built around several core principles:  Pure Proof of Work  MercaHash mining with inte"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] ARMax ($ARM) - fair-launch PoW Layer 1 for Android phones - PUBLIC TESTNET",
-      "url": "https://bitcointalk.org/index.php?topic=5600321.0",
-      "published": null,
-      "first_seen": "2026-11-19T01:25:10.859860+00:00",
-      "last_seen": "2026-11-20T08:45:11.363190+00:00",
-      "score": 24,
-      "flags": [
-        "+9:no premine",
-        "+7:fair launch",
-        "+7:no presale",
-        "+2:launch",
-        "+1:testnet",
-        "+4:proof of work",
-        "+2:pow",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+1:p2p",
-        "-8:presale",
-        "-8:team allocation"
-      ],
-      "snippet": "ARMax ($ARM) is an experimental Layer 1 with proof of work designed to be mined on ARM64 Android phones, with a 100% fair launch: no premine, no presale, no team allocation, no airdrop promises. Status: public testnet. Unaudited. Testnet coins have no value and the network may be reset. Please do not treat this as an investment. Parameters Block time: 300 s Max supply: 21,000,000 ARM, 8 decimals Block reward: 25 ARM, halving every 420,000 blocks (~4 years) PoW: memory-hard VM, 384 MiB per mining thread, AES/NEON friendly Difficulty: LWMA, window of 30 blocks Pool: optional P2Pool-style sharechain (no pool operator, payouts in the coinbase) Per-address damper: rewards above 40 H/s per address"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] Orien (ORN) | Quantum-proof, instant payments | No premine | RandomX CPU",
-      "url": "https://bitcointalk.org/index.php?topic=5600319.0",
-      "published": null,
-      "first_seen": "2026-11-19T01:25:09.835208+00:00",
-      "last_seen": "2026-12-10T06:57:04.074860+00:00",
-      "score": 44,
-      "flags": [
-        "+9:no premine",
-        "+7:no presale",
-        "+5:genesis",
-        "+2:launch",
-        "+2:open source",
-        "+2:pow",
-        "+4:cpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+3:compute",
-        "+2:privacy",
-        "+2:post-quantum",
-        "+3:not listed",
-        "-8:presale",
-        "+4:dated-launch",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "Orien (ORN) A quantum-proof cryptocurrency with no blocks. Payments are final in a fraction of a second. Website | Explorer | Technical paper | Source code | iPhone app (TestFlight) | Discord | X In short Live since 14 November 2026. The network started with zero coins. On day four (18 November): about 195,000 ORN mined, 23 miners in the last hour and 33 wallets holding ORN. Watch it live on the explorer . No premine, no presale, no founder's share. The genesis file has no starting balances. Every ORN is mined. Provably fair start. The start was tied to a Bitcoin block named in advance: block 975,847. That block's hash is part of the network's identity, and the identity seeds the first hour'"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] [PPC] PoolPayCoin -NO PREMINE- RandomX + ASERT / Fair-Launch CPU-Only Coin",
-      "url": "https://bitcointalk.org/index.php?topic=5600316.0",
-      "published": null,
-      "first_seen": "2026-11-19T00:24:20.684994+00:00",
-      "last_seen": "2026-11-20T07:44:11.544716+00:00",
-      "score": 41,
-      "flags": [
-        "+9:no premine",
-        "+5:mainnet",
-        "+5:genesis",
-        "+5:block 0",
-        "+2:launch",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+3:no exchange",
-        "-8:premine",
-        "+4:dated-launch",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "PoolPayCoin (PPC) A brand-new, fair-launch, CPU-mineable RandomX chain -- own genesis block, launched 2026-11-04. Not a fork of any existing live network. Links Website / white paper: https://coin.pool-pay.com/ Mining pool: https://ppc.pool-pay.com/ Block explorer: https://explorer.pool-pay.com/ Shop (spend PPC on real things): https://shop.pool-pay.com/ Node source: https://github.com/newsmoneymaker/poolpaycoin Pool source: https://github.com/newsmoneymaker/ppc-nodejs-pool Discord: https://discord.com/invite/Bqwz43R What this is PoolPayCoin is a Bitcoin Core 27 based blockchain using RandomX as its proof-of-work, mined entirely on ordinary CPUs -- no ASICs, no GPUs required. Built and launc"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[Pre-ANN] Monario (MONAR)  A CPU-Mineable Privacy Coin | RandomX | No Premine",
-      "url": "https://bitcointalk.org/index.php?topic=5600276.0",
-      "published": null,
-      "first_seen": "2026-11-18T13:37:34.681312+00:00",
-      "last_seen": "2026-11-23T23:14:08.566340+00:00",
-      "score": 23,
-      "flags": [
-        "+9:no premine",
-        "+5:mainnet",
-        "+2:launch",
-        "+1:testnet",
-        "+4:proof-of-work",
-        "+4:cpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+2:emission",
-        "+2:privacy",
-        "+5:pre-ann",
-        "-7:ico",
-        "-8:premine"
-      ],
-      "snippet": "Hey everyone! Using LLMs, I've been working on a new cryptocurrency called Monario (MONAR) and wanted to introduce it here before the official launch. Monario is a Proof-of-Work cryptocurrency focused on CPU mining, financial privacy, and fair distribution. The goal is to build something practical and sustainable, without unnecessary hype or complicated tokenomics. Current specifications: Algorithm: RandomX (CPU-friendly) Block time: 90 seconds Maximum block size: 5 MB Initial reward: 7.7 MONAR Main emission: 21 million MONAR over approximately 15 years Tail emission: 0.2 MONAR/block thereafter (less than a million coin emission per decade) Difficulty adjustment: ASERT with a 6-hour half-lif"
     }
   ],
   "announcement_backtraces": [],
@@ -1826,7 +1802,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-10T06:57:26.166031+00:00",
+      "checked": "2026-12-10T23:53:32.734819+00:00",
       "last_state_change": null
     },
     {
@@ -1834,7 +1810,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-10T06:57:18.156563+00:00",
+      "checked": "2026-12-10T23:53:24.727140+00:00",
       "last_state_change": null
     },
     {
@@ -1842,7 +1818,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-10T06:57:22.162138+00:00",
+      "checked": "2026-12-10T23:53:28.732054+00:00",
       "last_state_change": null
     }
   ]
