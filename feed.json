@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-12T06:59:13.619560+00:00",
+  "generated_at": "2026-12-12T22:55:54.033783+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,142 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] (PLNM) PlenumCore - 240 second KawPow chain (GPU mining)",
+      "url": "https://bitcointalk.org/index.php?topic=5602714.0",
+      "published": null,
+      "first_seen": "2026-12-12T21:54:16.746096+00:00",
+      "last_seen": "2026-12-12T22:24:48.276303+00:00",
+      "score": 16,
+      "flags": [
+        "+9:no premine",
+        "+7:no presale",
+        "+6:no ico",
+        "+2:launch",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+4:gpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+2:emission",
+        "+1:p2p",
+        "-8:presale",
+        "-7:ico",
+        "-8:developer fee",
+        "-8:premine",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "1. About Plenum Plenum is an Proof-of-Work blockchain built around the KawPoW mining algorithm. The main idea behind the project is simple: create a straightforward GPU-mining network with transparent emission rules and equal block rewards for all miners. There is no premine, no presale, no ICO allocation and no developer fee. All coins are distributed through mining according to the network's fixed emission schedule. Plenum is being developed as an open-source project. Its specifications and documentation are publicly available, so anyone can review the rules and follow the development. 2. Technical Features Consensus Algorithm: KawPoW (ProgPoW / Ethash family) Block Time: 240 seconds Block"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] Nember (NEMB) | GPU mining for old cards | No premine | Mainnet live",
+      "url": "https://bitcointalk.org/index.php?topic=5602679.0",
+      "published": null,
+      "first_seen": "2026-12-12T16:47:25.516116+00:00",
+      "last_seen": "2026-12-12T22:24:59.367289+00:00",
+      "score": 29,
+      "flags": [
+        "+9:no premine",
+        "+7:no presale",
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:launch",
+        "+2:open source",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+4:gpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+2:privacy",
+        "+1:p2p",
+        "-8:presale",
+        "-8:developer fee",
+        "-8:premine",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "Nember (NEMB) GPU proof-of-work for the cards people almost threw away Website | Explorer | GitHub | Downloads | Discord | Telegram | X Hi all Nember is a small GPU proof-of-work project I have been working on as a hobby. The idea came from something I noticed after Ethereum moved to proof-of-stake in 2022. A lot of older graphics cards, especially 4-8 GB models, became much less useful for mining. I also looked at other GPU coins. Some needed more VRAM, others had a premine. I wanted to try something different. So I started working on Nember, using Ravencoin Core as the base and building a separate network with its own mining algorithm variant. The main idea is to give older graphics cards "
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] Nember (NEMB) | EmberPow GPU PoW | Older GPUs Welcome | Mainnet Live",
+      "url": "https://bitcointalk.org/index.php?topic=5602680.0",
+      "published": null,
+      "first_seen": "2026-12-12T16:47:23.151785+00:00",
+      "last_seen": "2026-12-12T19:51:17.959384+00:00",
+      "score": 29,
+      "flags": [
+        "+9:no premine",
+        "+7:no presale",
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:launch",
+        "+2:open source",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+4:gpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+2:privacy",
+        "+1:p2p",
+        "-8:presale",
+        "-8:developer fee",
+        "-8:premine",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "Nember (NEMB) GPU proof-of-work for the cards people almost threw away Website | Explorer | GitHub | Downloads | Discord | Telegram | X Hi all Nember is a small GPU proof-of-work project I have been working on as a hobby. The idea came from something I noticed after Ethereum moved to proof-of-stake in 2022. A lot of older graphics cards, especially 4-8 GB models, became much less useful for mining. I also looked at other GPU coins. Some needed more VRAM, others had a premine. I wanted to try something different. So I started working on Nember, using Ravencoin Core as the base and building a separate network with its own mining algorithm variant. The main idea is to give older graphics cards "
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "Quidcoin (QDC) | Post-Quantum PoW | RandomX+SHA256 | No premine | Real-life uses",
+      "url": "https://bitcointalk.org/index.php?topic=5602219.0",
+      "published": null,
+      "first_seen": "2026-12-12T14:45:36.625770+00:00",
+      "last_seen": "2026-12-12T22:25:02.876235+00:00",
+      "score": 29,
+      "flags": [
+        "+9:no premine",
+        "+5:genesis",
+        "+2:launch",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+3:compute",
+        "+2:post-quantum",
+        "-8:dev fee",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "Quidcoin (QDC) Quid pro quo: something for something, on mutual ground. What it is Quidcoin is a proof-of-work coin built on Bitcoin Core, with one main change: every coin is protected by quantum-safe signatures. Bitcoin's ECDSA keys could be broken by a large future quantum computer. Quidcoin never used them, from block 1. Core Two kinds of address Vault (qd1z) uses SLH-DSA-256s, a signature built only on hash functions, at the highest NIST security level. It is the safest choice for savings. Fast (qd1r) uses ML-DSA-65 (from block 3000). Payments are about 6x smaller, so it suits daily use. If ML-DSA is ever broken, an on-chain canary shows it, and Fast coins can then only move to Vault add"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] Primechain (PRIME) - Prime/Composite Proof-of-Work | Mainnet-Candidate",
+      "url": "https://bitcointalk.org/index.php?topic=5591458.0",
+      "published": null,
+      "first_seen": "2026-12-12T14:14:25.508332+00:00",
+      "last_seen": "2026-12-12T14:45:37.818964+00:00",
+      "score": 16,
+      "flags": [
+        "+5:mainnet",
+        "+2:launch",
+        "+1:testnet",
+        "+4:proof-of-work",
+        "+2:miner",
+        "+2:mining"
+      ],
+      "snippet": "Primechain (PRIME) Prime/Composite Proof-of-Work on an ordered arithmetic chain Status Primechain is an experimental public testnet / mainnet-candidate chain. Network: launch-testnet-3 Protocol: 3 Current implementation commit: b4e7ad8fa1c4 Core repository: https://github.com/midlincoln/primechain Whitepaper V2: https:// midlincoln.com/opportunities/prime-mining/launch-proof/prime-mining-whitepaper-v2.html Evidence addendum: https:// midlincoln.com/opportunities/prime-mining/launch-proof/primechain-evidence-addendum.html Discord: https://discord.gg/jRn2FdAvXB What is Primechain? Primechain is a blockchain where the frontier advances through the ordinary integers, beginning at 2. Each accepte"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN] Shbeeb Coin (SHBC) | GPU PoW that trains an AI model | No premine, no ICO",
       "url": "https://bitcointalk.org/index.php?topic=5602609.0",
       "published": null,
       "first_seen": "2026-12-11T20:20:31.504846+00:00",
-      "last_seen": "2026-12-12T06:33:50.316771+00:00",
+      "last_seen": "2026-12-12T22:24:43.433843+00:00",
       "score": 36,
       "flags": [
         "+9:no premine",
@@ -67,7 +198,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-12T06:33:31.555521+00:00",
+      "last_seen": "2026-12-12T22:24:34.494579+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -84,7 +215,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-12T06:33:31.558682+00:00",
+      "last_seen": "2026-12-12T22:24:34.499452+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -101,7 +232,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-12T06:33:31.561707+00:00",
+      "last_seen": "2026-12-12T22:24:34.504831+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -118,7 +249,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-12T06:33:31.564733+00:00",
+      "last_seen": "2026-12-12T22:24:34.510587+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -183,7 +314,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602499.0",
       "published": null,
       "first_seen": "2026-12-10T22:51:35.588884+00:00",
-      "last_seen": "2026-12-11T13:39:31.036884+00:00",
+      "last_seen": "2026-12-12T22:24:50.564125+00:00",
       "score": 20,
       "flags": [
         "+5:mainnet",
@@ -221,7 +352,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602493.0",
       "published": null,
       "first_seen": "2026-12-10T20:48:48.323837+00:00",
-      "last_seen": "2026-12-12T06:33:56.410894+00:00",
+      "last_seen": "2026-12-12T22:25:09.931565+00:00",
       "score": 15,
       "flags": [
         "+5:block zero",
@@ -241,7 +372,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601717.0",
       "published": null,
       "first_seen": "2026-12-10T19:45:49.727998+00:00",
-      "last_seen": "2026-12-12T01:27:47.362880+00:00",
+      "last_seen": "2026-12-12T22:25:07.372755+00:00",
       "score": 24,
       "flags": [
         "+5:mainnet",
@@ -308,7 +439,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5095346.0",
       "published": null,
       "first_seen": "2026-12-10T09:31:11.064718+00:00",
-      "last_seen": "2026-12-12T06:33:57.681198+00:00",
+      "last_seen": "2026-12-12T22:25:11.211140+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -412,7 +543,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602281.0",
       "published": null,
       "first_seen": "2026-12-09T17:33:45.484804+00:00",
-      "last_seen": "2026-12-12T06:33:45.441896+00:00",
+      "last_seen": "2026-12-12T22:25:00.508539+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -430,7 +561,7 @@
         "+4:dated-launch",
         "+3:runnable-artifact"
       ],
-      "snippet": "Bitcoin-03 (BTC03) A fork of Bitcoin Core v31.3 with a calibrated genesis block and an improved difficulty adjustment that works like Bitcoin's in calm conditions. Welcome to yet another Bitcoin fork. In one paragraph Bitcoin-03 is Bitcoin Core v31.3 with a new genesis block. Coins, block reward, halving, 10-minute blocks, SHA-256: all as in Bitcoin. Two things are adjusted so that a small network can survive: the chain starts at a real difficulty instead of 1, so there were no near-free early blocks, and in normal conditions difficulty can react within about a day instead of waiting up to two weeks. The full list of changes against Bitcoin Core is in section 4. 1. Launch parameters Genesis "
+      "snippet": "Bitcoin-03 (BTC03) A fork of Bitcoin Core v31.3 with a calibrated genesis block and an improved difficulty adjustment that works like Bitcoin's in calm conditions. Website · Explorer · Download · Whitepaper · Source Community chats: Discord · Telegram Welcome to yet another Bitcoin fork. In one paragraph Bitcoin-03 is Bitcoin Core v31.3 with a new genesis block. Coins, block reward, halving, 10-minute blocks, SHA-256: all as in Bitcoin. Two things are adjusted so that a small network can survive: the chain starts at a real difficulty instead of 1, so there were no near-free early blocks, and in normal conditions difficulty can react within about a day instead of waiting up to two weeks. The "
     },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
@@ -485,7 +616,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602244.0",
       "published": null,
       "first_seen": "2026-12-09T12:57:27.976791+00:00",
-      "last_seen": "2026-12-12T06:34:00.527158+00:00",
+      "last_seen": "2026-12-12T22:25:13.417359+00:00",
       "score": 18,
       "flags": [
         "+4:proof-of-work",
@@ -576,7 +707,7 @@
       "url": "https://github.com/vidichain/vidi",
       "published": "2026-12-08T13:43:09Z",
       "first_seen": "2026-12-08T15:21:30.138876+00:00",
-      "last_seen": "2026-12-12T06:33:21.494033+00:00",
+      "last_seen": "2026-12-12T22:24:22.040536+00:00",
       "score": 16,
       "flags": [
         "+2:launch",
@@ -659,7 +790,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602090.0",
       "published": null,
       "first_seen": "2026-12-07T22:24:24.334334+00:00",
-      "last_seen": "2026-12-12T06:33:44.279512+00:00",
+      "last_seen": "2026-12-12T19:21:00.206467+00:00",
       "score": 15,
       "flags": [
         "+5:mainnet",
@@ -703,7 +834,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601896.0",
       "published": null,
       "first_seen": "2026-12-07T15:45:00.982878+00:00",
-      "last_seen": "2026-12-12T06:34:01.572681+00:00",
+      "last_seen": "2026-12-12T22:25:14.427161+00:00",
       "score": 27,
       "flags": [
         "+5:mainnet",
@@ -901,7 +1032,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-05T03:13:12.182919+00:00",
-      "last_seen": "2026-12-12T06:33:51.555213+00:00",
+      "last_seen": "2026-12-12T22:24:44.667372+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -933,7 +1064,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-29250747163",
       "published": "2026-12-04T21:04:44Z",
       "first_seen": "2026-12-05T21:38:54.365078+00:00",
-      "last_seen": "2026-12-12T06:33:31.566472+00:00",
+      "last_seen": "2026-12-12T22:24:34.514085+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -1111,7 +1242,7 @@
       "url": "https://github.com/qubiqoin/qubiqoin",
       "published": "2026-12-03T17:30:26Z",
       "first_seen": "2026-12-03T22:28:42.216821+00:00",
-      "last_seen": "2026-12-12T06:33:18.971541+00:00",
+      "last_seen": "2026-12-12T22:24:19.515114+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -1263,7 +1394,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601492.0",
       "published": null,
       "first_seen": "2026-12-01T22:09:33.052850+00:00",
-      "last_seen": "2026-12-12T06:33:46.639540+00:00",
+      "last_seen": "2026-12-12T22:24:53.015246+00:00",
       "score": 35,
       "flags": [
         "+9:no premine",
@@ -1290,7 +1421,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601453.0",
       "published": null,
       "first_seen": "2026-12-01T14:59:04.507521+00:00",
-      "last_seen": "2026-12-12T06:33:40.615091+00:00",
+      "last_seen": "2026-12-12T22:24:46.003987+00:00",
       "score": 39,
       "flags": [
         "+7:fair launch",
@@ -1315,7 +1446,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5595967.0",
       "published": null,
       "first_seen": "2026-12-01T11:54:46.475423+00:00",
-      "last_seen": "2026-12-12T06:33:48.096843+00:00",
+      "last_seen": "2026-12-12T22:25:05.934292+00:00",
       "score": 19,
       "flags": [
         "+5:mainnet",
@@ -1337,7 +1468,7 @@
         "-8:premine",
         "+3:runnable-artifact"
       ],
-      "snippet": "MERCATURA MCA Decentralized  Scalable  Post-Quantum Digital Money MAINNET LIVE December 1, 2026  05:00 UTC Website | Explorer | GitHub | Discord | X | Reddit What is Mercatura? Mercatura (MCA) is an independent, open-source proof-of-work cryptocurrency developed from a modern Bitcoin Core foundation and designed to serve as secure, decentralized, scalable and quantum-resistant digital money. Rather than retrofitting post-quantum cryptography onto an existing blockchain, Mercatura incorporates native post-quantum transaction authorization and authenticated post-quantum peer-to-peer communications from mainnet genesis. Mercatura operates its own blockchain, consensus rules, monetary policy,"
+      "snippet": "MERCATURA MCA Decentralized  Scalable  Post-Quantum Digital Money MAINNET LIVE December 1, 2026  05:00 UTC Website | Explorer | Mercatura Git | GitHub Mirror | Discord | X | Reddit What is Mercatura? Mercatura (MCA) is an independent, open-source proof-of-work cryptocurrency developed from a modern Bitcoin Core foundation and designed to serve as secure, decentralized, scalable and quantum-resistant digital money. Rather than retrofitting post-quantum cryptography onto an existing blockchain, Mercatura incorporates native post-quantum transaction authorization and authenticated post-quantum peer-to-peer communications from mainnet genesis. Mercatura operates its own blockchain, consensus "
     },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
@@ -1526,7 +1657,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601042.0",
       "published": null,
       "first_seen": "2026-11-26T20:34:35.834781+00:00",
-      "last_seen": "2026-12-02T05:23:06.385113+00:00",
+      "last_seen": "2026-12-12T22:24:55.437872+00:00",
       "score": 41,
       "flags": [
         "+9:no premine",
@@ -1683,123 +1814,6 @@
         "+1:decentralized"
       ],
       "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/80\", \"repository_url\": \"https://api.github.com/repos/Instinctes/nightfall\", \"labels_url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/80/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/80/comments\", \"events_url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/80/events\", \"html_url\": \"https://github.com/Instinctes/nightfall/pull/80\", \"id\": 6105948947, \"node_id\": \"PR_kwDOT2kZwM8AAAABLmWc_Q\", \"number\": 80, \"title\": \"research: add bounded Nightpool PPLNS accounting reference\", \"user\": {\"login\": \"nightfall-wizard\", \"id\": 335587678, \"no"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] FortuneBlock - CPU Mining - Fair launch - No Premine - No Dev fees",
-      "url": "https://bitcointalk.org/index.php?topic=5516229.0",
-      "published": null,
-      "first_seen": "2026-11-24T09:29:55.604002+00:00",
-      "last_seen": "2026-11-25T12:40:31.723747+00:00",
-      "score": 16,
-      "flags": [
-        "+9:no premine",
-        "+7:fair launch",
-        "+2:launch",
-        "+2:pow",
-        "+4:cpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+1:decentralized",
-        "-8:dev fee",
-        "-8:developer fee"
-      ],
-      "snippet": "We are excited to announce the official launch of the FortuneBlock project. FortuneBlock is a blockchain initiative designed for everyone, with a vision of making it accessible to all and easy to use in everyday transactions. Project Background FortuneBlock is supported by a dedicated volunteer development team committed to an open, fair, and long-term project. Our team contributes their time and expertise without any developer fees or pre-mining . We also dont intend to pay for exchange listings, as our focus is on building a strong, healthy community to support a sustainable ecosystem. Coin Value At present, FortuneBlock coins do not hold any inherent value . This project is meant for tho"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "New Bitcoin Mainnet Launched",
-      "url": "https://bitcointalk.org/index.php?topic=5600777.0",
-      "published": null,
-      "first_seen": "2026-11-24T07:58:10.225171+00:00",
-      "last_seen": "2026-11-25T09:34:25.491679+00:00",
-      "score": 14,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:launch",
-        "+2:mining"
-      ],
-      "snippet": "BITCOIN MAINNET An Official Announcement by Decima Technologies Decima Technologies Private Limited is pleased to announce the successful development and deployment of its Bitcoin Core-derived blockchain mainnet. The project represents a substantial engineering initiative involving the adaptation of Bitcoin Core technology to establish a separately configured blockchain network with its own network identity, genesis configuration, monetary framework and consensus architecture. The network is operational. Our development approach has been centred on building and deploying the underlying blockchain infrastructure rather than simply issuing a token on an existing third-party blockchain. The net"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "Bitflash (BTF)  Bitcoin 0.1.0, RandomX CPU Mining, Tor Network & Beyond",
-      "url": "https://bitcointalk.org/index.php?topic=5600778.0",
-      "published": null,
-      "first_seen": "2026-11-24T06:55:17.845748+00:00",
-      "last_seen": "2026-11-29T08:05:05.518462+00:00",
-      "score": 33,
-      "flags": [
-        "+9:no premine",
-        "+5:genesis",
-        "+1:testnet",
-        "+4:proof of work",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+4:cpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+3:compute",
-        "+2:privacy",
-        "+1:decentralized",
-        "+1:p2p",
-        "-10:founder allocation"
-      ],
-      "snippet": "Bitflash (BTF): A CPU-Mining and Privacy Network Built on Bitcoin 0.1.0 1. Project Overview Bitflash (BTF) is an independent Proof-of-Work (PoW) blockchain based on the original Bitcoin 0.1.0 codebase. It preserves the fundamental ideas of early Bitcoin: decentralization, Proof of Work, a fixed maximum supply, and open mining participation, while introducing a redesigned mining algorithm and network architecture. Bitflash uses RandomX as its PoW algorithm and integrates Tor Onion Services into its node communication infrastructure. The project aims to explore a different blockchain model: one where ordinary CPUs can participate in mining while nodes communicate through a privacy-oriented net"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] [XMG] MAGI | CPU mining | mPoW | mPoS | [MagiPay]",
-      "url": "https://bitcointalk.org/index.php?topic=735170.0",
-      "published": null,
-      "first_seen": "2026-11-23T23:45:17.069703+00:00",
-      "last_seen": "2026-12-08T03:00:35.802822+00:00",
-      "score": 27,
-      "flags": [
-        "+2:launch",
-        "+4:proof of work",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+4:cpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+1:p2p",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "MAGI Website | Downloads | Exchanges | Forum | MagiPay | Mining | Features | FAQ Facebook | Twitter | Reddit | Youtube | Freenode IRC: #magi | Slack | Telegram Launched on Sep. 15, 2014, 5:00 PM EST https://github.com/m-pays/m-core.org (m-core.org source; one wants to contribute submit a pull request) m-wallet v1.4.6.2 - (05/17/2018) m-wallet v1.4.5.3 - (01/06/2017) m-wallet v1.4.5.1 - (12/30/2017) v1.4.4.1 - (09/15/2017) v1.4.3 - (08/24/2017) v1.3.1 - (02/10/2017) v1.3.0rc1 - (06/22/2016) v1.2.0.1 Release (Hard Fork) - (12/31/2014) MagiPay - Standalone Payment Gateway https://www.m-pays.com/ Roadmap: https://roadmap.coinmagi.org/ Features: A network-dependent rewarding system: proof-of-mini"
-    },
-    {
-      "source": "bitcointalk:Mining (Altcoins)",
-      "title": "MYT - CPU mining on a young RandomX chain",
-      "url": "https://bitcointalk.org/index.php?topic=5600728.0",
-      "published": null,
-      "first_seen": "2026-11-23T14:30:50.346695+00:00",
-      "last_seen": "2026-12-05T02:43:04.167526+00:00",
-      "score": 39,
-      "flags": [
-        "+9:no premine",
-        "+7:fair launch",
-        "+6:no ico",
-        "+5:mainnet",
-        "+2:launch",
-        "+2:pow",
-        "+4:cpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+2:emission",
-        "+2:privacy",
-        "+1:p2p",
-        "-7:ico",
-        "-8:team allocation",
-        "+4:dated-launch",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "MYT - CPU mining on a young RandomX chain Solo-mineable today. Looking for miners and pool operators. MYT is a CryptoNote/Monero-derived privacy chain, mainnet since 2026-03-08, fair launch (no premine, no ICO, no team allocation). The network is still small, which means a single desktop CPU is a real share of the hashrate right now. ANN thread with full background: https://bitcointalk.org/index.php?topic=5577468.0 ──────────────────────────────────────── Mining parameters ──────────────────────────────────────── Code: PoW RandomX, standard rx/0 (same variant as Monero) Block time 60 s -> 1,440 blocks/day Block reward 5 MYT + fees, constant until first halving Halving every 2,102,400 blocks "
     }
   ],
   "announcement_backtraces": [],
@@ -1810,7 +1824,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-12T06:34:17.843246+00:00",
+      "checked": "2026-12-12T22:25:27.796891+00:00",
       "last_state_change": null
     },
     {
@@ -1818,7 +1832,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-12T06:34:09.832544+00:00",
+      "checked": "2026-12-12T22:25:19.787202+00:00",
       "last_state_change": null
     },
     {
@@ -1826,7 +1840,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-12T06:34:13.838434+00:00",
+      "checked": "2026-12-12T22:25:23.792148+00:00",
       "last_state_change": null
     }
   ]
