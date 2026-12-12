@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-11T14:01:08.688612+00:00",
+  "generated_at": "2026-12-12T06:59:13.619560+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,132 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] Shbeeb Coin (SHBC) | GPU PoW that trains an AI model | No premine, no ICO",
+      "url": "https://bitcointalk.org/index.php?topic=5602609.0",
+      "published": null,
+      "first_seen": "2026-12-11T20:20:31.504846+00:00",
+      "last_seen": "2026-12-12T06:33:50.316771+00:00",
+      "score": 36,
+      "flags": [
+        "+9:no premine",
+        "+7:fair launch",
+        "+6:no ico",
+        "+5:mainnet",
+        "+2:launch",
+        "+4:proof of work",
+        "+2:pow",
+        "+4:gpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+1:decentralized",
+        "+1:p2p",
+        "-7:ico",
+        "-8:dev fee",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "Shbeeb Coin (SHBC) GPU mining that also trains an open AI model Website | Explorer | Mining guide | Source code | Pool | Discord What it is Shbeeb Coin is a fork of Bitcoin Core 32.1 that tries to make mining do something useful. Proof of work (ShbeebHash) is built on integer matrix multiplication, the same math AI models run on, so graphics cards mine it: AMD, NVIDIA and Apple, through OpenCL. Proof of training is part of consensus. Every 60 blocks is a training round: trainers train a shared language model on a fixed text and commit to the result, randomly chosen checkers replay slices of that work (the math is exact integers, so every machine gets the same answer), and accepted trainers s"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] Ravencoin [RVN] PoW GPU Mining | Asset Transfer Blockchain (Updated ANN)",
+      "url": "https://bitcointalk.org/index.php?topic=3238497.0",
+      "published": null,
+      "first_seen": "2026-12-11T18:17:15.057362+00:00",
+      "last_seen": "2026-12-11T23:24:19.686000+00:00",
+      "score": 25,
+      "flags": [
+        "+9:no premine",
+        "+6:no ico",
+        "+2:launch",
+        "+2:pow",
+        "+4:gpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+2:privacy",
+        "+1:decentralized",
+        "-7:ico",
+        "-4:venture",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "UPDATE: Raven has recently updated and forked as of October 1st, 2019. Please ensure your client is updated to v2.5 or greater otherwise your wallet may be looking at the wrong chain. Overview: Ravencoin was officially launched on January 3rd 2018 with the vision of becoming a community coin, meaning anyone is able to contribute and add to the project. It is not owned by one individual or a team of developers. As such, while I am posting this announcement with updated information, I am not the founder nor a developer, just a volunteer that is looking to help inform the public. This is a new open-source project that anyone can contribute towards with the goal of utilizing the blockchain to fa"
+    },
+    {
+      "source": "github-events",
+      "title": "Rexemre/blockzero-core: IssueCommentEvent 23126309039",
+      "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
+      "published": "2026-12-11T16:43:28Z",
+      "first_seen": "2026-12-11T16:44:36.258383+00:00",
+      "last_seen": "2026-12-12T06:33:31.555521+00:00",
+      "score": 12,
+      "flags": [
+        "+5:mainnet",
+        "+1:testnet",
+        "+2:pow",
+        "+2:miner",
+        "+2:privacy"
+      ],
+      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/Rexemre/blockzero-core/issues/2\", \"repository_url\": \"https://api.github.com/repos/Rexemre/blockzero-core\", \"labels_url\": \"https://api.github.com/repos/Rexemre/blockzero-core/issues/2/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/Rexemre/blockzero-core/issues/2/comments\", \"events_url\": \"https://api.github.com/repos/Rexemre/blockzero-core/issues/2/events\", \"html_url\": \"https://github.com/Rexemre/blockzero-core/issues/2\", \"id\": 6508815815, \"node_id\": \"I_kwDOSsRwMs8AAAABg_Slxw\", \"number\": 2, \"title\": \"RFC: Evaluate ASERT per-block difficulty adjustment to reduce hashrate hopping\", \"user\": {\"login\": \"echofoxtrot1"
+    },
+    {
+      "source": "github-events",
+      "title": "Rexemre/blockzero-core: IssueCommentEvent 23125926145",
+      "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
+      "published": "2026-12-11T16:40:02Z",
+      "first_seen": "2026-12-11T16:44:36.262008+00:00",
+      "last_seen": "2026-12-12T06:33:31.558682+00:00",
+      "score": 12,
+      "flags": [
+        "+5:mainnet",
+        "+1:testnet",
+        "+2:pow",
+        "+2:miner",
+        "+2:privacy"
+      ],
+      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/Rexemre/blockzero-core/issues/2\", \"repository_url\": \"https://api.github.com/repos/Rexemre/blockzero-core\", \"labels_url\": \"https://api.github.com/repos/Rexemre/blockzero-core/issues/2/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/Rexemre/blockzero-core/issues/2/comments\", \"events_url\": \"https://api.github.com/repos/Rexemre/blockzero-core/issues/2/events\", \"html_url\": \"https://github.com/Rexemre/blockzero-core/issues/2\", \"id\": 6508815815, \"node_id\": \"I_kwDOSsRwMs8AAAABg_Slxw\", \"number\": 2, \"title\": \"RFC: Evaluate ASERT per-block difficulty adjustment to reduce hashrate hopping\", \"user\": {\"login\": \"echofoxtrot1"
+    },
+    {
+      "source": "github-events",
+      "title": "Rexemre/blockzero-core: IssueCommentEvent 23124070345",
+      "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
+      "published": "2026-12-11T16:23:33Z",
+      "first_seen": "2026-12-11T16:44:36.265612+00:00",
+      "last_seen": "2026-12-12T06:33:31.561707+00:00",
+      "score": 12,
+      "flags": [
+        "+5:mainnet",
+        "+1:testnet",
+        "+2:pow",
+        "+2:miner",
+        "+2:privacy"
+      ],
+      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/Rexemre/blockzero-core/issues/2\", \"repository_url\": \"https://api.github.com/repos/Rexemre/blockzero-core\", \"labels_url\": \"https://api.github.com/repos/Rexemre/blockzero-core/issues/2/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/Rexemre/blockzero-core/issues/2/comments\", \"events_url\": \"https://api.github.com/repos/Rexemre/blockzero-core/issues/2/events\", \"html_url\": \"https://github.com/Rexemre/blockzero-core/issues/2\", \"id\": 6508815815, \"node_id\": \"I_kwDOSsRwMs8AAAABg_Slxw\", \"number\": 2, \"title\": \"RFC: Evaluate ASERT per-block difficulty adjustment to reduce hashrate hopping\", \"user\": {\"login\": \"echofoxtrot1"
+    },
+    {
+      "source": "github-events",
+      "title": "Rexemre/blockzero-core: IssueCommentEvent 23123303894",
+      "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
+      "published": "2026-12-11T16:16:48Z",
+      "first_seen": "2026-12-11T16:44:36.268768+00:00",
+      "last_seen": "2026-12-12T06:33:31.564733+00:00",
+      "score": 12,
+      "flags": [
+        "+5:mainnet",
+        "+1:testnet",
+        "+2:pow",
+        "+2:miner",
+        "+2:privacy"
+      ],
+      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/Rexemre/blockzero-core/issues/2\", \"repository_url\": \"https://api.github.com/repos/Rexemre/blockzero-core\", \"labels_url\": \"https://api.github.com/repos/Rexemre/blockzero-core/issues/2/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/Rexemre/blockzero-core/issues/2/comments\", \"events_url\": \"https://api.github.com/repos/Rexemre/blockzero-core/issues/2/events\", \"html_url\": \"https://github.com/Rexemre/blockzero-core/issues/2\", \"id\": 6508815815, \"node_id\": \"I_kwDOSsRwMs8AAAABg_Slxw\", \"number\": 2, \"title\": \"RFC: Evaluate ASERT per-block difficulty adjustment to reduce hashrate hopping\", \"user\": {\"login\": \"echofoxtrot1"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN][TESTNET] PQChain (PQC)  Pure-Rust Post-Quantum PoW L1 (ML-DSA-65 / SLH-DS",
       "url": "https://bitcointalk.org/index.php?topic=5602524.0",
       "published": null,
       "first_seen": "2026-12-11T04:58:47.043440+00:00",
-      "last_seen": "2026-12-11T13:39:23.102376+00:00",
+      "last_seen": "2026-12-11T18:48:23.772468+00:00",
       "score": 53,
       "flags": [
         "+9:no premine",
@@ -41,7 +162,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602516.0",
       "published": null,
       "first_seen": "2026-12-11T01:25:36.867383+00:00",
-      "last_seen": "2026-12-11T13:39:25.199426+00:00",
+      "last_seen": "2026-12-11T17:46:50.679472+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -100,7 +221,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602493.0",
       "published": null,
       "first_seen": "2026-12-10T20:48:48.323837+00:00",
-      "last_seen": "2026-12-11T13:39:33.802819+00:00",
+      "last_seen": "2026-12-12T06:33:56.410894+00:00",
       "score": 15,
       "flags": [
         "+5:block zero",
@@ -120,7 +241,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601717.0",
       "published": null,
       "first_seen": "2026-12-10T19:45:49.727998+00:00",
-      "last_seen": "2026-12-11T13:39:19.386762+00:00",
+      "last_seen": "2026-12-12T01:27:47.362880+00:00",
       "score": 24,
       "flags": [
         "+5:mainnet",
@@ -160,7 +281,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602424.0",
       "published": null,
       "first_seen": "2026-12-10T14:37:28.607953+00:00",
-      "last_seen": "2026-12-11T13:39:24.160268+00:00",
+      "last_seen": "2026-12-11T17:46:49.366666+00:00",
       "score": 45,
       "flags": [
         "+9:no premine",
@@ -187,7 +308,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5095346.0",
       "published": null,
       "first_seen": "2026-12-10T09:31:11.064718+00:00",
-      "last_seen": "2026-12-11T13:39:34.992408+00:00",
+      "last_seen": "2026-12-12T06:33:57.681198+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -291,7 +412,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602281.0",
       "published": null,
       "first_seen": "2026-12-09T17:33:45.484804+00:00",
-      "last_seen": "2026-12-11T06:30:47.796386+00:00",
+      "last_seen": "2026-12-12T06:33:45.441896+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -364,7 +485,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602244.0",
       "published": null,
       "first_seen": "2026-12-09T12:57:27.976791+00:00",
-      "last_seen": "2026-12-11T13:39:37.305087+00:00",
+      "last_seen": "2026-12-12T06:34:00.527158+00:00",
       "score": 18,
       "flags": [
         "+4:proof-of-work",
@@ -455,7 +576,7 @@
       "url": "https://github.com/vidichain/vidi",
       "published": "2026-12-08T13:43:09Z",
       "first_seen": "2026-12-08T15:21:30.138876+00:00",
-      "last_seen": "2026-12-11T13:38:58.239525+00:00",
+      "last_seen": "2026-12-12T06:33:21.494033+00:00",
       "score": 16,
       "flags": [
         "+2:launch",
@@ -538,14 +659,15 @@
       "url": "https://bitcointalk.org/index.php?topic=5602090.0",
       "published": null,
       "first_seen": "2026-12-07T22:24:24.334334+00:00",
-      "last_seen": "2026-12-09T20:40:01.044705+00:00",
-      "score": 12,
+      "last_seen": "2026-12-12T06:33:44.279512+00:00",
+      "score": 15,
       "flags": [
         "+5:mainnet",
         "+3:compute",
-        "+4:dated-launch"
+        "+4:dated-launch",
+        "+3:runnable-artifact"
       ],
-      "snippet": "Latens (LTNS): a private-payments coin you can try today (unaudited beta) Latens is a new cryptocurrency built for private payments. Amounts, senders and receivers are hidden with zero-knowledge proofs (Halo2, no trusted setup). It went live on December 2 as an unaudited Mainnet Beta, so only try it with money you can afford to lose. What you can do today Download the wallet for Mac, Windows or Linux from https://latensnetwork.com . Your key is created on your own computer and can be passphrase-protected. Send and receive privately, make invoices for shops, and get receipts. Check your download yourself: signed checksums and build steps are in the repo. Honest limits No outside audit yet. 3 "
+      "snippet": "Latens (LTNS): a private-payments coin you can try today (unaudited beta) Latens is a new cryptocurrency built for private payments. Amounts, senders and receivers are hidden with zero-knowledge proofs (Halo2, no trusted setup). It went live on December 2 as an unaudited Mainnet Beta, so only try it with money you can afford to lose. What you can do today Download the wallet for Mac, Windows or Linux from https://latensnetwork.com . Your key is created on your own computer and can be passphrase-protected. Send and receive privately, make invoices for shops, and get receipts. Check your download yourself: signed checksums and build steps are in the repo. New wallets come with a 24-word recove"
     },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
@@ -581,7 +703,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601896.0",
       "published": null,
       "first_seen": "2026-12-07T15:45:00.982878+00:00",
-      "last_seen": "2026-12-11T13:39:38.366085+00:00",
+      "last_seen": "2026-12-12T06:34:01.572681+00:00",
       "score": 27,
       "flags": [
         "+5:mainnet",
@@ -622,7 +744,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602010.0",
       "published": null,
       "first_seen": "2026-12-07T04:25:05.334103+00:00",
-      "last_seen": "2026-12-11T13:39:26.421321+00:00",
+      "last_seen": "2026-12-11T15:12:40.725338+00:00",
       "score": 51,
       "flags": [
         "+9:no premine",
@@ -779,7 +901,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-05T03:13:12.182919+00:00",
-      "last_seen": "2026-12-11T13:39:27.627016+00:00",
+      "last_seen": "2026-12-12T06:33:51.555213+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -811,7 +933,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-29250747163",
       "published": "2026-12-04T21:04:44Z",
       "first_seen": "2026-12-05T21:38:54.365078+00:00",
-      "last_seen": "2026-12-11T13:39:10.381636+00:00",
+      "last_seen": "2026-12-12T06:33:31.566472+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -989,7 +1111,7 @@
       "url": "https://github.com/qubiqoin/qubiqoin",
       "published": "2026-12-03T17:30:26Z",
       "first_seen": "2026-12-03T22:28:42.216821+00:00",
-      "last_seen": "2026-12-11T13:38:55.716581+00:00",
+      "last_seen": "2026-12-12T06:33:18.971541+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -1141,7 +1263,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601492.0",
       "published": null,
       "first_seen": "2026-12-01T22:09:33.052850+00:00",
-      "last_seen": "2026-12-08T19:59:19.300438+00:00",
+      "last_seen": "2026-12-12T06:33:46.639540+00:00",
       "score": 35,
       "flags": [
         "+9:no premine",
@@ -1168,7 +1290,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601453.0",
       "published": null,
       "first_seen": "2026-12-01T14:59:04.507521+00:00",
-      "last_seen": "2026-12-07T01:19:57.174545+00:00",
+      "last_seen": "2026-12-12T06:33:40.615091+00:00",
       "score": 39,
       "flags": [
         "+7:fair launch",
@@ -1193,7 +1315,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5595967.0",
       "published": null,
       "first_seen": "2026-12-01T11:54:46.475423+00:00",
-      "last_seen": "2026-12-10T14:06:20.408989+00:00",
+      "last_seen": "2026-12-12T06:33:48.096843+00:00",
       "score": 19,
       "flags": [
         "+5:mainnet",
@@ -1507,7 +1629,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5454663.0",
       "published": null,
       "first_seen": "2026-11-25T19:21:31.736994+00:00",
-      "last_seen": "2026-11-26T16:57:42.520315+00:00",
+      "last_seen": "2026-12-11T19:19:35.800616+00:00",
       "score": 30,
       "flags": [
         "+5:genesis",
@@ -1678,126 +1800,6 @@
         "+3:runnable-artifact"
       ],
       "snippet": "MYT - CPU mining on a young RandomX chain Solo-mineable today. Looking for miners and pool operators. MYT is a CryptoNote/Monero-derived privacy chain, mainnet since 2026-03-08, fair launch (no premine, no ICO, no team allocation). The network is still small, which means a single desktop CPU is a real share of the hashrate right now. ANN thread with full background: https://bitcointalk.org/index.php?topic=5577468.0 ──────────────────────────────────────── Mining parameters ──────────────────────────────────────── Code: PoW RandomX, standard rx/0 (same variant as Monero) Block time 60 s -> 1,440 blocks/day Block reward 5 MYT + fees, constant until first halving Halving every 2,102,400 blocks "
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN][MAINNET] LUXA Ecosystem (luxa-1)  Sovereign Cosmos Layer-1 & DeFi",
-      "url": "https://bitcointalk.org/index.php?topic=5600644.0",
-      "published": null,
-      "first_seen": "2026-11-22T14:28:30.094967+00:00",
-      "last_seen": "2026-11-23T17:06:15.554388+00:00",
-      "score": 16,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+4:permissionless",
-        "+2:mining"
-      ],
-      "snippet": "LUXA ECOSYSTEM (luxa-1) Sovereign Cosmos SDK Layer-1 Blockchain  CosmWasm  Native DeFi & Validator Network Website | Whitepaper | Block Explorer | Telegram Mini App | Telegram Community 1. Overview  What is LUXA Ecosystem? LUXA (`luxa-1`) is an independent, sovereign Layer-1 blockchain built on Cosmos SDK and CometBFT consensus with native CosmWasm smart contract execution. Our mission is to combine real on-chain Layer-1 infrastructure (validators, native DEX liquidity, non-custodial vaults, and smart contracts) with accessible community onboarding through the LUXA Telegram Mini App and cross-ecosystem tools. 2. Technical Chain Specifications Chain ID: luxa-1 (Mainnet Live) Architecture: "
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] Midstate (MDS)  post-quantum proof-of-work coin (WOTS/MSS, Midstate Walk)",
-      "url": "https://bitcointalk.org/index.php?topic=5600629.0",
-      "published": null,
-      "first_seen": "2026-11-22T10:54:44.002337+00:00",
-      "last_seen": "2026-12-11T13:39:29.985698+00:00",
-      "score": 28,
-      "flags": [
-        "+5:genesis",
-        "+4:proof of work",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+4:cpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+2:post-quantum",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "Midstate (MDS) A peer-to-peer proof-of-work coin with hash-based post-quantum signatures and Midstate Walk mining. This introduction is from the Midstate Fan Club, an independent fan community. It is not written by the Midstate developers. Midstate and its companion chain Midwimble are maintained by Wei Z under the MidstateLabs GitHub organization. Status and links The chain is live. Midstate Walk has been the proof of work since block 371,500. The current release is v6.5.1 (18 November 2026 UTC). A later soft fork, coinbase maturity, is set for block 400,000. Site and downloads: https://midstate.cash (desktop wallet, node and miner builds for Windows, macOS, Linux and Raspberry Pi; current "
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] (RCPU) RatherCPU - Bitcoin Core 27.0 + RandomX+Etchash + CT (Mainnet)",
-      "url": "https://bitcointalk.org/index.php?topic=5600588.0",
-      "published": null,
-      "first_seen": "2026-11-21T23:41:50.340146+00:00",
-      "last_seen": "2026-11-24T06:25:27.840897+00:00",
-      "score": 29,
-      "flags": [
-        "+9:no premine",
-        "+6:no ico",
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:launch",
-        "+2:open source",
-        "+4:proof-of-work",
-        "+4:cpu mining",
-        "+4:gpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+2:emission",
-        "+2:privacy",
-        "+1:p2p",
-        "-10:private sale",
-        "-7:ico",
-        "-10:investor allocation",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "About RatherCPU RatherCPU (RCPU) is an independent Proof-of-Work cryptocurrency based on Bitcoin Core 27.0. The project combines CPU-friendly RandomX mining, GPU mining through Etchash, and optional Confidential Transactions. No Premine. No ICO. No Private Sale. No Staking. Coins are distributed through Proof-of-Work mining, allowing anyone to participate in securing the network. Key Features Fair Distribution: No premine, ICO or private investor allocation. CPU Mining: RandomX algorithm designed for general-purpose processors. GPU Mining: Etchash support. Confidential Transactions: Optional privacy using Pedersen commitments. Bitcoin Core Foundation: Based on Bitcoin Core 27.0. ASERT Diffic"
-    },
-    {
-      "source": "github-events",
-      "title": "pearl-research-labs/pearl: IssueCommentEvent 20778271602",
-      "url": "https://github.com/pearl-research-labs/pearl#event-20778271602",
-      "published": "2026-11-20T15:59:36Z",
-      "first_seen": "2026-11-20T16:25:21.898618+00:00",
-      "last_seen": "2026-11-20T16:25:21.898618+00:00",
-      "score": 14,
-      "flags": [
-        "+5:mainnet",
-        "+1:testnet",
-        "+2:pow",
-        "+2:miner",
-        "+2:mining",
-        "+2:privacy"
-      ],
-      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/528\", \"repository_url\": \"https://api.github.com/repos/pearl-research-labs/pearl\", \"labels_url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/528/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/528/comments\", \"events_url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/528/events\", \"html_url\": \"https://github.com/pearl-research-labs/pearl/pull/528\", \"id\": 6514959527, \"node_id\": \"PR_kwDOSGtMDc8AAAABQtZ18g\", \"number\": 528, \"title\": \"feat: merge the FP8 (V4) verifier from fp8-scheme\", \"user\": {\"login\": \"Aharonee\", \""
-    },
-    {
-      "source": "github-events",
-      "title": "pearl-research-labs/pearl: IssuesEvent 20759542146",
-      "url": "https://github.com/pearl-research-labs/pearl#event-20759542146",
-      "published": "2026-11-20T12:26:02Z",
-      "first_seen": "2026-11-20T12:50:14.329080+00:00",
-      "last_seen": "2026-11-20T16:25:21.905131+00:00",
-      "score": 13,
-      "flags": [
-        "+4:gpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+3:compute",
-        "+2:privacy"
-      ],
-      "snippet": "{\"action\": \"opened\", \"issue\": {\"url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/527\", \"repository_url\": \"https://api.github.com/repos/pearl-research-labs/pearl\", \"labels_url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/527/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/527/comments\", \"events_url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/527/events\", \"html_url\": \"https://github.com/pearl-research-labs/pearl/issues/527\", \"id\": 6511374946, \"node_id\": \"I_kwDOSGtMDc8AAAABhBuyYg\", \"number\": 527, \"title\": \"PIP-3 FP8 Integration, Mining and GPU Architecture\", \"user\": {\"login\": \"Bob-ACrypto"
-    },
-    {
-      "source": "github-events",
-      "title": "Rexemre/blockzero-core: IssuesEvent 20745672886",
-      "url": "https://github.com/Rexemre/blockzero-core#event-20745672886",
-      "published": "2026-11-20T09:38:04Z",
-      "first_seen": "2026-11-20T09:45:43.792789+00:00",
-      "last_seen": "2026-12-11T13:39:10.384599+00:00",
-      "score": 12,
-      "flags": [
-        "+5:mainnet",
-        "+1:testnet",
-        "+2:pow",
-        "+2:miner",
-        "+2:privacy"
-      ],
-      "snippet": "{\"action\": \"opened\", \"issue\": {\"url\": \"https://api.github.com/repos/Rexemre/blockzero-core/issues/2\", \"repository_url\": \"https://api.github.com/repos/Rexemre/blockzero-core\", \"labels_url\": \"https://api.github.com/repos/Rexemre/blockzero-core/issues/2/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/Rexemre/blockzero-core/issues/2/comments\", \"events_url\": \"https://api.github.com/repos/Rexemre/blockzero-core/issues/2/events\", \"html_url\": \"https://github.com/Rexemre/blockzero-core/issues/2\", \"id\": 6508815815, \"node_id\": \"I_kwDOSsRwMs8AAAABg_Slxw\", \"number\": 2, \"title\": \"RFC: Evaluate ASERT per-block difficulty adjustment to reduce hashrate hopping\", \"user\": {\"login\": \"echofoxtrot1\""
     }
   ],
   "announcement_backtraces": [],
@@ -1808,7 +1810,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-11T13:39:56.933745+00:00",
+      "checked": "2026-12-12T06:34:17.843246+00:00",
       "last_state_change": null
     },
     {
@@ -1816,7 +1818,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-11T13:39:48.923776+00:00",
+      "checked": "2026-12-12T06:34:09.832544+00:00",
       "last_state_change": null
     },
     {
@@ -1824,7 +1826,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-11T13:39:52.928942+00:00",
+      "checked": "2026-12-12T06:34:13.838434+00:00",
       "last_state_change": null
     }
   ]
