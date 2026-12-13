@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-12T22:55:54.033783+00:00",
+  "generated_at": "2026-12-13T09:50:26.886137+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,77 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[PRE-ANN] OpalBit (OPBT) | CPU-first solo mining | RandomX | Testnet Jan 2027",
+      "url": "https://bitcointalk.org/index.php?topic=5600546.0",
+      "published": null,
+      "first_seen": "2026-12-13T05:02:39.310962+00:00",
+      "last_seen": "2026-12-13T09:42:56.828826+00:00",
+      "score": 38,
+      "flags": [
+        "+9:no premine",
+        "+5:mainnet",
+        "+5:genesis",
+        "+1:testnet",
+        "+4:proof of work",
+        "+2:miner",
+        "+2:mining",
+        "+2:emission",
+        "+3:compute",
+        "+5:pre-ann"
+      ],
+      "snippet": "Hi all, I've been working on a project called OpalBit and wanted to introduce it here before anything goes public. The idea: make independent solo mining worthwhile again for everyday people. You mine on the computer you already own, run your own node and find your own blocks, with no special hardware and no pool. How it works: Built on Bitcoin Core 30.4 RandomX proof of work, which suits ordinary CPUs 3-minute blocks, with ASERT difficulty adjustment 35 coins per block, halving every 700,800 blocks (about every 4 years), with a floor of 1.5 coins per block (tail emission) No premine: the genesis block pays nothing Where it's at: Private testing. A seed node is running, and I've been testing"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] QNova (QNV)  CPU miners wanted for a post-quantum testnet",
+      "url": "https://bitcointalk.org/index.php?topic=5602715.0",
+      "published": null,
+      "first_seen": "2026-12-12T22:55:52.445082+00:00",
+      "last_seen": "2026-12-13T09:43:05.732777+00:00",
+      "score": 20,
+      "flags": [
+        "+5:mainnet",
+        "+1:testnet",
+        "+4:proof-of-work",
+        "+4:cpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+2:post-quantum"
+      ],
+      "snippet": "Hi everyone! Im building QNova, a proof-of-work blockchain that uses ML-DSA and SLH-DSA signatures. Im looking for volunteers to try CPU mining and run a validating node. No GPU needed. If you give it a try, please reply with your OS, first sync time and any issues you hit. This is an experimental testnet. Test QNV has no monetary value, and theres no guaranteed transfer to mainnet."
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[PRE-ANN] EVM Layer 1 | A New Approach to GPU Mining",
+      "url": "https://bitcointalk.org/index.php?topic=5602716.0",
+      "published": null,
+      "first_seen": "2026-12-12T22:55:47.845118+00:00",
+      "last_seen": "2026-12-13T09:43:02.547257+00:00",
+      "score": 23,
+      "flags": [
+        "+6:no ico",
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:launch",
+        "+1:testnet",
+        "+4:proof of work",
+        "+2:pow",
+        "+4:gpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+5:pre-ann",
+        "-8:presale",
+        "-7:ico"
+      ],
+      "snippet": "Project Lode Hi everyone, We've been developing a new EVM Layer 1 based on Geth, with an original mining mechanism implemented directly at the protocol level. The idea is to give Proof of Work a broader role than it currently has on traditional blockchains. The node is already running on a private devnet. GPU mining, Stratum and multi-node synchronization have been successfully tested. Current specifications EVM Layer 1 based on Geth Pure Proof of Work at mainnet launch KawPoW - GPU mining 10-second target block time 100% of transaction fees go to miners No base fee burn No ICO or presale Development The core mining mechanism is already implemented. We're currently working on scalability, se"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN] (PLNM) PlenumCore - 240 second KawPow chain (GPU mining)",
       "url": "https://bitcointalk.org/index.php?topic=5602714.0",
       "published": null,
       "first_seen": "2026-12-12T21:54:16.746096+00:00",
-      "last_seen": "2026-12-12T22:24:48.276303+00:00",
+      "last_seen": "2026-12-13T09:43:01.520145+00:00",
       "score": 16,
       "flags": [
         "+9:no premine",
@@ -43,7 +109,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602679.0",
       "published": null,
       "first_seen": "2026-12-12T16:47:25.516116+00:00",
-      "last_seen": "2026-12-12T22:24:59.367289+00:00",
+      "last_seen": "2026-12-13T09:42:46.983391+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -103,7 +169,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602219.0",
       "published": null,
       "first_seen": "2026-12-12T14:45:36.625770+00:00",
-      "last_seen": "2026-12-12T22:25:02.876235+00:00",
+      "last_seen": "2026-12-13T09:42:55.604040+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -145,7 +211,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602609.0",
       "published": null,
       "first_seen": "2026-12-11T20:20:31.504846+00:00",
-      "last_seen": "2026-12-12T22:24:43.433843+00:00",
+      "last_seen": "2026-12-13T09:42:50.751855+00:00",
       "score": 36,
       "flags": [
         "+9:no premine",
@@ -198,7 +264,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-12T22:24:34.494579+00:00",
+      "last_seen": "2026-12-13T09:42:37.809358+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -215,7 +281,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-12T22:24:34.499452+00:00",
+      "last_seen": "2026-12-13T09:42:37.812574+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -232,7 +298,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-12T22:24:34.504831+00:00",
+      "last_seen": "2026-12-13T09:42:37.815676+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -249,7 +315,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-12T22:24:34.510587+00:00",
+      "last_seen": "2026-12-13T09:42:37.818906+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -293,7 +359,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602516.0",
       "published": null,
       "first_seen": "2026-12-11T01:25:36.867383+00:00",
-      "last_seen": "2026-12-11T17:46:50.679472+00:00",
+      "last_seen": "2026-12-13T09:43:03.677557+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -314,7 +380,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602499.0",
       "published": null,
       "first_seen": "2026-12-10T22:51:35.588884+00:00",
-      "last_seen": "2026-12-12T22:24:50.564125+00:00",
+      "last_seen": "2026-12-13T09:43:07.991913+00:00",
       "score": 20,
       "flags": [
         "+5:mainnet",
@@ -352,7 +418,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602493.0",
       "published": null,
       "first_seen": "2026-12-10T20:48:48.323837+00:00",
-      "last_seen": "2026-12-12T22:25:09.931565+00:00",
+      "last_seen": "2026-12-13T09:43:10.524085+00:00",
       "score": 15,
       "flags": [
         "+5:block zero",
@@ -372,7 +438,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601717.0",
       "published": null,
       "first_seen": "2026-12-10T19:45:49.727998+00:00",
-      "last_seen": "2026-12-12T22:25:07.372755+00:00",
+      "last_seen": "2026-12-13T09:42:53.273973+00:00",
       "score": 24,
       "flags": [
         "+5:mainnet",
@@ -439,7 +505,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5095346.0",
       "published": null,
       "first_seen": "2026-12-10T09:31:11.064718+00:00",
-      "last_seen": "2026-12-12T22:25:11.211140+00:00",
+      "last_seen": "2026-12-13T09:43:11.711458+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -543,7 +609,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602281.0",
       "published": null,
       "first_seen": "2026-12-09T17:33:45.484804+00:00",
-      "last_seen": "2026-12-12T22:25:00.508539+00:00",
+      "last_seen": "2026-12-13T09:43:00.494078+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -569,7 +635,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602283.0",
       "published": null,
       "first_seen": "2026-12-09T17:33:44.318811+00:00",
-      "last_seen": "2026-12-09T23:44:32.396202+00:00",
+      "last_seen": "2026-12-13T09:43:04.718021+00:00",
       "score": 17,
       "flags": [
         "+5:mainnet",
@@ -616,7 +682,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602244.0",
       "published": null,
       "first_seen": "2026-12-09T12:57:27.976791+00:00",
-      "last_seen": "2026-12-12T22:25:13.417359+00:00",
+      "last_seen": "2026-12-13T09:43:14.151739+00:00",
       "score": 18,
       "flags": [
         "+4:proof-of-work",
@@ -707,7 +773,7 @@
       "url": "https://github.com/vidichain/vidi",
       "published": "2026-12-08T13:43:09Z",
       "first_seen": "2026-12-08T15:21:30.138876+00:00",
-      "last_seen": "2026-12-12T22:24:22.040536+00:00",
+      "last_seen": "2026-12-13T09:42:25.351386+00:00",
       "score": 16,
       "flags": [
         "+2:launch",
@@ -834,7 +900,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601896.0",
       "published": null,
       "first_seen": "2026-12-07T15:45:00.982878+00:00",
-      "last_seen": "2026-12-12T22:25:14.427161+00:00",
+      "last_seen": "2026-12-13T04:32:23.302766+00:00",
       "score": 27,
       "flags": [
         "+5:mainnet",
@@ -875,7 +941,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602010.0",
       "published": null,
       "first_seen": "2026-12-07T04:25:05.334103+00:00",
-      "last_seen": "2026-12-11T15:12:40.725338+00:00",
+      "last_seen": "2026-12-13T09:42:54.448913+00:00",
       "score": 51,
       "flags": [
         "+9:no premine",
@@ -1032,8 +1098,8 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-05T03:13:12.182919+00:00",
-      "last_seen": "2026-12-12T22:24:44.667372+00:00",
-      "score": 23,
+      "last_seen": "2026-12-13T09:42:52.005452+00:00",
+      "score": 26,
       "flags": [
         "+9:no premine",
         "+7:fair launch",
@@ -1054,9 +1120,10 @@
         "-7:ico",
         "-8:dev fee",
         "-8:developer fee",
-        "-8:premine"
+        "-8:premine",
+        "+3:runnable-artifact"
       ],
-      "snippet": "When the NSA says it's time, it's time. Q512. On 2 December 2026 the U.S. National Security Agency advised national security system owners, operators and vendors to accelerate the transition to post-quantum cryptography immediately: NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems . That headline is committed in the Q512 genesis block. What Q512 is Q512 is a new, CPU-mineable cryptocurrency from Q512 Developers. This is a fair launch: no premine, no ICO, no presale, no developer fee, no developer reward, no warm-up. Block 1 pays the full 25 Q512 to whoever mines it. Every coin is mined. Block explorer: https://explorer.q512.dev/ The chain is "
+      "snippet": "When the NSA says it's time, it's time. Q512. On 2 December 2026 the U.S. National Security Agency advised national security system owners, operators and vendors to accelerate the transition to post-quantum cryptography immediately: NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems . That headline is committed in the Q512 genesis block. Code mirror: gitlab.com/q512-group (Q512 node, QuantumX, QBot). GitHub links below stay as they are. What Q512 is Q512 is a new, CPU-mineable cryptocurrency from Q512 Developers. This is a fair launch: no premine, no ICO, no presale, no developer fee, no developer reward, no warm-up. Block 1 pays the full 25 Q5"
     },
     {
       "source": "github-events",
@@ -1064,7 +1131,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-29250747163",
       "published": "2026-12-04T21:04:44Z",
       "first_seen": "2026-12-05T21:38:54.365078+00:00",
-      "last_seen": "2026-12-12T22:24:34.514085+00:00",
+      "last_seen": "2026-12-13T09:42:37.820843+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -1242,7 +1309,7 @@
       "url": "https://github.com/qubiqoin/qubiqoin",
       "published": "2026-12-03T17:30:26Z",
       "first_seen": "2026-12-03T22:28:42.216821+00:00",
-      "last_seen": "2026-12-12T22:24:19.515114+00:00",
+      "last_seen": "2026-12-13T09:42:22.873534+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -1394,7 +1461,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601492.0",
       "published": null,
       "first_seen": "2026-12-01T22:09:33.052850+00:00",
-      "last_seen": "2026-12-12T22:24:53.015246+00:00",
+      "last_seen": "2026-12-13T08:40:46.727427+00:00",
       "score": 35,
       "flags": [
         "+9:no premine",
@@ -1421,7 +1488,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601453.0",
       "published": null,
       "first_seen": "2026-12-01T14:59:04.507521+00:00",
-      "last_seen": "2026-12-12T22:24:46.003987+00:00",
+      "last_seen": "2026-12-13T07:07:20.767072+00:00",
       "score": 39,
       "flags": [
         "+7:fair launch",
@@ -1446,7 +1513,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5595967.0",
       "published": null,
       "first_seen": "2026-12-01T11:54:46.475423+00:00",
-      "last_seen": "2026-12-12T22:25:05.934292+00:00",
+      "last_seen": "2026-12-13T09:42:59.294143+00:00",
       "score": 19,
       "flags": [
         "+5:mainnet",
@@ -1657,7 +1724,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601042.0",
       "published": null,
       "first_seen": "2026-11-26T20:34:35.834781+00:00",
-      "last_seen": "2026-12-12T22:24:55.437872+00:00",
+      "last_seen": "2026-12-13T05:34:18.117567+00:00",
       "score": 41,
       "flags": [
         "+9:no premine",
@@ -1753,67 +1820,6 @@
         "-8:premine"
       ],
       "snippet": "LiAura Coin (LIA) Independent Layer-1 Privacy Cryptocurrency  RandomX PoW  Mainnet Live Wallet service notice  4 December 2026 The old public wallet RPC at https://node.serviupedidos.com.br is offline. The browser redirect leads to our website, not to a wallet node. The wallet may show an outdated balance or fail to send until it syncs with a trusted LiAura node. This outage does not erase or move any LIA. If a send failed or is pending, check its status after syncing before retrying. Keep your recovery phrase offline and never share it. No replacement public wallet RPC has been verified. LiAura Coin (LIA) is an independent Layer-1 privacy cryptocurrency based on CryptoNote / Monero (v0.1"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] Neurai [XNA] - Layer1 Blockchain 🟣 KAWPOW - GPU mining",
-      "url": "https://bitcointalk.org/index.php?topic=5454663.0",
-      "published": null,
-      "first_seen": "2026-11-25T19:21:31.736994+00:00",
-      "last_seen": "2026-12-11T19:19:35.800616+00:00",
-      "score": 30,
-      "flags": [
-        "+5:genesis",
-        "+2:launch",
-        "+2:open source",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+4:gpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+1:decentralized",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "https://neurai.org/neurai-bitcointalk.jpg Neurai: A Peer-to-Peer Digital Asset System What is Neurai? Neurai is a decentralized open source protocol optimized to transfer cryptoassets from one party to another on Layer1. The project aims to integrate NFT and Tokens with IoT and artificial intelligence applications. ROADMAP First Stage(2023): - Spread the network over multiple nodes across the planet. - Increase the number of active users - Block explorer for the Assets (NFT/Tokens) - New wallets, including mobile - Agreements with compatible projects, such as FLUX. - Search for a minimum price to guarantee the network. - First exchanges to facilitate access to new users and miners. - Hackath"
-    },
-    {
-      "source": "github-events",
-      "title": "pearl-research-labs/pearl: PullRequestReviewCommentEvent 21240075817",
-      "url": "https://github.com/pearl-research-labs/pearl#event-21240075817",
-      "published": "2026-11-25T09:06:43Z",
-      "first_seen": "2026-11-25T09:34:01.881220+00:00",
-      "last_seen": "2026-11-25T20:22:52.425215+00:00",
-      "score": 12,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+1:testnet",
-        "+2:pow",
-        "+2:miner",
-        "+2:privacy",
-        "-5:points"
-      ],
-      "snippet": "{\"action\": \"created\", \"comment\": {\"url\": \"https://api.github.com/repos/pearl-research-labs/pearl/pulls/comments/4692602481\", \"pull_request_review_id\": 6054625815, \"id\": 4692602481, \"node_id\": \"PRRC_kwDOSGtMDc8AAAABF7NucQ\", \"diff_hunk\": \"@@ -580,6 +600,10 @@ var TestNetParams = Params{\\n \\n \\tSaltedSeedForkHeight: 38648,\\n \\n+\\t// FP8 (V4) hardfork. Scheduled at tip 67302 (2026-11-17 15:40 UTC) plus\\n+\\t// ~4 hours at the observed ~209s block interval: ~19:40 UTC.\\n+\\tFp8ForkHeight: 67415,\", \"path\": \"node/chaincfg/params.go\", \"commit_id\": \"c7456cb2029959883d4927e72a60225d6b8d8fdc\", \"original_commit_id\": \"20b864d899e375e601d2d86e87371bbdb86b755d\", \"user\": {\"login\": \"cursor[bot]\", \"id\": 2069513"
-    },
-    {
-      "source": "github-events",
-      "title": "Instinctes/nightfall: IssueCommentEvent 21131155587",
-      "url": "https://github.com/Instinctes/nightfall#event-21131155587",
-      "published": "2026-11-24T12:48:05Z",
-      "first_seen": "2026-11-24T13:02:33.926641+00:00",
-      "last_seen": "2026-11-29T19:21:24.955393+00:00",
-      "score": 19,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:pow",
-        "+2:mining",
-        "+2:emission",
-        "+2:privacy",
-        "+1:decentralized"
-      ],
-      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/80\", \"repository_url\": \"https://api.github.com/repos/Instinctes/nightfall\", \"labels_url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/80/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/80/comments\", \"events_url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/80/events\", \"html_url\": \"https://github.com/Instinctes/nightfall/pull/80\", \"id\": 6105948947, \"node_id\": \"PR_kwDOT2kZwM8AAAABLmWc_Q\", \"number\": 80, \"title\": \"research: add bounded Nightpool PPLNS accounting reference\", \"user\": {\"login\": \"nightfall-wizard\", \"id\": 335587678, \"no"
     }
   ],
   "announcement_backtraces": [],
@@ -1824,7 +1830,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-12T22:25:27.796891+00:00",
+      "checked": "2026-12-13T09:43:27.547685+00:00",
       "last_state_change": null
     },
     {
@@ -1832,7 +1838,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-12T22:25:19.787202+00:00",
+      "checked": "2026-12-13T09:43:19.540162+00:00",
       "last_state_change": null
     },
     {
@@ -1840,7 +1846,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-12T22:25:23.792148+00:00",
+      "checked": "2026-12-13T09:43:23.543028+00:00",
       "last_state_change": null
     }
   ]
