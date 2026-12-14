@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-14T01:23:55.624650+00:00",
+  "generated_at": "2026-12-14T15:51:38.404329+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -14,7 +14,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5586901.0",
       "published": null,
       "first_seen": "2026-12-13T21:29:17.254584+00:00",
-      "last_seen": "2026-12-14T01:05:09.893541+00:00",
+      "last_seen": "2026-12-14T05:43:34.247094+00:00",
       "score": 33,
       "flags": [
         "+2:open source",
@@ -36,7 +36,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602785.0",
       "published": null,
       "first_seen": "2026-12-13T17:22:26.227561+00:00",
-      "last_seen": "2026-12-14T01:05:14.740794+00:00",
+      "last_seen": "2026-12-14T15:26:42.113754+00:00",
       "score": 21,
       "flags": [
         "+5:mainnet",
@@ -55,7 +55,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600546.0",
       "published": null,
       "first_seen": "2026-12-13T05:02:39.310962+00:00",
-      "last_seen": "2026-12-13T14:48:34.764111+00:00",
+      "last_seen": "2026-12-14T15:26:38.105370+00:00",
       "score": 38,
       "flags": [
         "+9:no premine",
@@ -151,7 +151,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602679.0",
       "published": null,
       "first_seen": "2026-12-12T16:47:25.516116+00:00",
-      "last_seen": "2026-12-14T01:04:56.161435+00:00",
+      "last_seen": "2026-12-14T15:26:34.233534+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -253,7 +253,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602609.0",
       "published": null,
       "first_seen": "2026-12-11T20:20:31.504846+00:00",
-      "last_seen": "2026-12-14T01:05:03.574099+00:00",
+      "last_seen": "2026-12-14T14:25:08.987402+00:00",
       "score": 36,
       "flags": [
         "+9:no premine",
@@ -306,7 +306,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-14T01:04:45.707701+00:00",
+      "last_seen": "2026-12-14T15:26:18.700107+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -323,7 +323,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-14T01:04:45.709284+00:00",
+      "last_seen": "2026-12-14T15:26:18.704338+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -340,7 +340,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-14T01:04:45.711181+00:00",
+      "last_seen": "2026-12-14T15:26:18.708269+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -357,7 +357,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-14T01:04:45.713958+00:00",
+      "last_seen": "2026-12-14T15:26:18.712371+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -460,7 +460,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602493.0",
       "published": null,
       "first_seen": "2026-12-10T20:48:48.323837+00:00",
-      "last_seen": "2026-12-14T01:05:15.769201+00:00",
+      "last_seen": "2026-12-14T15:26:43.138436+00:00",
       "score": 15,
       "flags": [
         "+5:block zero",
@@ -520,7 +520,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602424.0",
       "published": null,
       "first_seen": "2026-12-10T14:37:28.607953+00:00",
-      "last_seen": "2026-12-14T01:05:01.145117+00:00",
+      "last_seen": "2026-12-14T15:26:31.765235+00:00",
       "score": 45,
       "flags": [
         "+9:no premine",
@@ -547,7 +547,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5095346.0",
       "published": null,
       "first_seen": "2026-12-10T09:31:11.064718+00:00",
-      "last_seen": "2026-12-14T01:05:17.029933+00:00",
+      "last_seen": "2026-12-14T15:26:44.386367+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -724,7 +724,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602244.0",
       "published": null,
       "first_seen": "2026-12-09T12:57:27.976791+00:00",
-      "last_seen": "2026-12-14T01:05:19.408181+00:00",
+      "last_seen": "2026-12-14T10:51:56.774653+00:00",
       "score": 18,
       "flags": [
         "+4:proof-of-work",
@@ -743,7 +743,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602222.0",
       "published": null,
       "first_seen": "2026-12-09T07:15:43.533239+00:00",
-      "last_seen": "2026-12-14T01:05:11.044694+00:00",
+      "last_seen": "2026-12-14T02:07:28.156948+00:00",
       "score": 33,
       "flags": [
         "+9:no premine",
@@ -815,7 +815,7 @@
       "url": "https://github.com/vidichain/vidi",
       "published": "2026-12-08T13:43:09Z",
       "first_seen": "2026-12-08T15:21:30.138876+00:00",
-      "last_seen": "2026-12-13T22:30:36.991261+00:00",
+      "last_seen": "2026-12-14T10:19:44.404133+00:00",
       "score": 16,
       "flags": [
         "+2:launch",
@@ -983,7 +983,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602010.0",
       "published": null,
       "first_seen": "2026-12-07T04:25:05.334103+00:00",
-      "last_seen": "2026-12-13T22:00:02.530867+00:00",
+      "last_seen": "2026-12-14T13:24:39.169026+00:00",
       "score": 51,
       "flags": [
         "+9:no premine",
@@ -1034,7 +1034,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601988.0",
       "published": null,
       "first_seen": "2026-12-06T20:13:46.921398+00:00",
-      "last_seen": "2026-12-13T20:26:30.966948+00:00",
+      "last_seen": "2026-12-14T13:54:32.546060+00:00",
       "score": 22,
       "flags": [
         "+7:fair launch",
@@ -1075,12 +1075,33 @@
       "snippet": "Riecoin Reborn  community maintenance of Riecoin Core and rieMiner Riecoin Core 2612 (Bitcoin Core 32.1 base) and rieMiner 2612  test builds available Hello everyone, I would like to help bring the Riecoin project back to life. I tried to reach Pttn, the developer who maintained Riecoin Core and rieMiner over the last years, but could not get in contact through any channel. Because the software should not fall behind, I started publishing updates from a new GitHub repository. If Pttn returns, all of this work is open and can be merged back. Nothing changes for the network. There is no fork and no rule change. The chain, the addresses (ric1 ), wallets, pools and exchanges keep working exact"
     },
     {
+      "source": "github-search",
+      "title": "cannergtfo-commits/blazar-bot-chain",
+      "url": "https://github.com/cannergtfo-commits/blazar-bot-chain",
+      "published": "2026-12-06T10:11:24Z",
+      "first_seen": "2026-12-14T02:37:03.816577+00:00",
+      "last_seen": "2026-12-14T14:55:16.926306+00:00",
+      "score": 32,
+      "flags": [
+        "+7:fair launch",
+        "+5:mainnet",
+        "+2:launch",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+4:cpu mining",
+        "+4:gpu mining",
+        "+2:mining",
+        "+2:post-quantum"
+      ],
+      "snippet": "Post-quantum proof-of-work chain for AI agents and games. Mainnet beta is live: fair launch, ML-DSA signatures, ProgPoW CPU/GPU mining, WASM contracts. Set up CPU mining in about a minute. created 2026-12-06T10:11:24Z updated 2026-12-14T01:51:11Z language Rust topics ai-agents blockchain cpu-mining crypto-mining fair-launch gpu-mining layer-1 llms-txt mcp ml-dsa post-quantum post-quantum-cryptography progpow proof-of-work rust smart-contracts wasm"
+    },
+    {
       "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[PRE-ANN] PowMachina (POWM) | CPU + GPU PoW | No premine | Mainnet Dec 21, 2026",
       "url": "https://bitcointalk.org/index.php?topic=5601919.0",
       "published": null,
       "first_seen": "2026-12-06T08:23:21.890774+00:00",
-      "last_seen": "2026-12-14T01:05:07.525991+00:00",
+      "last_seen": "2026-12-14T09:49:06.439571+00:00",
       "score": 17,
       "flags": [
         "+9:no premine",
@@ -1140,7 +1161,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-05T03:13:12.182919+00:00",
-      "last_seen": "2026-12-14T01:05:04.845669+00:00",
+      "last_seen": "2026-12-14T14:55:46.586700+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -1173,7 +1194,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-29250747163",
       "published": "2026-12-04T21:04:44Z",
       "first_seen": "2026-12-05T21:38:54.365078+00:00",
-      "last_seen": "2026-12-14T01:04:45.715195+00:00",
+      "last_seen": "2026-12-14T15:26:18.714422+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -1504,7 +1525,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601492.0",
       "published": null,
       "first_seen": "2026-12-01T22:09:33.052850+00:00",
-      "last_seen": "2026-12-13T20:26:33.297783+00:00",
+      "last_seen": "2026-12-14T13:24:37.922390+00:00",
       "score": 35,
       "flags": [
         "+9:no premine",
@@ -1531,7 +1552,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601453.0",
       "published": null,
       "first_seen": "2026-12-01T14:59:04.507521+00:00",
-      "last_seen": "2026-12-13T07:07:20.767072+00:00",
+      "last_seen": "2026-12-14T15:26:35.484196+00:00",
       "score": 39,
       "flags": [
         "+7:fair launch",
@@ -1556,7 +1577,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5595967.0",
       "published": null,
       "first_seen": "2026-12-01T11:54:46.475423+00:00",
-      "last_seen": "2026-12-14T01:05:06.364289+00:00",
+      "last_seen": "2026-12-14T12:52:54.370169+00:00",
       "score": 19,
       "flags": [
         "+5:mainnet",
@@ -1789,32 +1810,6 @@
         "-8:premine"
       ],
       "snippet": "Noxium (NOX)  Private Cryptocurrency with a Fixed Supply of 18 Million Coins About project Noxium is an independent privacy-focused cryptocurrency based on Monero (v0.18). The project combines Monero's proven privacy technologies with a Bitcoin-inspired fixed supply model. Unlike Monero, Noxium has a strictly limited maximum supply of 18,000,000 NOX and does not use perpetual tail emission. Noxium is designed around three main principles: financial privacy, fair CPU mining and predictable monetary policy. The project launched without a premine or ICO. Its goal is to provide an independent, decentralized cryptocurrency where privacy is built directly into the protocol. Features Private trans"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] Solvyren (SVY)  Mainnet Live | SMW-16/2048 v1 | Public Mining Open",
-      "url": "https://bitcointalk.org/index.php?topic=5600998.0",
-      "published": null,
-      "first_seen": "2026-11-26T12:48:52.345567+00:00",
-      "last_seen": "2026-12-05T13:28:13.085133+00:00",
-      "score": 29,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:launch",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+2:miner",
-        "+2:mining",
-        "+2:emission",
-        "+4:inference",
-        "+3:compute",
-        "+2:otc",
-        "+1:p2p",
-        "-8:team allocation",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "Solvyren (SVY) Mainnet live · Public mining open · Cloud servers available for rent Solvyren MatrixWork SMW-16/2048 v1 (MatMul-class proof-of-work) · GRANDPA finality Website: https://solvyren.com Whitepaper (v0.4.1, mainnet edition): https://solvyren.com/whitepaper Explorer (SVYscan): https://scan.solvyren.com Official pool: https://pool.solvyren.com · tls://pool.solvyren.com:18444 Cloud console: https://cloud.solvyren.com Wallet: https://wallet.solvyren.com/about Live dashboard: https://solvyren.com/live 1. Overview Solvyren is a proof-of-work blockchain whose mainnet is live and whose public mining is open . Blocks are produced with Solvyren MatrixWork SMW-16/2048 v1 , a MatMul-class proo"
     }
   ],
   "announcement_backtraces": [],
@@ -1825,7 +1820,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-14T01:05:32.936010+00:00",
+      "checked": "2026-12-14T15:26:59.272614+00:00",
       "last_state_change": null
     },
     {
@@ -1833,7 +1828,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-14T01:05:24.925855+00:00",
+      "checked": "2026-12-14T15:26:51.262618+00:00",
       "last_state_change": null
     },
     {
@@ -1841,7 +1836,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-14T01:05:28.931275+00:00",
+      "checked": "2026-12-14T15:26:55.267816+00:00",
       "last_state_change": null
     }
   ]
