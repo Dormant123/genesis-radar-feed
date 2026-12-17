@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-17T03:12:46.588301+00:00",
+  "generated_at": "2026-12-17T09:49:59.175459+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -9,12 +9,58 @@
   },
   "public_findings": [
     {
+      "source": "github-events",
+      "title": "pearl-research-labs/pearl: IssuesEvent 23809111408",
+      "url": "https://github.com/pearl-research-labs/pearl#event-23809111408",
+      "published": "2026-12-17T09:20:48Z",
+      "first_seen": "2026-12-17T09:38:42.814885+00:00",
+      "last_seen": "2026-12-17T09:38:42.814885+00:00",
+      "score": 15,
+      "flags": [
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:privacy",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "{\"action\": \"opened\", \"issue\": {\"url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/595\", \"repository_url\": \"https://api.github.com/repos/pearl-research-labs/pearl\", \"labels_url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/595/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/595/comments\", \"events_url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/595/events\", \"html_url\": \"https://github.com/pearl-research-labs/pearl/issues/595\", \"id\": 7074114642, \"node_id\": \"I_kwDOSGtMDc8AAAABpaZsUg\", \"number\": 595, \"title\": \"Wallet: multi-leaf P2MR outputs produce invalid spend witnesses (latent until nativ"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] Lataris (LTR) | Post-quantum signatures | RandomX CPU mining | 1-min blocks | No premine | MIT",
+      "url": "https://bitcointalk.org/index.php?topic=5603172.0",
+      "published": null,
+      "first_seen": "2026-12-17T04:28:56.346415+00:00",
+      "last_seen": "2026-12-17T09:39:00.147520+00:00",
+      "score": 46,
+      "flags": [
+        "+9:no premine",
+        "+7:fair launch",
+        "+6:no token sale",
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:launch",
+        "+1:testnet",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+4:cpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+2:emission",
+        "+3:compute",
+        "+2:post-quantum",
+        "-7:ico",
+        "-8:premine",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "LATARIS (LTR) Money that outlasts the machine. Proof-of-work money with post-quantum signatures from block one , mined on ordinary CPUs . Fixed supply. Every coin mined. No premine. No founder reward. No token sale. Mainnet live since 14 Dec 2026, 15:14 UTC Website: https://lataris.com Explorer: https://explorer.lataris.com GitHub (MIT): https://github.com/lataris-network/lataris Web wallet: https://wallet.lataris.com Downloads (Windows / macOS / Linux / Android): https://lataris.com/download X: https://x.com/latarisnetwork What is Lataris? Lataris is a proof-of-work currency built to last. Every spend is signed with a post-quantum signature from the very first block, blocks arrive every min"
+    },
+    {
       "source": "github-search",
       "title": "Veinium/veinium",
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-17T02:56:33.106924+00:00",
+      "last_seen": "2026-12-17T09:38:32.225299+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -32,7 +78,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602875.0",
       "published": null,
       "first_seen": "2026-12-16T23:54:27.411096+00:00",
-      "last_seen": "2026-12-17T02:56:59.385220+00:00",
+      "last_seen": "2026-12-17T09:39:02.717079+00:00",
       "score": 43,
       "flags": [
         "+9:no premine",
@@ -59,7 +105,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603159.0",
       "published": null,
       "first_seen": "2026-12-16T23:23:08.805296+00:00",
-      "last_seen": "2026-12-17T02:57:00.407397+00:00",
+      "last_seen": "2026-12-17T09:39:03.758917+00:00",
       "score": 52,
       "flags": [
         "+9:no premine",
@@ -91,7 +137,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5425042.0",
       "published": null,
       "first_seen": "2026-12-16T19:15:49.233126+00:00",
-      "last_seen": "2026-12-17T02:56:54.585766+00:00",
+      "last_seen": "2026-12-17T09:38:55.569738+00:00",
       "score": 42,
       "flags": [
         "+9:no premine",
@@ -159,7 +205,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603029.0",
       "published": null,
       "first_seen": "2026-12-16T01:49:25.436863+00:00",
-      "last_seen": "2026-12-17T02:57:04.872884+00:00",
+      "last_seen": "2026-12-17T09:39:08.222410+00:00",
       "score": 33,
       "flags": [
         "+9:no premine",
@@ -337,7 +383,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602785.0",
       "published": null,
       "first_seen": "2026-12-13T17:22:26.227561+00:00",
-      "last_seen": "2026-12-17T02:57:13.884876+00:00",
+      "last_seen": "2026-12-17T09:39:14.535054+00:00",
       "score": 21,
       "flags": [
         "+5:mainnet",
@@ -426,7 +472,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602679.0",
       "published": null,
       "first_seen": "2026-12-12T16:47:25.516116+00:00",
-      "last_seen": "2026-12-17T02:56:55.822317+00:00",
+      "last_seen": "2026-12-17T09:38:56.787631+00:00",
       "score": 27,
       "flags": [
         "+9:no premine",
@@ -485,7 +531,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602219.0",
       "published": null,
       "first_seen": "2026-12-12T14:45:36.625770+00:00",
-      "last_seen": "2026-12-17T02:56:57.040826+00:00",
+      "last_seen": "2026-12-17T09:38:57.948270+00:00",
       "score": 28,
       "flags": [
         "+9:no premine",
@@ -580,7 +626,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-17T02:56:46.889095+00:00",
+      "last_seen": "2026-12-17T09:38:47.211051+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -597,7 +643,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-17T02:56:46.891543+00:00",
+      "last_seen": "2026-12-17T09:38:47.216133+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -614,7 +660,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-17T02:56:46.895081+00:00",
+      "last_seen": "2026-12-17T09:38:47.220968+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -631,7 +677,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-17T02:56:46.896666+00:00",
+      "last_seen": "2026-12-17T09:38:47.225194+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -734,7 +780,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602493.0",
       "published": null,
       "first_seen": "2026-12-10T20:48:48.323837+00:00",
-      "last_seen": "2026-12-17T02:57:14.919231+00:00",
+      "last_seen": "2026-12-17T09:39:15.543187+00:00",
       "score": 15,
       "flags": [
         "+5:block zero",
@@ -794,7 +840,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602424.0",
       "published": null,
       "first_seen": "2026-12-10T14:37:28.607953+00:00",
-      "last_seen": "2026-12-17T02:57:08.850663+00:00",
+      "last_seen": "2026-12-17T08:06:09.131076+00:00",
       "score": 45,
       "flags": [
         "+9:no premine",
@@ -951,7 +997,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602283.0",
       "published": null,
       "first_seen": "2026-12-09T17:33:44.318811+00:00",
-      "last_seen": "2026-12-17T02:57:02.609664+00:00",
+      "last_seen": "2026-12-17T09:39:05.970683+00:00",
       "score": 17,
       "flags": [
         "+5:mainnet",
@@ -1354,7 +1400,7 @@
       "url": "https://github.com/cannergtfo-commits/blazar-bot-chain",
       "published": "2026-12-06T10:11:24Z",
       "first_seen": "2026-12-14T02:37:03.816577+00:00",
-      "last_seen": "2026-12-17T02:56:38.176089+00:00",
+      "last_seen": "2026-12-17T09:38:37.846818+00:00",
       "score": 32,
       "flags": [
         "+7:fair launch",
@@ -1375,7 +1421,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601919.0",
       "published": null,
       "first_seen": "2026-12-06T08:23:21.890774+00:00",
-      "last_seen": "2026-12-17T02:57:07.501271+00:00",
+      "last_seen": "2026-12-17T09:39:10.784520+00:00",
       "score": 17,
       "flags": [
         "+9:no premine",
@@ -1435,7 +1481,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-05T03:13:12.182919+00:00",
-      "last_seen": "2026-12-17T02:57:06.386165+00:00",
+      "last_seen": "2026-12-17T09:39:09.637320+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -1467,7 +1513,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-29250747163",
       "published": "2026-12-04T21:04:44Z",
       "first_seen": "2026-12-05T21:38:54.365078+00:00",
-      "last_seen": "2026-12-17T02:56:46.897740+00:00",
+      "last_seen": "2026-12-17T09:38:47.227878+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -1791,61 +1837,6 @@
         "+2:privacy"
       ],
       "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/547\", \"repository_url\": \"https://api.github.com/repos/pearl-research-labs/pearl\", \"labels_url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/547/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/547/comments\", \"events_url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/547/events\", \"html_url\": \"https://github.com/pearl-research-labs/pearl/issues/547\", \"id\": 6674504485, \"node_id\": \"I_kwDOSGtMDc8AAAABjdTbJQ\", \"number\": 547, \"title\": \"Windows Pearl Wallet v3.0.0: zero peers and no sync\", \"user\": {\"login\": \"wwww0512\""
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] AMAGI (AMG) | Zero fees | Fair launch, no premine | SHA-256 | 1 Dec 22:00",
-      "url": "https://bitcointalk.org/index.php?topic=5601492.0",
-      "published": null,
-      "first_seen": "2026-12-01T22:09:33.052850+00:00",
-      "last_seen": "2026-12-17T02:56:58.285797+00:00",
-      "score": 43,
-      "flags": [
-        "+9:no premine",
-        "+7:fair launch",
-        "+6:no ico",
-        "+5:genesis",
-        "+2:launch",
-        "+4:proof of work",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+3:compute",
-        "+2:post-quantum",
-        "+3:no exchange",
-        "+1:p2p",
-        "-7:ico",
-        "-8:team allocation",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "UPDATE Dec 16: AMAGI 0.3.0 + Wallet 0.2.0 released (quantum-safe keys). Please upgrade before block 53,000 (around Dec 18). Node: amagi.ch/inizia.html | Wallet: amagi.ch/wallet.html AMAGI ama-gi: the oldest known written word for \"freedom\" Peer-to-peer electronic cash where sending money costs nothing. No premine. No founders' coins. No ICO. No team allocation. The genesis block is dated 1 December 2026, 22:00:00 UTC and its output is unspendable. Every coin is mined, under the same rules for everyone. Wallet (Windows / Linux) | Node install / upgrade | Website | Explorer Why Fees push small payments off proof-of-work chains, and with them the people who need open money most. AMAGI keeps wha"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026",
-      "url": "https://bitcointalk.org/index.php?topic=5601453.0",
-      "published": null,
-      "first_seen": "2026-12-01T14:59:04.507521+00:00",
-      "last_seen": "2026-12-16T08:28:55.583062+00:00",
-      "score": 39,
-      "flags": [
-        "+7:fair launch",
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:launch",
-        "+1:testnet",
-        "+4:proof of work",
-        "+2:miner",
-        "+2:mining",
-        "+2:emission",
-        "+3:compute",
-        "+2:privacy",
-        "+1:p2p",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "CAMO logo [ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026 Fair launch: Dec 15, 2026, 18:00 UTC. Public stagenet open now. Hidden in plain sight. CAMO is digital cash that hides the sender, the receiver and the amount of every payment, with no opt-in and no exceptions. It runs Monero's audited privacy technology, unchanged. Why another coin? CAMO is a deliberately conservative Monero fork: the cryptography and consensus code are Monero's v0.18, kept as-is. What changes is parameters (name, ports, addresses, genesis, 1-minute blocks) and a launch done in the open: a public stagenet first, one disclosed allocation, and its own desktop wallet, Ghillie, ready on la"
     }
   ],
   "announcement_backtraces": [],
@@ -1856,7 +1847,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-17T02:57:28.294854+00:00",
+      "checked": "2026-12-17T09:39:34.497082+00:00",
       "last_state_change": null
     },
     {
@@ -1864,7 +1855,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-17T02:57:20.287758+00:00",
+      "checked": "2026-12-17T09:39:26.487067+00:00",
       "last_state_change": null
     },
     {
@@ -1872,7 +1863,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-17T02:57:24.293218+00:00",
+      "checked": "2026-12-17T09:39:30.492409+00:00",
       "last_state_change": null
     }
   ]
