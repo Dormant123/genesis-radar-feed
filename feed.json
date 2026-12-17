@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-17T16:04:57.734532+00:00",
+  "generated_at": "2026-12-17T20:27:55.118204+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -9,12 +9,94 @@
   },
   "public_findings": [
     {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] Starling Coin (SBIRD) - SHA-256, no premine, launch 17 Dec 20:00 UTC",
+      "url": "https://bitcointalk.org/index.php?topic=5603236.0",
+      "published": null,
+      "first_seen": "2026-12-17T19:21:35.468617+00:00",
+      "last_seen": "2026-12-17T20:22:33.166535+00:00",
+      "score": 20,
+      "flags": [
+        "+9:no premine",
+        "+5:mainnet",
+        "+2:launch",
+        "+2:open source",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+3:compute",
+        "-8:developer fee",
+        "-5:points",
+        "-8:premine",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "https://raw.githubusercontent.com/porkie02/starling-coin/main/assets/starling.png STARLING COIN SBIRD | SHA-256 proof of work | Open source | No premine Mining opens 17 December 2026, 20:00 UTC Download | Source code This is experimental software with no independent security audit. Nothing is for sale. The coins are not an investment and may never be worth anything. Starling Coin is not connected with Starling Bank or any other company. What is it? A small, open-source proof-of-work chain written in Python, with a desktop wallet, a built-in miner, a server program and Stratum support for mining machines. I'm looking for people to run it, try to break it and review the code. The coin Mining D"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN][RVC] RevoCoin - independent SHA-256d PoW, no premine, live relay",
+      "url": "https://bitcointalk.org/index.php?topic=5603230.0",
+      "published": null,
+      "first_seen": "2026-12-17T17:48:25.990215+00:00",
+      "last_seen": "2026-12-17T20:22:35.472030+00:00",
+      "score": 17,
+      "flags": [
+        "+9:no premine",
+        "+5:genesis",
+        "+2:launch",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+3:no exchange",
+        "-10:founder allocation",
+        "-5:points",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "RevoCoin (RVC) is an independent, fair-launch proof-of-work currency built from first principles. It has its own genesis block, address format, ports, and data files, and it never connects to the Bitcoin network. Status: early, experimental, unaudited. There is no exchange listing and no reliable market price. The proof-of-work target is intentionally easy, so the chain is cheap to test and easy to attack. Treat RVC as experimental currency, not an investment or a store of value. Specifications Consensus: SHA-256d proof-of-work, signed UTXO transactions, Merkle commitments Supply cap: 21,000,000 RVC Subsidy: 50 RVC per block, halving every 210,000 blocks Coinbase maturity: 100 blocks Decimal"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[PRE-ANN] Sovareon (SVAE) | SHA-256d | ASERT | SLE-10 | Planned Fair Launch",
+      "url": "https://bitcointalk.org/index.php?topic=5603227.0",
+      "published": null,
+      "first_seen": "2026-12-17T16:46:59.716994+00:00",
+      "last_seen": "2026-12-17T20:22:29.713111+00:00",
+      "score": 17,
+      "flags": [
+        "+9:no premine",
+        "+7:fair launch",
+        "+6:no ico",
+        "+5:mainnet",
+        "+2:launch",
+        "+1:testnet",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+2:emission",
+        "+1:decentralized",
+        "+5:pre-ann",
+        "-8:presale",
+        "-7:ico",
+        "-8:dev fee",
+        "-8:developer fee",
+        "-8:premine",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "S O V A R E O N SVAE Independent by Design. SHA-256d | Proof of Work | ASERT | SLE-10 NO PREMINE PLANNED | NO DEV FEE PLANNED | NO ICO PRE-ALPHA - ACTIVE DEVELOPMENT 01 | INTRODUCTION Hello BitcoinTalk community, We are excited to introduce Sovareon (SVAE) , an independent Proof-of-Work cryptocurrency currently under active development. Sovareon was born out of a passion for traditional cryptocurrency mining, decentralized blockchain technology and the original principles of independent digital currencies. Our goal is to create an independent blockchain with transparent consensus rules, predictable long-term monetary policy and a fair network launch. Sovareon is based on Bitcoin Core and ope"
+    },
+    {
       "source": "github-events",
       "title": "pearl-research-labs/pearl: IssuesEvent 23809111408",
       "url": "https://github.com/pearl-research-labs/pearl#event-23809111408",
       "published": "2026-12-17T09:20:48Z",
       "first_seen": "2026-12-17T09:38:42.814885+00:00",
-      "last_seen": "2026-12-17T15:46:40.445092+00:00",
+      "last_seen": "2026-12-17T19:51:28.722933+00:00",
       "score": 15,
       "flags": [
         "+5:mainnet",
@@ -30,7 +112,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603172.0",
       "published": null,
       "first_seen": "2026-12-17T04:28:56.346415+00:00",
-      "last_seen": "2026-12-17T15:46:58.143403+00:00",
+      "last_seen": "2026-12-17T20:22:30.876709+00:00",
       "score": 46,
       "flags": [
         "+9:no premine",
@@ -60,7 +142,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-17T15:46:30.795629+00:00",
+      "last_seen": "2026-12-17T20:22:07.249879+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -78,7 +160,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602875.0",
       "published": null,
       "first_seen": "2026-12-16T23:54:27.411096+00:00",
-      "last_seen": "2026-12-17T15:47:01.759110+00:00",
+      "last_seen": "2026-12-17T17:17:12.912882+00:00",
       "score": 43,
       "flags": [
         "+9:no premine",
@@ -105,7 +187,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603159.0",
       "published": null,
       "first_seen": "2026-12-16T23:23:08.805296+00:00",
-      "last_seen": "2026-12-17T15:46:54.620934+00:00",
+      "last_seen": "2026-12-17T20:22:39.120413+00:00",
       "score": 52,
       "flags": [
         "+9:no premine",
@@ -137,7 +219,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5425042.0",
       "published": null,
       "first_seen": "2026-12-16T19:15:49.233126+00:00",
-      "last_seen": "2026-12-17T15:46:52.186658+00:00",
+      "last_seen": "2026-12-17T20:22:28.513275+00:00",
       "score": 42,
       "flags": [
         "+9:no premine",
@@ -383,7 +465,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602785.0",
       "published": null,
       "first_seen": "2026-12-13T17:22:26.227561+00:00",
-      "last_seen": "2026-12-17T15:47:07.212249+00:00",
+      "last_seen": "2026-12-17T20:22:44.283616+00:00",
       "score": 21,
       "flags": [
         "+5:mainnet",
@@ -472,7 +554,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602679.0",
       "published": null,
       "first_seen": "2026-12-12T16:47:25.516116+00:00",
-      "last_seen": "2026-12-17T15:46:59.379009+00:00",
+      "last_seen": "2026-12-17T20:22:34.425947+00:00",
       "score": 27,
       "flags": [
         "+9:no premine",
@@ -531,7 +613,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602219.0",
       "published": null,
       "first_seen": "2026-12-12T14:45:36.625770+00:00",
-      "last_seen": "2026-12-17T15:46:55.816781+00:00",
+      "last_seen": "2026-12-17T17:17:04.561569+00:00",
       "score": 28,
       "flags": [
         "+9:no premine",
@@ -626,7 +708,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-17T15:46:44.554958+00:00",
+      "last_seen": "2026-12-17T20:22:20.882401+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -643,7 +725,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-17T15:46:44.558038+00:00",
+      "last_seen": "2026-12-17T20:22:20.887543+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -660,7 +742,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-17T15:46:44.560856+00:00",
+      "last_seen": "2026-12-17T20:22:20.891054+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -677,7 +759,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-17T15:46:44.563855+00:00",
+      "last_seen": "2026-12-17T20:22:20.894049+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -780,7 +862,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602493.0",
       "published": null,
       "first_seen": "2026-12-10T20:48:48.323837+00:00",
-      "last_seen": "2026-12-17T15:47:08.274204+00:00",
+      "last_seen": "2026-12-17T19:51:57.657909+00:00",
       "score": 15,
       "flags": [
         "+5:block zero",
@@ -879,6 +961,23 @@
         "+2:mining"
       ],
       "snippet": "original post: https://medium.com/ethereumprogpow/progminer-our-first-mining-software-to-support-progpow-is-now-ready-to-roll-fbb2d02797ca Dear GPU miners! Today, I am pleased to announce the public launch of Progminer, mining software to support ProgPoW mining! Based on the latest version of Ethminer software Progminer provides a powerful, stable, open source mining tool to connect mining pools and mine coins on ProgPoW. Currently Progminer is the only mining software that supports the latest spec of ProgPoW ( v0.9.2 ) , and Progminer is the only software to support mining on ethereum-like networks with commodity hardwares. As wed some QAs and bug fixes since the first version of Progminer"
+    },
+    {
+      "source": "github-search",
+      "title": "lumenluz/blokun",
+      "url": "https://github.com/lumenluz/blokun",
+      "published": "2026-12-10T07:09:13Z",
+      "first_seen": "2026-12-17T20:22:07.249265+00:00",
+      "last_seen": "2026-12-17T20:22:07.249265+00:00",
+      "score": 19,
+      "flags": [
+        "+9:no premine",
+        "+2:launch",
+        "+4:proof-of-work",
+        "+2:mining",
+        "+2:post-quantum"
+      ],
+      "snippet": "Post-quantum proof-of-work blockchain. W-OTS+ hash-based signatures, Argon2id mining, 21M fixed supply, no premine. Browser wallet, explorer and exchange-ready node (Bitcoin Core-compatible RPC). created 2026-12-10T07:09:13Z updated 2026-12-17T19:27:29Z language JavaScript topics argon2 blockchain cryptocurrency fair-launch hash-based-signatures javascript nodejs nostr post-quantum proof-of-work pwa quantum-resistant utxo wots"
     },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
@@ -1400,7 +1499,7 @@
       "url": "https://github.com/cannergtfo-commits/blazar-bot-chain",
       "published": "2026-12-06T10:11:24Z",
       "first_seen": "2026-12-14T02:37:03.816577+00:00",
-      "last_seen": "2026-12-17T15:46:35.885190+00:00",
+      "last_seen": "2026-12-17T20:22:12.447132+00:00",
       "score": 32,
       "flags": [
         "+7:fair launch",
@@ -1513,7 +1612,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-29250747163",
       "published": "2026-12-04T21:04:44Z",
       "first_seen": "2026-12-05T21:38:54.365078+00:00",
-      "last_seen": "2026-12-17T15:46:44.565645+00:00",
+      "last_seen": "2026-12-17T20:22:20.895695+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -1756,87 +1855,6 @@
         "-10:founder allocation"
       ],
       "snippet": "We're building a new independent Layer-1 blockchain, bringing cryptocurrency back to its original vision. 🔷 200 billion NVR maximum supply 🔷 RandomX CPU mining 🔷 Proof-of-Work consensus 🔷 Designed for ultra-low transaction fees 🔷 100% public mining distribution 🔷 No presale 🔷 No premine 🔷 Zero founder allocation 🔷 Open source Our planned ecosystem includes Novarion Wallet, Miner, Explorer, Pay, Node, Developer and Trade. We're currently in development and looking for early community members, developers, miners and future node operators. Join our official Telegram: https://t.me/Official_NOVARION Everyone starts at zero. The road to Genesis begins now."
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] Latens (LTNS) | Shielded payments over I2P and Tor | Mainnet Beta",
-      "url": "https://bitcointalk.org/index.php?topic=5601621.0",
-      "published": null,
-      "first_seen": "2026-12-03T06:00:44.338970+00:00",
-      "last_seen": "2026-12-13T20:26:34.409111+00:00",
-      "score": 13,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:launch",
-        "+2:pow",
-        "+3:compute",
-        "-7:ico",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "Latens (LTNS) Private payments: shielded with zero-knowledge proofs, wallets that only talk over I2P and Tor Website | Download | Source code | Whitepaper | How it was tested | X | Telegram | Discord Status: Mainnet Beta, NOT audited. The network has been live since Dec 2, 2026. The code has not been independently audited. Payments are final. Only use what you can afford to lose. What Latens is A small Layer 1 for private payments. Three design choices are built into the protocol: Shielded transfers. Every payment is a Halo2 zero-knowledge proof (IPA over the Pasta curves, no trusted setup, no ceremony). Notes are 2-in/2-out, note tree depth 32. The chain shows that a valid payment happened,"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] BTC Native2 (BTCN2) V4.1 | Wallet, Downloads & Mining",
-      "url": "https://bitcointalk.org/index.php?topic=5601603.0",
-      "published": null,
-      "first_seen": "2026-12-03T03:57:31.150029+00:00",
-      "last_seen": "2026-12-05T20:37:09.017821+00:00",
-      "score": 27,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+1:testnet",
-        "+4:proof of work",
-        "+4:proof-of-work",
-        "+4:cpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+2:storage",
-        "+2:privacy",
-        "-7:ico",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "BTC Native2 (BTCN2) V4.1: Wallet, Downloads and Mining Software An independent, experimental Proof-of-Work blockchain combining SHA-256d and RandomX Capacity Tickets. BTC Native2 provides an open-source Core node, Qt wallet and Windows Mining Studio for the BTCN2 network. This announcement covers software downloads, installation, Tor peer connections and validation status. For the CPU/ASIC architecture and ticket search-space model, use the separate mining discussion linked below. Start here  V4.1 maintenance prerelease, 5 December 2026 Download BTCN2 Qt wallet, Mining Studio, Core tools and SHA-256 checksums BTCN2 source code and installation README Documentation and setup guides Latest Ex"
-    },
-    {
-      "source": "bitcointalk:Mining (Altcoins)",
-      "title": "Larissa (LRS) Ethash GPU mining  live EVM L1, pool + explorer",
-      "url": "https://bitcointalk.org/index.php?topic=5601539.0",
-      "published": null,
-      "first_seen": "2026-12-02T08:57:03.936282+00:00",
-      "last_seen": "2026-12-02T17:10:47.160528+00:00",
-      "score": 18,
-      "flags": [
-        "+2:launch",
-        "+2:pow",
-        "+4:gpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+2:storage",
-        "+1:decentralized"
-      ],
-      "snippet": "Disclosure: I work with the Larissa / SILO team. DYOR. Not financial advice. Opening a mining-focused thread for Larissa Network (separate from the main ANN). What it is - EVM-compatible L1 (Geth fork) - Ethash PoW (GPU / Ethash hardware) - Chain ID 9898 - Native token: LRS - Target block time ~815 seconds - Current-era block reward: 5 LRS with weekly reduction Why this thread - Ethash GPU operators still looking for work beyond the usual suspects - Honest discussion on hashrate concentration (we have it  check the explorer yourselves; we do not claim fully decentralized mining) - Setup help for pool vs solo, wallet / MetaMask network add, and questions Ecosystem context (not just a mine-a"
-    },
-    {
-      "source": "github-events",
-      "title": "pearl-research-labs/pearl: IssueCommentEvent 21971055732",
-      "url": "https://github.com/pearl-research-labs/pearl#event-21971055732",
-      "published": "2026-12-02T07:16:13Z",
-      "first_seen": "2026-12-02T07:25:32.700594+00:00",
-      "last_seen": "2026-12-02T12:02:38.734899+00:00",
-      "score": 18,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:pow",
-        "+2:miner",
-        "+2:mining",
-        "+2:privacy"
-      ],
-      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/547\", \"repository_url\": \"https://api.github.com/repos/pearl-research-labs/pearl\", \"labels_url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/547/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/547/comments\", \"events_url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/547/events\", \"html_url\": \"https://github.com/pearl-research-labs/pearl/issues/547\", \"id\": 6674504485, \"node_id\": \"I_kwDOSGtMDc8AAAABjdTbJQ\", \"number\": 547, \"title\": \"Windows Pearl Wallet v3.0.0: zero peers and no sync\", \"user\": {\"login\": \"wwww0512\""
     }
   ],
   "announcement_backtraces": [],
@@ -1847,7 +1865,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-17T15:47:21.833602+00:00",
+      "checked": "2026-12-17T20:22:57.680175+00:00",
       "last_state_change": null
     },
     {
@@ -1855,7 +1873,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-17T15:47:13.823042+00:00",
+      "checked": "2026-12-17T20:22:49.670607+00:00",
       "last_state_change": null
     },
     {
@@ -1863,7 +1881,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-17T15:47:17.828689+00:00",
+      "checked": "2026-12-17T20:22:53.675449+00:00",
       "last_state_change": null
     }
   ]
