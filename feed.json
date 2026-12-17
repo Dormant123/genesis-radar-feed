@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-16T23:12:25.611278+00:00",
+  "generated_at": "2026-12-17T03:12:46.588301+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -9,12 +9,89 @@
   },
   "public_findings": [
     {
+      "source": "github-search",
+      "title": "Veinium/veinium",
+      "url": "https://github.com/Veinium/veinium",
+      "published": "2026-12-17T00:13:40Z",
+      "first_seen": "2026-12-17T00:54:58.446255+00:00",
+      "last_seen": "2026-12-17T02:56:33.106924+00:00",
+      "score": 26,
+      "flags": [
+        "+9:no premine",
+        "+7:fair launch",
+        "+2:launch",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:mining"
+      ],
+      "snippet": "Veinium (VNM): merged-mined, multi-algorithm proof-of-work cryptocurrency in pure Go. Fair launch 2 Jan 2027 17:00 UTC, no premine. created 2026-12-17T00:13:40Z updated 2026-12-17T01:52:30Z language Go topics auxpow blockchain cryptocurrency golang merged-mining mining multi-algorithm proof-of-work"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] Havenite (HAVN) | KawPoW+Yespower | Atomic swaps | Fair launch Jan 9 2027",
+      "url": "https://bitcointalk.org/index.php?topic=5602875.0",
+      "published": null,
+      "first_seen": "2026-12-16T23:54:27.411096+00:00",
+      "last_seen": "2026-12-17T02:56:59.385220+00:00",
+      "score": 43,
+      "flags": [
+        "+9:no premine",
+        "+7:fair launch",
+        "+5:genesis",
+        "+2:launch",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+3:no exchange",
+        "+1:p2p",
+        "-8:premine",
+        "+4:dated-launch",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "Havenite (HAVN) GPU + CPU proof of work: KawPoW and Yespower. Built-in atomic swaps. Fair launch January 9, 2027, 18:00 UTC. No premine. havenite.org Update, December 16 Two algorithms from block 1: KawPoW for graphics cards and Yespower for CPUs. See \"Two algorithms\" below. Atomic swaps at launch: trade HAVN directly for BTC, LTC, BCH or DGB from the wallet's Swap tab, with no exchange in the middle. New pool ports for both algorithms (the earlier 3711/3721 ports are replaced). Havenite is a proof-of-work coin built by the team behind the Miners Haven pool ( theminershaven.org ). It launches on Saturday, January 9, 2027 at 18:00 UTC. Nobody, including us, mines a block before that minute. W"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] Veinium (VNM) | Merged-mined multi-algo PoW | Fair launch 2 Jan 2027",
+      "url": "https://bitcointalk.org/index.php?topic=5603159.0",
+      "published": null,
+      "first_seen": "2026-12-16T23:23:08.805296+00:00",
+      "last_seen": "2026-12-17T02:57:00.407397+00:00",
+      "score": 52,
+      "flags": [
+        "+9:no premine",
+        "+7:fair launch",
+        "+7:no presale",
+        "+6:no ico",
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:launch",
+        "+1:testnet",
+        "+2:open source",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+2:emission",
+        "+3:compute",
+        "+1:p2p",
+        "-8:presale",
+        "-7:ico"
+      ],
+      "snippet": "https://veinium.org/assets/brand/veinium-logo-512.png VEINIUM (VNM) Mine what you want. Earn Veinium too. A merged-mined, multi-algorithm proof-of-work cryptocurrency. ASIC, GPU and CPU miners secure it at no extra cost, and every block helps watch over the small chains it is mined with. Website | Whitepaper | Download | Web Wallet | Testnet explorer Fair launch Mainnet launch: Saturday 2 January 2027, 17:00 UTC (18:00 Paris). The chain itself rejects any block timestamped before that moment (consensus launch gate), so nobody can start early. No premine, no ICO, no presale. The genesis coinbase is unspendable: every VNM is mined. 3 % development fund, written in the protocol: each block pays"
+    },
+    {
       "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN] NADO - PoSEA: one real device, one identity. Post-quantum, fair launch",
       "url": "https://bitcointalk.org/index.php?topic=5425042.0",
       "published": null,
       "first_seen": "2026-12-16T19:15:49.233126+00:00",
-      "last_seen": "2026-12-16T22:52:33.183683+00:00",
+      "last_seen": "2026-12-17T02:56:54.585766+00:00",
       "score": 42,
       "flags": [
         "+9:no premine",
@@ -82,7 +159,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603029.0",
       "published": null,
       "first_seen": "2026-12-16T01:49:25.436863+00:00",
-      "last_seen": "2026-12-16T22:52:40.187034+00:00",
+      "last_seen": "2026-12-17T02:57:04.872884+00:00",
       "score": 33,
       "flags": [
         "+9:no premine",
@@ -260,7 +337,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602785.0",
       "published": null,
       "first_seen": "2026-12-13T17:22:26.227561+00:00",
-      "last_seen": "2026-12-16T22:52:48.933213+00:00",
+      "last_seen": "2026-12-17T02:57:13.884876+00:00",
       "score": 21,
       "flags": [
         "+5:mainnet",
@@ -349,7 +426,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602679.0",
       "published": null,
       "first_seen": "2026-12-12T16:47:25.516116+00:00",
-      "last_seen": "2026-12-16T22:52:34.463238+00:00",
+      "last_seen": "2026-12-17T02:56:55.822317+00:00",
       "score": 27,
       "flags": [
         "+9:no premine",
@@ -408,7 +485,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602219.0",
       "published": null,
       "first_seen": "2026-12-12T14:45:36.625770+00:00",
-      "last_seen": "2026-12-16T22:52:35.656997+00:00",
+      "last_seen": "2026-12-17T02:56:57.040826+00:00",
       "score": 28,
       "flags": [
         "+9:no premine",
@@ -503,7 +580,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-16T22:52:25.485389+00:00",
+      "last_seen": "2026-12-17T02:56:46.889095+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -520,7 +597,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-16T22:52:25.489105+00:00",
+      "last_seen": "2026-12-17T02:56:46.891543+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -537,7 +614,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-16T22:52:25.492571+00:00",
+      "last_seen": "2026-12-17T02:56:46.895081+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -554,7 +631,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-16T22:52:25.496025+00:00",
+      "last_seen": "2026-12-17T02:56:46.896666+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -657,7 +734,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602493.0",
       "published": null,
       "first_seen": "2026-12-10T20:48:48.323837+00:00",
-      "last_seen": "2026-12-16T22:52:49.954988+00:00",
+      "last_seen": "2026-12-17T02:57:14.919231+00:00",
       "score": 15,
       "flags": [
         "+5:block zero",
@@ -717,7 +794,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602424.0",
       "published": null,
       "first_seen": "2026-12-10T14:37:28.607953+00:00",
-      "last_seen": "2026-12-16T22:52:43.910334+00:00",
+      "last_seen": "2026-12-17T02:57:08.850663+00:00",
       "score": 45,
       "flags": [
         "+9:no premine",
@@ -874,7 +951,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602283.0",
       "published": null,
       "first_seen": "2026-12-09T17:33:44.318811+00:00",
-      "last_seen": "2026-12-16T22:52:37.870949+00:00",
+      "last_seen": "2026-12-17T02:57:02.609664+00:00",
       "score": 17,
       "flags": [
         "+5:mainnet",
@@ -1277,7 +1354,7 @@
       "url": "https://github.com/cannergtfo-commits/blazar-bot-chain",
       "published": "2026-12-06T10:11:24Z",
       "first_seen": "2026-12-14T02:37:03.816577+00:00",
-      "last_seen": "2026-12-16T22:52:16.583973+00:00",
+      "last_seen": "2026-12-17T02:56:38.176089+00:00",
       "score": 32,
       "flags": [
         "+7:fair launch",
@@ -1298,7 +1375,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601919.0",
       "published": null,
       "first_seen": "2026-12-06T08:23:21.890774+00:00",
-      "last_seen": "2026-12-16T22:52:42.783777+00:00",
+      "last_seen": "2026-12-17T02:57:07.501271+00:00",
       "score": 17,
       "flags": [
         "+9:no premine",
@@ -1358,7 +1435,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-05T03:13:12.182919+00:00",
-      "last_seen": "2026-12-16T22:52:41.645781+00:00",
+      "last_seen": "2026-12-17T02:57:06.386165+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -1390,7 +1467,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-29250747163",
       "published": "2026-12-04T21:04:44Z",
       "first_seen": "2026-12-05T21:38:54.365078+00:00",
-      "last_seen": "2026-12-16T22:52:25.498252+00:00",
+      "last_seen": "2026-12-17T02:56:46.897740+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -1721,7 +1798,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601492.0",
       "published": null,
       "first_seen": "2026-12-01T22:09:33.052850+00:00",
-      "last_seen": "2026-12-16T11:01:56.428806+00:00",
+      "last_seen": "2026-12-17T02:56:58.285797+00:00",
       "score": 43,
       "flags": [
         "+9:no premine",
@@ -1769,68 +1846,6 @@
         "+3:runnable-artifact"
       ],
       "snippet": "CAMO logo [ANN][CAMO] CAMO: private digital cash | RandomX CPU | Fair launch Dec 15, 2026 Fair launch: Dec 15, 2026, 18:00 UTC. Public stagenet open now. Hidden in plain sight. CAMO is digital cash that hides the sender, the receiver and the amount of every payment, with no opt-in and no exceptions. It runs Monero's audited privacy technology, unchanged. Why another coin? CAMO is a deliberately conservative Monero fork: the cryptography and consensus code are Monero's v0.18, kept as-is. What changes is parameters (name, ports, addresses, genesis, 1-minute blocks) and a launch done in the open: a public stagenet first, one disclosed allocation, and its own desktop wallet, Ghillie, ready on la"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] Mercatura (MCA) | MAINNET LIVE | MercaHash V2 | Post-Quantum | Adaptive Em",
-      "url": "https://bitcointalk.org/index.php?topic=5595967.0",
-      "published": null,
-      "first_seen": "2026-12-01T11:54:46.475423+00:00",
-      "last_seen": "2026-12-16T16:42:08.392580+00:00",
-      "score": 30,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+4:proof of work",
-        "+4:proof-of-work",
-        "+4:cpu mining",
-        "+4:gpu mining",
-        "+2:mining",
-        "+2:emission",
-        "+2:post-quantum",
-        "+1:decentralized",
-        "+1:p2p",
-        "-7:ico",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "MERCATURA MCA Decentralized  Scalable  Post-Quantum Digital Money MAINNET LIVE December 1, 2026  05:00 UTC Website | Explorer | Paper Wallet | Mercatura Git | GitHub Mirror | Discord | X | Reddit What is Mercatura? Mercatura (MCA) is an independent, open-source proof-of-work cryptocurrency developed from a modern Bitcoin Core foundation and designed to serve as secure, decentralized, scalable and quantum-resistant digital money. Rather than retrofitting post-quantum cryptography onto an existing blockchain, Mercatura incorporates native post-quantum transaction authorization and authenticated post-quantum peer-to-peer communications from mainnet genesis. Mercatura operates its own blockch"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "⚠️ MANDATORY UPGRADE  WINEX Mainnet v4.1.0 Hard Fork at Block #1,",
-      "url": "https://bitcointalk.org/index.php?topic=5601370.0",
-      "published": null,
-      "first_seen": "2026-11-30T18:28:25.784795+00:00",
-      "last_seen": "2026-12-01T09:51:27.477926+00:00",
-      "score": 15,
-      "flags": [
-        "+5:mainnet",
-        "+2:miner",
-        "+3:block reward",
-        "+2:emission",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "From block #1,200 , the WINEX network upgrades to new consensus rules: Block Time: 15 minutes → 90 seconds (1.5 min) Block Reward: 40 WNX → 4 WNX per block (same hourly emission; 12,100,000 max supply unchanged) Halving: Every 1,250,000 blocks (~3.56 years) Difficulty: Adjusts every block + emergency decay after 180s and minimum difficulty at 360s Upgrade Instructions (Before Block #1,200): Wallet Users: Download the new v4.1.0 wallet at https://winexcoin.com/downloads (close wallet before updating; keys in ~/.winex are kept). Node Operators & Pools: Upgrade to v4.1.0 → https://github.com/WinexCoin/winex-core/releases/tag/v4.1.0 Miners: No update needed  miners connected to winexcoin.com co"
-    },
-    {
-      "source": "github-events",
-      "title": "pearl-research-labs/pearl: IssuesEvent 21647672965",
-      "url": "https://github.com/pearl-research-labs/pearl#event-21647672965",
-      "published": "2026-11-29T15:24:34Z",
-      "first_seen": "2026-11-29T15:47:27.901353+00:00",
-      "last_seen": "2026-11-30T12:50:16.986350+00:00",
-      "score": 29,
-      "flags": [
-        "+5:mainnet",
-        "+2:miner",
-        "+2:mining",
-        "+2:emission",
-        "+7:proof of useful work",
-        "+5:useful work",
-        "+4:inference",
-        "+2:privacy"
-      ],
-      "snippet": "{\"action\": \"opened\", \"issue\": {\"url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/551\", \"repository_url\": \"https://api.github.com/repos/pearl-research-labs/pearl\", \"labels_url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/551/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/551/comments\", \"events_url\": \"https://api.github.com/repos/pearl-research-labs/pearl/issues/551/events\", \"html_url\": \"https://github.com/pearl-research-labs/pearl/issues/551\", \"id\": 6680496123, \"node_id\": \"I_kwDOSGtMDc8AAAABjjBH-w\", \"number\": 551, \"title\": \"Community feedback: what is holding Pearl back — the useful-work gap, ~1M PRL/day e"
     }
   ],
   "announcement_backtraces": [],
@@ -1841,7 +1856,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-16T22:53:02.704301+00:00",
+      "checked": "2026-12-17T02:57:28.294854+00:00",
       "last_state_change": null
     },
     {
@@ -1849,7 +1864,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-16T22:52:54.694595+00:00",
+      "checked": "2026-12-17T02:57:20.287758+00:00",
       "last_state_change": null
     },
     {
@@ -1857,7 +1872,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-16T22:52:58.699641+00:00",
+      "checked": "2026-12-17T02:57:24.293218+00:00",
       "last_state_change": null
     }
   ]
