@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-17T09:49:59.175459+00:00",
+  "generated_at": "2026-12-17T16:04:57.734532+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -14,7 +14,7 @@
       "url": "https://github.com/pearl-research-labs/pearl#event-23809111408",
       "published": "2026-12-17T09:20:48Z",
       "first_seen": "2026-12-17T09:38:42.814885+00:00",
-      "last_seen": "2026-12-17T09:38:42.814885+00:00",
+      "last_seen": "2026-12-17T15:46:40.445092+00:00",
       "score": 15,
       "flags": [
         "+5:mainnet",
@@ -30,7 +30,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603172.0",
       "published": null,
       "first_seen": "2026-12-17T04:28:56.346415+00:00",
-      "last_seen": "2026-12-17T09:39:00.147520+00:00",
+      "last_seen": "2026-12-17T15:46:58.143403+00:00",
       "score": 46,
       "flags": [
         "+9:no premine",
@@ -60,7 +60,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-17T09:38:32.225299+00:00",
+      "last_seen": "2026-12-17T15:46:30.795629+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -70,7 +70,7 @@
         "+2:pow",
         "+2:mining"
       ],
-      "snippet": "Veinium (VNM): merged-mined, multi-algorithm proof-of-work cryptocurrency in pure Go. Fair launch 2 Jan 2027 17:00 UTC, no premine. created 2026-12-17T00:13:40Z updated 2026-12-17T01:52:30Z language Go topics auxpow blockchain cryptocurrency golang merged-mining mining multi-algorithm proof-of-work"
+      "snippet": "Veinium (VNM): merged-mined, multi-algorithm proof-of-work cryptocurrency in pure Go. Fair launch 2 Jan 2027 17:00 UTC, no premine. created 2026-12-17T00:13:40Z updated 2026-12-17T12:16:40Z language Go topics asic-mining auxpow blockchain crypto-mining crypto-wallet cryptocurrency fair-launch full-node golang gpu-mining groestl kawpow merged-mining mining multi-algorithm proof-of-work scrypt sha256 x11"
     },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
@@ -78,7 +78,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602875.0",
       "published": null,
       "first_seen": "2026-12-16T23:54:27.411096+00:00",
-      "last_seen": "2026-12-17T09:39:02.717079+00:00",
+      "last_seen": "2026-12-17T15:47:01.759110+00:00",
       "score": 43,
       "flags": [
         "+9:no premine",
@@ -105,7 +105,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603159.0",
       "published": null,
       "first_seen": "2026-12-16T23:23:08.805296+00:00",
-      "last_seen": "2026-12-17T09:39:03.758917+00:00",
+      "last_seen": "2026-12-17T15:46:54.620934+00:00",
       "score": 52,
       "flags": [
         "+9:no premine",
@@ -137,7 +137,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5425042.0",
       "published": null,
       "first_seen": "2026-12-16T19:15:49.233126+00:00",
-      "last_seen": "2026-12-17T09:38:55.569738+00:00",
+      "last_seen": "2026-12-17T15:46:52.186658+00:00",
       "score": 42,
       "flags": [
         "+9:no premine",
@@ -205,7 +205,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603029.0",
       "published": null,
       "first_seen": "2026-12-16T01:49:25.436863+00:00",
-      "last_seen": "2026-12-17T09:39:08.222410+00:00",
+      "last_seen": "2026-12-17T13:44:43.892421+00:00",
       "score": 33,
       "flags": [
         "+9:no premine",
@@ -383,7 +383,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602785.0",
       "published": null,
       "first_seen": "2026-12-13T17:22:26.227561+00:00",
-      "last_seen": "2026-12-17T09:39:14.535054+00:00",
+      "last_seen": "2026-12-17T15:47:07.212249+00:00",
       "score": 21,
       "flags": [
         "+5:mainnet",
@@ -472,7 +472,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602679.0",
       "published": null,
       "first_seen": "2026-12-12T16:47:25.516116+00:00",
-      "last_seen": "2026-12-17T09:38:56.787631+00:00",
+      "last_seen": "2026-12-17T15:46:59.379009+00:00",
       "score": 27,
       "flags": [
         "+9:no premine",
@@ -531,7 +531,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602219.0",
       "published": null,
       "first_seen": "2026-12-12T14:45:36.625770+00:00",
-      "last_seen": "2026-12-17T09:38:57.948270+00:00",
+      "last_seen": "2026-12-17T15:46:55.816781+00:00",
       "score": 28,
       "flags": [
         "+9:no premine",
@@ -626,7 +626,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-17T09:38:47.211051+00:00",
+      "last_seen": "2026-12-17T15:46:44.554958+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -643,7 +643,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-17T09:38:47.216133+00:00",
+      "last_seen": "2026-12-17T15:46:44.558038+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -660,7 +660,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-17T09:38:47.220968+00:00",
+      "last_seen": "2026-12-17T15:46:44.560856+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -677,7 +677,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-17T09:38:47.225194+00:00",
+      "last_seen": "2026-12-17T15:46:44.563855+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -780,7 +780,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602493.0",
       "published": null,
       "first_seen": "2026-12-10T20:48:48.323837+00:00",
-      "last_seen": "2026-12-17T09:39:15.543187+00:00",
+      "last_seen": "2026-12-17T15:47:08.274204+00:00",
       "score": 15,
       "flags": [
         "+5:block zero",
@@ -997,7 +997,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602283.0",
       "published": null,
       "first_seen": "2026-12-09T17:33:44.318811+00:00",
-      "last_seen": "2026-12-17T09:39:05.970683+00:00",
+      "last_seen": "2026-12-17T15:16:23.024611+00:00",
       "score": 17,
       "flags": [
         "+5:mainnet",
@@ -1400,7 +1400,7 @@
       "url": "https://github.com/cannergtfo-commits/blazar-bot-chain",
       "published": "2026-12-06T10:11:24Z",
       "first_seen": "2026-12-14T02:37:03.816577+00:00",
-      "last_seen": "2026-12-17T09:38:37.846818+00:00",
+      "last_seen": "2026-12-17T15:46:35.885190+00:00",
       "score": 32,
       "flags": [
         "+7:fair launch",
@@ -1421,7 +1421,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601919.0",
       "published": null,
       "first_seen": "2026-12-06T08:23:21.890774+00:00",
-      "last_seen": "2026-12-17T09:39:10.784520+00:00",
+      "last_seen": "2026-12-17T10:09:36.095769+00:00",
       "score": 17,
       "flags": [
         "+9:no premine",
@@ -1481,7 +1481,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-05T03:13:12.182919+00:00",
-      "last_seen": "2026-12-17T09:39:09.637320+00:00",
+      "last_seen": "2026-12-17T12:12:37.456269+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -1513,7 +1513,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-29250747163",
       "published": "2026-12-04T21:04:44Z",
       "first_seen": "2026-12-05T21:38:54.365078+00:00",
-      "last_seen": "2026-12-17T09:38:47.227878+00:00",
+      "last_seen": "2026-12-17T15:46:44.565645+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -1847,7 +1847,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-17T09:39:34.497082+00:00",
+      "checked": "2026-12-17T15:47:21.833602+00:00",
       "last_state_change": null
     },
     {
@@ -1855,7 +1855,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-17T09:39:26.487067+00:00",
+      "checked": "2026-12-17T15:47:13.823042+00:00",
       "last_state_change": null
     },
     {
@@ -1863,7 +1863,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-17T09:39:30.492409+00:00",
+      "checked": "2026-12-17T15:47:17.828689+00:00",
       "last_state_change": null
     }
   ]
