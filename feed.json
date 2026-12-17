@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-17T20:27:55.118204+00:00",
+  "generated_at": "2026-12-17T23:45:48.696897+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -9,12 +9,28 @@
   },
   "public_findings": [
     {
+      "source": "github-events",
+      "title": "Instinctes/nightfall: IssueCommentEvent 23896022859",
+      "url": "https://github.com/Instinctes/nightfall#event-23896022859",
+      "published": "2026-12-17T22:13:53Z",
+      "first_seen": "2026-12-17T22:25:39.603003+00:00",
+      "last_seen": "2026-12-17T23:27:52.658012+00:00",
+      "score": 16,
+      "flags": [
+        "+5:mainnet",
+        "+5:genesis",
+        "+4:proof of work",
+        "+2:privacy"
+      ],
+      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/139\", \"repository_url\": \"https://api.github.com/repos/Instinctes/nightfall\", \"labels_url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/139/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/139/comments\", \"events_url\": \"https://api.github.com/repos/Instinctes/nightfall/issues/139/events\", \"html_url\": \"https://github.com/Instinctes/nightfall/pull/139\", \"id\": 6905873290, \"node_id\": \"PR_kwDOT2kZwM8AAAABVkSGgw\", \"number\": 139, \"title\": \"feat(assurance): network health evidence and independent audit readiness\", \"user\": {\"login\": \"nightfall-wizard\", "
+    },
+    {
       "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN] Starling Coin (SBIRD) - SHA-256, no premine, launch 17 Dec 20:00 UTC",
       "url": "https://bitcointalk.org/index.php?topic=5603236.0",
       "published": null,
       "first_seen": "2026-12-17T19:21:35.468617+00:00",
-      "last_seen": "2026-12-17T20:22:33.166535+00:00",
+      "last_seen": "2026-12-17T23:28:01.022775+00:00",
       "score": 20,
       "flags": [
         "+9:no premine",
@@ -41,7 +57,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603230.0",
       "published": null,
       "first_seen": "2026-12-17T17:48:25.990215+00:00",
-      "last_seen": "2026-12-17T20:22:35.472030+00:00",
+      "last_seen": "2026-12-17T23:28:03.221369+00:00",
       "score": 17,
       "flags": [
         "+9:no premine",
@@ -64,7 +80,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603227.0",
       "published": null,
       "first_seen": "2026-12-17T16:46:59.716994+00:00",
-      "last_seen": "2026-12-17T20:22:29.713111+00:00",
+      "last_seen": "2026-12-17T23:27:57.550696+00:00",
       "score": 17,
       "flags": [
         "+9:no premine",
@@ -112,7 +128,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603172.0",
       "published": null,
       "first_seen": "2026-12-17T04:28:56.346415+00:00",
-      "last_seen": "2026-12-17T20:22:30.876709+00:00",
+      "last_seen": "2026-12-17T23:27:58.699044+00:00",
       "score": 46,
       "flags": [
         "+9:no premine",
@@ -142,7 +158,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-17T20:22:07.249879+00:00",
+      "last_seen": "2026-12-17T23:27:36.313400+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -152,7 +168,7 @@
         "+2:pow",
         "+2:mining"
       ],
-      "snippet": "Veinium (VNM): merged-mined, multi-algorithm proof-of-work cryptocurrency in pure Go. Fair launch 2 Jan 2027 17:00 UTC, no premine. created 2026-12-17T00:13:40Z updated 2026-12-17T12:16:40Z language Go topics asic-mining auxpow blockchain crypto-mining crypto-wallet cryptocurrency fair-launch full-node golang gpu-mining groestl kawpow merged-mining mining multi-algorithm proof-of-work scrypt sha256 x11"
+      "snippet": "Veinium (VNM): merged-mined, multi-algorithm proof-of-work cryptocurrency in pure Go. Fair launch 2 Jan 2027 17:00 UTC, no premine. created 2026-12-17T00:13:40Z updated 2026-12-17T23:01:56Z language Go topics asic-mining auxpow blockchain crypto-mining crypto-wallet cryptocurrency fair-launch full-node golang gpu-mining groestl kawpow merged-mining mining multi-algorithm proof-of-work scrypt sha256 veinium x11"
     },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
@@ -187,7 +203,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603159.0",
       "published": null,
       "first_seen": "2026-12-16T23:23:08.805296+00:00",
-      "last_seen": "2026-12-17T20:22:39.120413+00:00",
+      "last_seen": "2026-12-17T23:28:06.924737+00:00",
       "score": 52,
       "flags": [
         "+9:no premine",
@@ -219,7 +235,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5425042.0",
       "published": null,
       "first_seen": "2026-12-16T19:15:49.233126+00:00",
-      "last_seen": "2026-12-17T20:22:28.513275+00:00",
+      "last_seen": "2026-12-17T23:27:56.330717+00:00",
       "score": 42,
       "flags": [
         "+9:no premine",
@@ -465,7 +481,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602785.0",
       "published": null,
       "first_seen": "2026-12-13T17:22:26.227561+00:00",
-      "last_seen": "2026-12-17T20:22:44.283616+00:00",
+      "last_seen": "2026-12-17T23:28:13.290946+00:00",
       "score": 21,
       "flags": [
         "+5:mainnet",
@@ -554,7 +570,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602679.0",
       "published": null,
       "first_seen": "2026-12-12T16:47:25.516116+00:00",
-      "last_seen": "2026-12-17T20:22:34.425947+00:00",
+      "last_seen": "2026-12-17T23:28:02.208547+00:00",
       "score": 27,
       "flags": [
         "+9:no premine",
@@ -708,7 +724,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-17T20:22:20.882401+00:00",
+      "last_seen": "2026-12-17T23:27:48.870235+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -725,7 +741,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-17T20:22:20.887543+00:00",
+      "last_seen": "2026-12-17T23:27:48.874780+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -742,7 +758,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-17T20:22:20.891054+00:00",
+      "last_seen": "2026-12-17T23:27:48.879174+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -759,7 +775,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-17T20:22:20.894049+00:00",
+      "last_seen": "2026-12-17T23:27:48.880980+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -968,7 +984,7 @@
       "url": "https://github.com/lumenluz/blokun",
       "published": "2026-12-10T07:09:13Z",
       "first_seen": "2026-12-17T20:22:07.249265+00:00",
-      "last_seen": "2026-12-17T20:22:07.249265+00:00",
+      "last_seen": "2026-12-17T23:27:36.312416+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -1499,7 +1515,7 @@
       "url": "https://github.com/cannergtfo-commits/blazar-bot-chain",
       "published": "2026-12-06T10:11:24Z",
       "first_seen": "2026-12-14T02:37:03.816577+00:00",
-      "last_seen": "2026-12-17T20:22:12.447132+00:00",
+      "last_seen": "2026-12-17T23:27:40.098065+00:00",
       "score": 32,
       "flags": [
         "+7:fair launch",
@@ -1612,7 +1628,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-29250747163",
       "published": "2026-12-04T21:04:44Z",
       "first_seen": "2026-12-05T21:38:54.365078+00:00",
-      "last_seen": "2026-12-17T20:22:20.895695+00:00",
+      "last_seen": "2026-12-17T23:27:48.882584+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -1830,31 +1846,6 @@
         "+3:runnable-artifact"
       ],
       "snippet": "[ANN][TESTNET] Veylith (VYLT) v0.13.3-alpha - Private Digital Cash in Rust Yes, another privacy coin thread on Bitcointalk. Feel free to squint skeptically for a minute. Here's the short backstory. A lot of us watched Discreet (BDIS) fall apart and disappear, and the frustrating part wasn't just getting burned - it was that the underlying idea was actually good. Fast, private-by-default digital cash that doesn't force exchanges to delist it over compliance. The team quit on it, not the math. Instead of forking a dusty C#/.NET repo or patching someone else's abandoned code, we started from an empty folder in pure safe Rust (`unsafe_code = \"forbid\"`). No reused Discreet code, no shared brandin"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "PRE-ANN] NOVARION ($NVR) | Independent Layer-1 | CPU Mining | Fair Launch",
-      "url": "https://bitcointalk.org/index.php?topic=5601648.0",
-      "published": null,
-      "first_seen": "2026-12-03T11:08:50.244614+00:00",
-      "last_seen": "2026-12-03T18:21:39.063454+00:00",
-      "score": 31,
-      "flags": [
-        "+9:no premine",
-        "+7:fair launch",
-        "+7:no presale",
-        "+5:genesis",
-        "+2:launch",
-        "+2:open source",
-        "+4:proof-of-work",
-        "+4:cpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+5:pre-ann",
-        "-8:presale",
-        "-10:founder allocation"
-      ],
-      "snippet": "We're building a new independent Layer-1 blockchain, bringing cryptocurrency back to its original vision. 🔷 200 billion NVR maximum supply 🔷 RandomX CPU mining 🔷 Proof-of-Work consensus 🔷 Designed for ultra-low transaction fees 🔷 100% public mining distribution 🔷 No presale 🔷 No premine 🔷 Zero founder allocation 🔷 Open source Our planned ecosystem includes Novarion Wallet, Miner, Explorer, Pay, Node, Developer and Trade. We're currently in development and looking for early community members, developers, miners and future node operators. Join our official Telegram: https://t.me/Official_NOVARION Everyone starts at zero. The road to Genesis begins now."
     }
   ],
   "announcement_backtraces": [],
@@ -1865,7 +1856,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-17T20:22:57.680175+00:00",
+      "checked": "2026-12-17T23:28:26.698089+00:00",
       "last_state_change": null
     },
     {
@@ -1873,7 +1864,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-17T20:22:49.670607+00:00",
+      "checked": "2026-12-17T23:28:18.688035+00:00",
       "last_state_change": null
     },
     {
@@ -1881,7 +1872,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-17T20:22:53.675449+00:00",
+      "checked": "2026-12-17T23:28:22.693162+00:00",
       "last_state_change": null
     }
   ]
