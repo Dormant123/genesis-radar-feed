@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-18T08:48:30.756145+00:00",
+  "generated_at": "2026-12-18T15:24:37.628092+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,50 @@
   "public_findings": [
     {
       "source": "github-events",
+      "title": "btxchain/btx: IssueCommentEvent 23980257275",
+      "url": "https://github.com/btxchain/btx#event-23980257275",
+      "published": "2026-12-18T14:34:28Z",
+      "first_seen": "2026-12-18T14:54:01.671540+00:00",
+      "last_seen": "2026-12-18T14:54:01.671540+00:00",
+      "score": 12,
+      "flags": [
+        "+5:mainnet",
+        "+3:compute",
+        "+2:storage",
+        "+2:privacy"
+      ],
+      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/btxchain/btx/issues/305\", \"repository_url\": \"https://api.github.com/repos/btxchain/btx\", \"labels_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/comments\", \"events_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/events\", \"html_url\": \"https://github.com/btxchain/btx/issues/305\", \"id\": 6099224954, \"node_id\": \"I_kwDOR8Ja_88AAAABa4rJeg\", \"number\": 305, \"title\": \"One RC block without an exact-replay bit freezes authenticated_chainwork for the rest of the chain\", \"user\": {\"login\": \"repch1c\", \"id\": 116580311, \"node_id\": \"U"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] Blokun (BLUN) - post-quantum PoW, no premine | Mainnet live | GPU miner + pool",
+      "url": "https://bitcointalk.org/index.php?topic=5602516.0",
+      "published": null,
+      "first_seen": "2026-12-18T13:21:49.857382+00:00",
+      "last_seen": "2026-12-18T14:54:20.532044+00:00",
+      "score": 31,
+      "flags": [
+        "+9:no premine",
+        "+5:mainnet",
+        "+5:genesis",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:miner",
+        "+3:compute",
+        "+2:post-quantum",
+        "-8:dev fee",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "Blokun (BLUN) A post-quantum proof-of-work coin you mine in the browser blokun.org | Explorer | GitHub (MIT) | X Mainnet live since Dec 11 2026, 03:01 UTC. Mine in the browser, with the official GPU miner (Windows/Linux) or on a rented GPU server. See the Day 7 update below. Why Bitcoin signatures (ECDSA/Schnorr on secp256k1) can be broken by Shor's algorithm on a large enough quantum computer. Blokun uses only hash-based one-time signatures, so its security rests on SHA-256 alone. Specs Signatures: W-OTS+ (n = 32, w = 256, 34 chains), 1,120 bytes per input. Each key signs once; the wallet enforces it. Seed: 256 bits, 17 words + checksum. Proof of work: Argon2id (RFC 9106), 4 MiB, t = 1, p ="
+    },
+    {
+      "source": "github-events",
       "title": "Instinctes/nightfall: IssueCommentEvent 23896022859",
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2026-12-18T08:43:02.624101+00:00",
+      "last_seen": "2026-12-18T14:54:03.628711+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -30,7 +69,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603236.0",
       "published": null,
       "first_seen": "2026-12-17T19:21:35.468617+00:00",
-      "last_seen": "2026-12-18T08:43:10.038310+00:00",
+      "last_seen": "2026-12-18T14:54:14.761702+00:00",
       "score": 20,
       "flags": [
         "+9:no premine",
@@ -57,7 +96,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603230.0",
       "published": null,
       "first_seen": "2026-12-17T17:48:25.990215+00:00",
-      "last_seen": "2026-12-18T08:43:14.753933+00:00",
+      "last_seen": "2026-12-18T14:54:17.056765+00:00",
       "score": 17,
       "flags": [
         "+9:no premine",
@@ -80,7 +119,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603227.0",
       "published": null,
       "first_seen": "2026-12-17T16:46:59.716994+00:00",
-      "last_seen": "2026-12-18T08:43:07.406104+00:00",
+      "last_seen": "2026-12-18T14:54:13.562137+00:00",
       "score": 17,
       "flags": [
         "+9:no premine",
@@ -128,7 +167,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603172.0",
       "published": null,
       "first_seen": "2026-12-17T04:28:56.346415+00:00",
-      "last_seen": "2026-12-18T08:43:06.260743+00:00",
+      "last_seen": "2026-12-18T14:54:12.376495+00:00",
       "score": 46,
       "flags": [
         "+9:no premine",
@@ -158,7 +197,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-18T08:42:44.753359+00:00",
+      "last_seen": "2026-12-18T14:53:50.752389+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -176,7 +215,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602875.0",
       "published": null,
       "first_seen": "2026-12-16T23:54:27.411096+00:00",
-      "last_seen": "2026-12-18T08:43:22.009943+00:00",
+      "last_seen": "2026-12-18T11:49:00.679098+00:00",
       "score": 43,
       "flags": [
         "+9:no premine",
@@ -203,7 +242,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603159.0",
       "published": null,
       "first_seen": "2026-12-16T23:23:08.805296+00:00",
-      "last_seen": "2026-12-18T08:43:18.274530+00:00",
+      "last_seen": "2026-12-18T14:54:27.972337+00:00",
       "score": 52,
       "flags": [
         "+9:no premine",
@@ -277,7 +316,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602716.0",
       "published": null,
       "first_seen": "2026-12-16T03:52:18.065772+00:00",
-      "last_seen": "2026-12-18T08:43:12.454600+00:00",
+      "last_seen": "2026-12-18T14:54:23.007346+00:00",
       "score": 15,
       "flags": [
         "+7:no presale",
@@ -481,7 +520,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602785.0",
       "published": null,
       "first_seen": "2026-12-13T17:22:26.227561+00:00",
-      "last_seen": "2026-12-18T08:43:25.938137+00:00",
+      "last_seen": "2026-12-18T14:54:31.941528+00:00",
       "score": 21,
       "flags": [
         "+5:mainnet",
@@ -570,7 +609,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602679.0",
       "published": null,
       "first_seen": "2026-12-12T16:47:25.516116+00:00",
-      "last_seen": "2026-12-18T08:43:13.718894+00:00",
+      "last_seen": "2026-12-18T14:54:24.268184+00:00",
       "score": 27,
       "flags": [
         "+9:no premine",
@@ -724,7 +763,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-18T08:42:58.690159+00:00",
+      "last_seen": "2026-12-18T14:53:59.497936+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -741,7 +780,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-18T08:42:58.694038+00:00",
+      "last_seen": "2026-12-18T14:53:59.502670+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -758,7 +797,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-18T08:42:58.695940+00:00",
+      "last_seen": "2026-12-18T14:53:59.507057+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -775,7 +814,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-18T08:42:58.697541+00:00",
+      "last_seen": "2026-12-18T14:53:59.511322+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -984,7 +1023,7 @@
       "url": "https://github.com/lumenluz/blokun",
       "published": "2026-12-10T07:09:13Z",
       "first_seen": "2026-12-17T20:22:07.249265+00:00",
-      "last_seen": "2026-12-18T08:42:44.752845+00:00",
+      "last_seen": "2026-12-18T13:51:37.207180+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -1515,7 +1554,7 @@
       "url": "https://github.com/cannergtfo-commits/blazar-bot-chain",
       "published": "2026-12-06T10:11:24Z",
       "first_seen": "2026-12-14T02:37:03.816577+00:00",
-      "last_seen": "2026-12-18T08:42:49.958893+00:00",
+      "last_seen": "2026-12-18T13:51:42.339469+00:00",
       "score": 32,
       "flags": [
         "+7:fair launch",
@@ -1628,7 +1667,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-29250747163",
       "published": "2026-12-04T21:04:44Z",
       "first_seen": "2026-12-05T21:38:54.365078+00:00",
-      "last_seen": "2026-12-18T08:42:58.698423+00:00",
+      "last_seen": "2026-12-18T14:53:59.514237+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -1800,52 +1839,6 @@
         "+1:p2p"
       ],
       "snippet": "{\"review\": {\"id\": 6178338786, \"node_id\": \"PRR_kwDOT2kZwM8AAAABcEH34g\", \"user\": {\"login\": \"Instinctes\", \"id\": 71932315, \"node_id\": \"MDQ6VXNlcjcxOTMyMzE1\", \"avatar_url\": \"https://avatars.githubusercontent.com/u/71932315?v=4\", \"gravatar_id\": \"\", \"url\": \"https://api.github.com/users/Instinctes\", \"html_url\": \"https://github.com/Instinctes\", \"followers_url\": \"https://api.github.com/users/Instinctes/followers\", \"following_url\": \"https://api.github.com/users/Instinctes/following{/other_user}\", \"gists_url\": \"https://api.github.com/users/Instinctes/gists{/gist_id}\", \"starred_url\": \"https://api.github.com/users/Instinctes/starred{/owner}{/repo}\", \"subscriptions_url\": \"https://api.github.com/users/Insti"
-    },
-    {
-      "source": "github-search",
-      "title": "qubiqoin/qubiqoin",
-      "url": "https://github.com/qubiqoin/qubiqoin",
-      "published": "2026-12-03T17:30:26Z",
-      "first_seen": "2026-12-03T22:28:42.216821+00:00",
-      "last_seen": "2026-12-13T18:53:51.696313+00:00",
-      "score": 23,
-      "flags": [
-        "+9:no premine",
-        "+2:launch",
-        "+4:proof-of-work",
-        "+4:gpu mining",
-        "+2:mining",
-        "+2:post-quantum"
-      ],
-      "snippet": "QUBIQOIN (QBQ): a mineable, transparent post-quantum cryptocurrency with its own network. Every spend requires two NIST-standardized signatures, ML-DSA-87 and SLH-DSA-SHAKE-256s. CPU and GPU mining, no premine. Pre-launch. created 2026-12-03T17:30:26Z updated 2026-12-06T18:03:54Z language Rust topics blockchain cryptocurrency gpu-mining mining ml-dsa post-quantum post-quantum-cryptography proof-of-work quantum-resistant rust slh-dsa utxo"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN][TESTNET] Veylith Alpha - Pure Rust Post-Quantum Privacy L1",
-      "url": "https://bitcointalk.org/index.php?topic=5601559.0",
-      "published": null,
-      "first_seen": "2026-12-03T15:45:46.262460+00:00",
-      "last_seen": "2026-12-15T20:41:09.695887+00:00",
-      "score": 25,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:launch",
-        "+1:testnet",
-        "+4:permissionless",
-        "+2:pow",
-        "+2:mining",
-        "+2:emission",
-        "+2:storage",
-        "+2:privacy",
-        "+2:post-quantum",
-        "+1:p2p",
-        "-7:ico",
-        "-5:points",
-        "+4:dated-launch",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "[ANN][TESTNET] Veylith (VYLT) v0.13.3-alpha - Private Digital Cash in Rust Yes, another privacy coin thread on Bitcointalk. Feel free to squint skeptically for a minute. Here's the short backstory. A lot of us watched Discreet (BDIS) fall apart and disappear, and the frustrating part wasn't just getting burned - it was that the underlying idea was actually good. Fast, private-by-default digital cash that doesn't force exchanges to delist it over compliance. The team quit on it, not the math. Instead of forking a dusty C#/.NET repo or patching someone else's abandoned code, we started from an empty folder in pure safe Rust (`unsafe_code = \"forbid\"`). No reused Discreet code, no shared brandin"
     }
   ],
   "announcement_backtraces": [],
@@ -1856,7 +1849,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-18T08:43:39.973936+00:00",
+      "checked": "2026-12-18T14:54:45.441866+00:00",
       "last_state_change": null
     },
     {
@@ -1864,7 +1857,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-18T08:43:31.963837+00:00",
+      "checked": "2026-12-18T14:54:37.432225+00:00",
       "last_state_change": null
     },
     {
@@ -1872,7 +1865,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-18T08:43:35.969143+00:00",
+      "checked": "2026-12-18T14:54:41.437391+00:00",
       "last_state_change": null
     }
   ]
