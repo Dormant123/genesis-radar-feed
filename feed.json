@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-18T23:09:44.422772+00:00",
+  "generated_at": "2026-12-19T02:02:10.720103+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -8,6 +8,34 @@
     "note": "This feed contains sanitized derived radar findings and public-source excerpts only."
   },
   "public_findings": [
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN][PoW] Tachyon Coin (TCH)  Post-Quantum  Native DEX  No Premine  30M Cap",
+      "url": "https://bitcointalk.org/index.php?topic=5603355.0",
+      "published": null,
+      "first_seen": "2026-12-19T01:41:25.009216+00:00",
+      "last_seen": "2026-12-19T01:41:25.009216+00:00",
+      "score": 35,
+      "flags": [
+        "+9:no premine",
+        "+6:no ico",
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:launch",
+        "+2:open source",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+2:post-quantum",
+        "+3:no exchange",
+        "-7:ico",
+        "-8:premine",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "Tachyon Coin (TCH) Proof-of-work layer 1  No premine  30,000,000 max supply Website | Miner | Explorer | Tokens & DEX | Web Wallet | Network Stats | Source code (GitHub) What is TCH? Tachyon Coin is a new proof-of-work layer 1 blockchain. Blocks use double SHA-256 on a 184-byte header, and the chain with the most work wins. Transactions support Ed25519 and post-quantum (ML-DSA-44) signatures, with fast preconfirmations from the node before they are sealed into a mined block. Coin specs Ticker: TCH Algorithm: double SHA-256 (PoW) Max supply: 30,000,000 TCH Block reward: 50 TCH Halving: every 300,000 blocks Difficulty retarget: every 2,016 blocks Premine: none (genesis coinbase is zero) Upgr"
+    },
     {
       "source": "github-events",
       "title": "btxchain/btx: IssueCommentEvent 23980257275",
@@ -30,7 +58,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602516.0",
       "published": null,
       "first_seen": "2026-12-18T13:21:49.857382+00:00",
-      "last_seen": "2026-12-18T23:07:11.480120+00:00",
+      "last_seen": "2026-12-19T01:10:02.887324+00:00",
       "score": 31,
       "flags": [
         "+9:no premine",
@@ -53,7 +81,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2026-12-18T22:36:28.279886+00:00",
+      "last_seen": "2026-12-19T01:41:13.295321+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -69,7 +97,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603236.0",
       "published": null,
       "first_seen": "2026-12-17T19:21:35.468617+00:00",
-      "last_seen": "2026-12-18T23:07:02.760865+00:00",
+      "last_seen": "2026-12-19T01:41:23.988653+00:00",
       "score": 20,
       "flags": [
         "+9:no premine",
@@ -96,7 +124,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603230.0",
       "published": null,
       "first_seen": "2026-12-17T17:48:25.990215+00:00",
-      "last_seen": "2026-12-18T23:07:00.326576+00:00",
+      "last_seen": "2026-12-19T01:41:20.418716+00:00",
       "score": 17,
       "flags": [
         "+9:no premine",
@@ -119,7 +147,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603227.0",
       "published": null,
       "first_seen": "2026-12-17T16:46:59.716994+00:00",
-      "last_seen": "2026-12-18T23:06:58.004858+00:00",
+      "last_seen": "2026-12-19T01:41:19.395318+00:00",
       "score": 17,
       "flags": [
         "+9:no premine",
@@ -167,7 +195,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603172.0",
       "published": null,
       "first_seen": "2026-12-17T04:28:56.346415+00:00",
-      "last_seen": "2026-12-18T23:06:56.624415+00:00",
+      "last_seen": "2026-12-19T01:41:16.957169+00:00",
       "score": 46,
       "flags": [
         "+9:no premine",
@@ -197,7 +225,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-18T22:36:10.987368+00:00",
+      "last_seen": "2026-12-19T01:40:59.787672+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -520,7 +548,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602785.0",
       "published": null,
       "first_seen": "2026-12-13T17:22:26.227561+00:00",
-      "last_seen": "2026-12-18T23:07:15.348713+00:00",
+      "last_seen": "2026-12-19T01:41:34.854250+00:00",
       "score": 21,
       "flags": [
         "+5:mainnet",
@@ -738,7 +766,7 @@
       "url": "https://bitcointalk.org/index.php?topic=3238497.0",
       "published": null,
       "first_seen": "2026-12-11T18:17:15.057362+00:00",
-      "last_seen": "2026-12-18T23:07:09.156157+00:00",
+      "last_seen": "2026-12-19T01:41:29.961174+00:00",
       "score": 25,
       "flags": [
         "+9:no premine",
@@ -763,7 +791,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-18T23:06:29.725172+00:00",
+      "last_seen": "2026-12-19T01:41:09.587041+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -780,7 +808,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-18T23:06:29.728918+00:00",
+      "last_seen": "2026-12-19T01:41:09.589232+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -797,7 +825,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-18T23:06:29.732844+00:00",
+      "last_seen": "2026-12-19T01:41:09.593030+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -814,7 +842,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-18T23:06:29.736457+00:00",
+      "last_seen": "2026-12-19T01:41:09.596563+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -937,7 +965,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601717.0",
       "published": null,
       "first_seen": "2026-12-10T19:45:49.727998+00:00",
-      "last_seen": "2026-12-18T23:07:07.812541+00:00",
+      "last_seen": "2026-12-19T01:41:28.606517+00:00",
       "score": 24,
       "flags": [
         "+5:mainnet",
@@ -977,7 +1005,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602424.0",
       "published": null,
       "first_seen": "2026-12-10T14:37:28.607953+00:00",
-      "last_seen": "2026-12-17T08:06:09.131076+00:00",
+      "last_seen": "2026-12-19T01:41:26.179828+00:00",
       "score": 45,
       "flags": [
         "+9:no premine",
@@ -1023,7 +1051,7 @@
       "url": "https://github.com/lumenluz/blokun",
       "published": "2026-12-10T07:09:13Z",
       "first_seen": "2026-12-17T20:22:07.249265+00:00",
-      "last_seen": "2026-12-18T22:36:10.986737+00:00",
+      "last_seen": "2026-12-19T01:40:59.787213+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -1554,7 +1582,7 @@
       "url": "https://github.com/cannergtfo-commits/blazar-bot-chain",
       "published": "2026-12-06T10:11:24Z",
       "first_seen": "2026-12-14T02:37:03.816577+00:00",
-      "last_seen": "2026-12-18T22:36:16.035074+00:00",
+      "last_seen": "2026-12-19T01:09:31.810757+00:00",
       "score": 32,
       "flags": [
         "+7:fair launch",
@@ -1667,7 +1695,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-29250747163",
       "published": "2026-12-04T21:04:44Z",
       "first_seen": "2026-12-05T21:38:54.365078+00:00",
-      "last_seen": "2026-12-18T23:06:29.738717+00:00",
+      "last_seen": "2026-12-19T01:41:09.599070+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -1823,22 +1851,6 @@
         "+3:runnable-artifact"
       ],
       "snippet": "Dendra ($DNDR) Verifiable AI inference, served by the GPUs people already own Mainnet live since 1 December 2026, 12:00 UTC What Dendra is Dendra is a sovereign Layer-1 blockchain that pays for useful work: answering AI requests. Instead of burning electricity on hashes, the network's GPUs run open-weight language models and answer real prompts sent by real clients. Every job is escrowed, assigned and settled on chain, and a random share of the answers is re-checked by a jury, so a client does not have to trust the machine that answered. Two problems drive the design. Proof-of-work spends its compute on hashes that are worth nothing else. And AI inference sits in a few clouds that ask to be "
-    },
-    {
-      "source": "github-events",
-      "title": "Instinctes/nightfall: PullRequestReviewEvent 22185331826",
-      "url": "https://github.com/Instinctes/nightfall#event-22185331826",
-      "published": "2026-12-03T20:52:35Z",
-      "first_seen": "2026-12-03T20:56:21.880413+00:00",
-      "last_seen": "2026-12-05T13:27:54.317178+00:00",
-      "score": 13,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:privacy",
-        "+1:p2p"
-      ],
-      "snippet": "{\"review\": {\"id\": 6178338786, \"node_id\": \"PRR_kwDOT2kZwM8AAAABcEH34g\", \"user\": {\"login\": \"Instinctes\", \"id\": 71932315, \"node_id\": \"MDQ6VXNlcjcxOTMyMzE1\", \"avatar_url\": \"https://avatars.githubusercontent.com/u/71932315?v=4\", \"gravatar_id\": \"\", \"url\": \"https://api.github.com/users/Instinctes\", \"html_url\": \"https://github.com/Instinctes\", \"followers_url\": \"https://api.github.com/users/Instinctes/followers\", \"following_url\": \"https://api.github.com/users/Instinctes/following{/other_user}\", \"gists_url\": \"https://api.github.com/users/Instinctes/gists{/gist_id}\", \"starred_url\": \"https://api.github.com/users/Instinctes/starred{/owner}{/repo}\", \"subscriptions_url\": \"https://api.github.com/users/Insti"
     }
   ],
   "announcement_backtraces": [],
@@ -1849,7 +1861,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-18T23:07:28.782592+00:00",
+      "checked": "2026-12-19T01:41:48.173942+00:00",
       "last_state_change": null
     },
     {
@@ -1857,7 +1869,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-18T23:07:20.772943+00:00",
+      "checked": "2026-12-19T01:41:40.164171+00:00",
       "last_state_change": null
     },
     {
@@ -1865,7 +1877,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-18T23:07:24.777939+00:00",
+      "checked": "2026-12-19T01:41:44.169066+00:00",
       "last_state_change": null
     }
   ]
