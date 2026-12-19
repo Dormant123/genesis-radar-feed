@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-19T02:02:10.720103+00:00",
+  "generated_at": "2026-12-19T07:41:44.569061+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,44 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] Keystead (KSTD) | Mainnet Dec 24 | No premine | Merge-mine with BTC/LTC/XM",
+      "url": "https://bitcointalk.org/index.php?topic=5600514.0",
+      "published": null,
+      "first_seen": "2026-12-19T02:11:32.067954+00:00",
+      "last_seen": "2026-12-19T07:21:34.191683+00:00",
+      "score": 51,
+      "flags": [
+        "+9:no premine",
+        "+7:fair launch",
+        "+7:no presale",
+        "+6:no ico",
+        "+5:mainnet",
+        "+5:genesis",
+        "+5:block zero",
+        "+2:launch",
+        "+1:testnet",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+4:gpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+3:no exchange",
+        "+1:p2p",
+        "-8:presale",
+        "-7:ico",
+        "-5:points",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "Keystead (KSTD) A fair-launch Layer-1 you fully own  hold, send, mine, stake, trade and chat from one self-custody app (SC1E) Website  Download Wallet  Explorer  Pools  Whitepaper What is Keystead? Keystead is a new proof-of-work Layer-1 with a Casper-style finality layer on top. No ICO, no presale, no premine  the chain starts from a public genesis and anyone can mine it from block zero. The focus is boring fundamentals: a fair start, real self-custody, multi-algorithm mining so no single group of hardware owns the chain, and reproducible builds so you can verify the binaries match the source. It is built by an anonymous team. Judge it on the code and the chain, not on names. One app,"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN][PoW] Tachyon Coin (TCH)  Post-Quantum  Native DEX  No Premine  30M Cap",
       "url": "https://bitcointalk.org/index.php?topic=5603355.0",
       "published": null,
       "first_seen": "2026-12-19T01:41:25.009216+00:00",
-      "last_seen": "2026-12-19T01:41:25.009216+00:00",
+      "last_seen": "2026-12-19T02:42:56.359884+00:00",
       "score": 35,
       "flags": [
         "+9:no premine",
@@ -81,7 +114,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2026-12-19T01:41:13.295321+00:00",
+      "last_seen": "2026-12-19T07:21:19.130191+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -97,7 +130,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603236.0",
       "published": null,
       "first_seen": "2026-12-17T19:21:35.468617+00:00",
-      "last_seen": "2026-12-19T01:41:23.988653+00:00",
+      "last_seen": "2026-12-19T07:21:25.493453+00:00",
       "score": 20,
       "flags": [
         "+9:no premine",
@@ -124,7 +157,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603230.0",
       "published": null,
       "first_seen": "2026-12-17T17:48:25.990215+00:00",
-      "last_seen": "2026-12-19T01:41:20.418716+00:00",
+      "last_seen": "2026-12-19T07:21:30.202816+00:00",
       "score": 17,
       "flags": [
         "+9:no premine",
@@ -147,7 +180,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603227.0",
       "published": null,
       "first_seen": "2026-12-17T16:46:59.716994+00:00",
-      "last_seen": "2026-12-19T01:41:19.395318+00:00",
+      "last_seen": "2026-12-19T07:21:23.048786+00:00",
       "score": 17,
       "flags": [
         "+9:no premine",
@@ -195,7 +228,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603172.0",
       "published": null,
       "first_seen": "2026-12-17T04:28:56.346415+00:00",
-      "last_seen": "2026-12-19T01:41:16.957169+00:00",
+      "last_seen": "2026-12-19T07:21:29.185854+00:00",
       "score": 46,
       "flags": [
         "+9:no premine",
@@ -225,7 +258,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-19T01:40:59.787672+00:00",
+      "last_seen": "2026-12-19T07:21:01.811096+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -548,7 +581,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602785.0",
       "published": null,
       "first_seen": "2026-12-13T17:22:26.227561+00:00",
-      "last_seen": "2026-12-19T01:41:34.854250+00:00",
+      "last_seen": "2026-12-19T07:21:48.090461+00:00",
       "score": 21,
       "flags": [
         "+5:mainnet",
@@ -738,7 +771,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602609.0",
       "published": null,
       "first_seen": "2026-12-11T20:20:31.504846+00:00",
-      "last_seen": "2026-12-14T14:25:08.987402+00:00",
+      "last_seen": "2026-12-19T07:21:35.396809+00:00",
       "score": 36,
       "flags": [
         "+9:no premine",
@@ -766,7 +799,7 @@
       "url": "https://bitcointalk.org/index.php?topic=3238497.0",
       "published": null,
       "first_seen": "2026-12-11T18:17:15.057362+00:00",
-      "last_seen": "2026-12-19T01:41:29.961174+00:00",
+      "last_seen": "2026-12-19T07:21:42.969036+00:00",
       "score": 25,
       "flags": [
         "+9:no premine",
@@ -791,7 +824,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-19T01:41:09.587041+00:00",
+      "last_seen": "2026-12-19T07:21:15.385646+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -808,7 +841,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-19T01:41:09.589232+00:00",
+      "last_seen": "2026-12-19T07:21:15.388300+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -825,7 +858,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-19T01:41:09.593030+00:00",
+      "last_seen": "2026-12-19T07:21:15.391934+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -842,7 +875,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-19T01:41:09.596563+00:00",
+      "last_seen": "2026-12-19T07:21:15.395290+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -965,7 +998,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601717.0",
       "published": null,
       "first_seen": "2026-12-10T19:45:49.727998+00:00",
-      "last_seen": "2026-12-19T01:41:28.606517+00:00",
+      "last_seen": "2026-12-19T07:21:41.613978+00:00",
       "score": 24,
       "flags": [
         "+5:mainnet",
@@ -1005,7 +1038,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602424.0",
       "published": null,
       "first_seen": "2026-12-10T14:37:28.607953+00:00",
-      "last_seen": "2026-12-19T01:41:26.179828+00:00",
+      "last_seen": "2026-12-19T07:21:40.326911+00:00",
       "score": 45,
       "flags": [
         "+9:no premine",
@@ -1051,7 +1084,7 @@
       "url": "https://github.com/lumenluz/blokun",
       "published": "2026-12-10T07:09:13Z",
       "first_seen": "2026-12-17T20:22:07.249265+00:00",
-      "last_seen": "2026-12-19T01:40:59.787213+00:00",
+      "last_seen": "2026-12-19T07:21:01.810121+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -1582,7 +1615,7 @@
       "url": "https://github.com/cannergtfo-commits/blazar-bot-chain",
       "published": "2026-12-06T10:11:24Z",
       "first_seen": "2026-12-14T02:37:03.816577+00:00",
-      "last_seen": "2026-12-19T01:09:31.810757+00:00",
+      "last_seen": "2026-12-19T07:21:06.862044+00:00",
       "score": 32,
       "flags": [
         "+7:fair launch",
@@ -1663,7 +1696,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-05T03:13:12.182919+00:00",
-      "last_seen": "2026-12-17T12:12:37.456269+00:00",
+      "last_seen": "2026-12-19T07:21:39.125107+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -1695,7 +1728,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-29250747163",
       "published": "2026-12-04T21:04:44Z",
       "first_seen": "2026-12-05T21:38:54.365078+00:00",
-      "last_seen": "2026-12-19T01:41:09.599070+00:00",
+      "last_seen": "2026-12-19T07:21:15.396360+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -1828,29 +1861,6 @@
         "-7:ico"
       ],
       "snippet": "Pre-announcement: Tosus has not launched yet. Follow us on Discord to stay tuned for launch day. The NSA recently advised organizations to move to post-quantum cryptography immediately. Traditional signatures are at risk, and encrypted data is already being collected for future decryption. Tosus is being written from scratch with that future in mind. Why TOSUS is the solution. Post-quantum signatures protect the network against future quantum threats with the Falcon algorithm (FN-DSA-512). Truly fair launch : no premine, no ICO, no dev tax. Everyone starts equal. Hybrid PoW/DPoS : miners and stakers secure the chain together and share rewards 50/50. ParallelBlocks : solved work that misses t"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN][DNDR] Dendra | Verifiable AI inference | Testnet complete, mainnet coming",
-      "url": "https://bitcointalk.org/index.php?topic=5590179.0",
-      "published": null,
-      "first_seen": "2026-12-03T22:29:14.249599+00:00",
-      "last_seen": "2026-12-03T22:29:14.249599+00:00",
-      "score": 36,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:launch",
-        "+1:testnet",
-        "+4:proof-of-work",
-        "+2:miner",
-        "+2:mining",
-        "+5:useful work",
-        "+4:inference",
-        "+3:compute",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "Dendra ($DNDR) Verifiable AI inference, served by the GPUs people already own Mainnet live since 1 December 2026, 12:00 UTC What Dendra is Dendra is a sovereign Layer-1 blockchain that pays for useful work: answering AI requests. Instead of burning electricity on hashes, the network's GPUs run open-weight language models and answer real prompts sent by real clients. Every job is escrowed, assigned and settled on chain, and a random share of the answers is re-checked by a jury, so a client does not have to trust the machine that answered. Two problems drive the design. Proof-of-work spends its compute on hashes that are worth nothing else. And AI inference sits in a few clouds that ask to be "
     }
   ],
   "announcement_backtraces": [],
@@ -1861,7 +1871,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-19T01:41:48.173942+00:00",
+      "checked": "2026-12-19T07:22:01.352310+00:00",
       "last_state_change": null
     },
     {
@@ -1869,7 +1879,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-19T01:41:40.164171+00:00",
+      "checked": "2026-12-19T07:21:53.342102+00:00",
       "last_state_change": null
     },
     {
@@ -1877,7 +1887,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-19T01:41:44.169066+00:00",
+      "checked": "2026-12-19T07:21:57.347403+00:00",
       "last_state_change": null
     }
   ]
