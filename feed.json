@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-19T20:34:39.603403+00:00",
+  "generated_at": "2026-12-19T23:24:06.620082+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -14,7 +14,7 @@
       "url": "https://bitcointalk.org/index.php?topic=735170.0",
       "published": null,
       "first_seen": "2026-12-19T18:10:11.026383+00:00",
-      "last_seen": "2026-12-19T20:14:28.149091+00:00",
+      "last_seen": "2026-12-19T23:19:51.778775+00:00",
       "score": 27,
       "flags": [
         "+2:launch",
@@ -36,7 +36,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5592284.0",
       "published": null,
       "first_seen": "2026-12-19T17:09:23.550594+00:00",
-      "last_seen": "2026-12-19T20:14:41.763285+00:00",
+      "last_seen": "2026-12-19T23:20:03.677373+00:00",
       "score": 40,
       "flags": [
         "+9:no premine",
@@ -63,7 +63,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600514.0",
       "published": null,
       "first_seen": "2026-12-19T02:11:32.067954+00:00",
-      "last_seen": "2026-12-19T20:14:35.350316+00:00",
+      "last_seen": "2026-12-19T23:19:48.986425+00:00",
       "score": 51,
       "flags": [
         "+9:no premine",
@@ -140,7 +140,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602516.0",
       "published": null,
       "first_seen": "2026-12-18T13:21:49.857382+00:00",
-      "last_seen": "2026-12-19T20:14:39.049629+00:00",
+      "last_seen": "2026-12-19T23:20:01.040248+00:00",
       "score": 31,
       "flags": [
         "+9:no premine",
@@ -163,7 +163,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2026-12-19T20:14:23.075207+00:00",
+      "last_seen": "2026-12-19T23:19:45.247072+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -206,7 +206,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603230.0",
       "published": null,
       "first_seen": "2026-12-17T17:48:25.990215+00:00",
-      "last_seen": "2026-12-19T20:14:34.130020+00:00",
+      "last_seen": "2026-12-19T23:19:57.511282+00:00",
       "score": 17,
       "flags": [
         "+9:no premine",
@@ -229,8 +229,8 @@
       "url": "https://bitcointalk.org/index.php?topic=5603227.0",
       "published": null,
       "first_seen": "2026-12-17T16:46:59.716994+00:00",
-      "last_seen": "2026-12-19T14:33:42.810108+00:00",
-      "score": 17,
+      "last_seen": "2026-12-19T23:19:58.653883+00:00",
+      "score": 20,
       "flags": [
         "+9:no premine",
         "+7:fair launch",
@@ -244,7 +244,9 @@
         "+2:mining",
         "+3:block reward",
         "+2:emission",
+        "+2:privacy",
         "+1:decentralized",
+        "+1:p2p",
         "+5:pre-ann",
         "-8:presale",
         "-7:ico",
@@ -253,7 +255,7 @@
         "-8:premine",
         "+3:runnable-artifact"
       ],
-      "snippet": "S O V A R E O N SVAE Independent by Design. SHA-256d | Proof of Work | ASERT | SLE-10 NO PREMINE PLANNED | NO DEV FEE PLANNED | NO ICO PRE-ALPHA - ACTIVE DEVELOPMENT 01 | INTRODUCTION Hello BitcoinTalk community, We are excited to introduce Sovareon (SVAE) , an independent Proof-of-Work cryptocurrency currently under active development. Sovareon was born out of a passion for traditional cryptocurrency mining, decentralized blockchain technology and the original principles of independent digital currencies. Our goal is to create an independent blockchain with transparent consensus rules, predictable long-term monetary policy and a fair network launch. Sovareon is based on Bitcoin Core and ope"
+      "snippet": "S O V A R E O N SVAE Independent by Design. SHA-256d | Proof of Work | ASERT | SLE-10 NO PREMINE PLANNED | NO DEV FEE PLANNED | NO ICO PRE-ALPHA - ACTIVE DEVELOPMENT Current development milestone: v0.0.9j | December 20, 2026 01 | INTRODUCTION Hello BitcoinTalk community, We are excited to introduce Sovareon (SVAE) , an independent Proof-of-Work cryptocurrency currently under active development. Sovareon was born out of a passion for traditional cryptocurrency mining, decentralized blockchain technology and the original principles of independent digital currencies. Our goal is to create an independent blockchain with transparent consensus rules, predictable long-term monetary policy and a fai"
     },
     {
       "source": "github-events",
@@ -277,7 +279,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603172.0",
       "published": null,
       "first_seen": "2026-12-17T04:28:56.346415+00:00",
-      "last_seen": "2026-12-19T20:14:31.868300+00:00",
+      "last_seen": "2026-12-19T23:19:53.985372+00:00",
       "score": 46,
       "flags": [
         "+9:no premine",
@@ -307,7 +309,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-19T20:14:05.711229+00:00",
+      "last_seen": "2026-12-19T23:19:28.023101+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -325,7 +327,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602875.0",
       "published": null,
       "first_seen": "2026-12-16T23:54:27.411096+00:00",
-      "last_seen": "2026-12-19T20:14:29.393009+00:00",
+      "last_seen": "2026-12-19T23:19:52.870093+00:00",
       "score": 43,
       "flags": [
         "+9:no premine",
@@ -527,7 +529,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5594747.0",
       "published": null,
       "first_seen": "2026-12-15T00:42:08.367492+00:00",
-      "last_seen": "2026-12-19T20:14:44.296962+00:00",
+      "last_seen": "2026-12-19T23:20:06.273184+00:00",
       "score": 53,
       "flags": [
         "+9:no premine",
@@ -630,7 +632,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602785.0",
       "published": null,
       "first_seen": "2026-12-13T17:22:26.227561+00:00",
-      "last_seen": "2026-12-19T20:14:52.974016+00:00",
+      "last_seen": "2026-12-19T23:20:14.833833+00:00",
       "score": 21,
       "flags": [
         "+5:mainnet",
@@ -820,7 +822,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602609.0",
       "published": null,
       "first_seen": "2026-12-11T20:20:31.504846+00:00",
-      "last_seen": "2026-12-19T20:14:45.441262+00:00",
+      "last_seen": "2026-12-19T23:20:07.395249+00:00",
       "score": 36,
       "flags": [
         "+9:no premine",
@@ -873,7 +875,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-19T20:14:18.992467+00:00",
+      "last_seen": "2026-12-19T23:19:41.515252+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -890,7 +892,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-19T20:14:18.996020+00:00",
+      "last_seen": "2026-12-19T23:19:41.517978+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -907,7 +909,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-19T20:14:18.999519+00:00",
+      "last_seen": "2026-12-19T23:19:41.520813+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -924,7 +926,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-19T20:14:19.003036+00:00",
+      "last_seen": "2026-12-19T23:19:41.523504+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1087,7 +1089,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602424.0",
       "published": null,
       "first_seen": "2026-12-10T14:37:28.607953+00:00",
-      "last_seen": "2026-12-19T19:43:36.307545+00:00",
+      "last_seen": "2026-12-19T22:49:09.937885+00:00",
       "score": 45,
       "flags": [
         "+9:no premine",
@@ -1133,7 +1135,7 @@
       "url": "https://github.com/lumenluz/blokun",
       "published": "2026-12-10T07:09:13Z",
       "first_seen": "2026-12-17T20:22:07.249265+00:00",
-      "last_seen": "2026-12-19T20:14:05.710801+00:00",
+      "last_seen": "2026-12-19T23:19:28.022442+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -1482,7 +1484,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602090.0",
       "published": null,
       "first_seen": "2026-12-07T22:24:24.334334+00:00",
-      "last_seen": "2026-12-19T20:14:37.893918+00:00",
+      "last_seen": "2026-12-19T23:19:59.756561+00:00",
       "score": 15,
       "flags": [
         "+5:mainnet",
@@ -1664,7 +1666,7 @@
       "url": "https://github.com/cannergtfo-commits/blazar-bot-chain",
       "published": "2026-12-06T10:11:24Z",
       "first_seen": "2026-12-14T02:37:03.816577+00:00",
-      "last_seen": "2026-12-19T20:14:10.827897+00:00",
+      "last_seen": "2026-12-19T23:19:33.038816+00:00",
       "score": 32,
       "flags": [
         "+7:fair launch",
@@ -1745,7 +1747,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-05T03:13:12.182919+00:00",
-      "last_seen": "2026-12-19T20:14:49.227185+00:00",
+      "last_seen": "2026-12-19T23:20:11.109106+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -1777,7 +1779,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-29250747163",
       "published": "2026-12-04T21:04:44Z",
       "first_seen": "2026-12-05T21:38:54.365078+00:00",
-      "last_seen": "2026-12-19T20:14:19.005406+00:00",
+      "last_seen": "2026-12-19T23:19:41.525371+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -1871,7 +1873,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-19T20:15:11.429046+00:00",
+      "checked": "2026-12-19T23:20:28.216307+00:00",
       "last_state_change": null
     },
     {
@@ -1879,7 +1881,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-19T20:15:03.419452+00:00",
+      "checked": "2026-12-19T23:20:20.206730+00:00",
       "last_state_change": null
     },
     {
@@ -1887,7 +1889,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-19T20:15:07.424357+00:00",
+      "checked": "2026-12-19T23:20:24.211735+00:00",
       "last_state_change": null
     }
   ]
