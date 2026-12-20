@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-20T07:44:19.919783+00:00",
+  "generated_at": "2026-12-20T13:47:17.596734+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,66 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] BI3LYX (BI3) | yespower CPU mining | post-quantum ML-DSA | 21M | no ICO",
+      "url": "https://bitcointalk.org/index.php?topic=5603494.0",
+      "published": null,
+      "first_seen": "2026-12-20T10:37:29.349657+00:00",
+      "last_seen": "2026-12-20T13:43:15.295464+00:00",
+      "score": 35,
+      "flags": [
+        "+7:no presale",
+        "+6:no ico",
+        "+5:mainnet",
+        "+5:genesis",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+4:cpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+2:post-quantum",
+        "+3:not listed",
+        "+1:p2p",
+        "-8:presale",
+        "-7:ico",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "BI3LYX (BI3) Proof-of-work chain based on Bitcoin Core, with hybrid post-quantum addresses and CPU mining Links Website: https://bi3lyx.com Explorer: https://bi3lyx.com/en/explorer Downloads: https://bi3lyx.com/en/telechargements Source code: https://github.com/BI3LYX-Foundation/bi3lyx Whitepaper: https://bi3lyx.com/downloads/BI3LYX-Whitepaper.pdf Transparency: https://bi3lyx.com/en/transparence X: https://x.com/bi3lyx Specifications Based on Bitcoin Core 32.1, own genesis block (Mainnet running since November 2026) Max supply: 21,000,000 BI3. Reward: 50 BI3 per block, halving every 210,000 blocks Block time: 10 minutes. ASERT difficulty adjustment on every block Proof of work: yespower 1.0 "
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN][MDL] Mordelis  KawPow GPU Coin | 150 MDL / 2 min | No Premine",
+      "url": "https://bitcointalk.org/index.php?topic=5603487.0",
+      "published": null,
+      "first_seen": "2026-12-20T09:04:26.662253+00:00",
+      "last_seen": "2026-12-20T13:43:20.172119+00:00",
+      "score": 38,
+      "flags": [
+        "+9:no premine",
+        "+6:no token sale",
+        "+5:genesis",
+        "+2:launch",
+        "+1:testnet",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+2:emission",
+        "+1:p2p",
+        "-8:dev fee",
+        "+4:dated-launch",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "MORDELIS (MDL) Pure GPU Proof-of-Work on KawPow. 150 MDL every 2 minutes, 100% to the miner. Website · GitHub · Windows Wallet v0.1.0 Overview Mordelis is a KawPow proof-of-work coin built for standard GPU miners. Every block pays 150 MDL directly to the miner who finds it. No premine, no dev fee, no token sale, no masternodes, and no staking. The genesis coinbase is unspendable. Specifications Algorithm KawPow (GPU Proof-of-Work) Block time 120 seconds (2 minutes) Block reward 150 MDL (100% to the miner) Halving Every 525,600 blocks (~2 years) Max supply 157,679,999.92116001 MDL Difficulty LWMA-3, retargets every block Maturity 120 blocks (~4 hours) Addresses P2PKH: m... | P2SH: d... Ports "
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN] [XMG] MAGI | CPU mining | mPoW | mPoS | Magi v1.5.1 released: hard fork",
       "url": "https://bitcointalk.org/index.php?topic=735170.0",
       "published": null,
       "first_seen": "2026-12-19T18:10:11.026383+00:00",
-      "last_seen": "2026-12-20T07:32:11.255050+00:00",
+      "last_seen": "2026-12-20T13:43:13.025955+00:00",
       "score": 27,
       "flags": [
         "+2:launch",
@@ -36,7 +91,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5592284.0",
       "published": null,
       "first_seen": "2026-12-19T17:09:23.550594+00:00",
-      "last_seen": "2026-12-20T07:32:18.528076+00:00",
+      "last_seen": "2026-12-20T13:43:25.091135+00:00",
       "score": 40,
       "flags": [
         "+9:no premine",
@@ -63,7 +118,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600514.0",
       "published": null,
       "first_seen": "2026-12-19T02:11:32.067954+00:00",
-      "last_seen": "2026-12-20T07:32:07.302314+00:00",
+      "last_seen": "2026-12-20T13:43:08.065283+00:00",
       "score": 51,
       "flags": [
         "+9:no premine",
@@ -140,7 +195,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602516.0",
       "published": null,
       "first_seen": "2026-12-18T13:21:49.857382+00:00",
-      "last_seen": "2026-12-20T07:32:15.816710+00:00",
+      "last_seen": "2026-12-20T13:43:22.590654+00:00",
       "score": 31,
       "flags": [
         "+9:no premine",
@@ -163,7 +218,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2026-12-20T07:32:03.216283+00:00",
+      "last_seen": "2026-12-20T13:43:04.177295+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -206,7 +261,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603230.0",
       "published": null,
       "first_seen": "2026-12-17T17:48:25.990215+00:00",
-      "last_seen": "2026-12-20T07:32:20.903246+00:00",
+      "last_seen": "2026-12-20T12:40:49.927222+00:00",
       "score": 17,
       "flags": [
         "+9:no premine",
@@ -229,8 +284,8 @@
       "url": "https://bitcointalk.org/index.php?topic=5603227.0",
       "published": null,
       "first_seen": "2026-12-17T16:46:59.716994+00:00",
-      "last_seen": "2026-12-20T07:32:13.589255+00:00",
-      "score": 20,
+      "last_seen": "2026-12-20T13:43:14.292041+00:00",
+      "score": 15,
       "flags": [
         "+9:no premine",
         "+7:fair launch",
@@ -240,7 +295,6 @@
         "+1:testnet",
         "+4:proof of work",
         "+4:proof-of-work",
-        "+2:miner",
         "+2:mining",
         "+3:block reward",
         "+2:emission",
@@ -252,10 +306,9 @@
         "-7:ico",
         "-8:dev fee",
         "-8:developer fee",
-        "-8:premine",
-        "+3:runnable-artifact"
+        "-8:premine"
       ],
-      "snippet": "S O V A R E O N SVAE Independent by Design. SHA-256d | Proof of Work | ASERT | SLE-10 NO PREMINE PLANNED | NO DEV FEE PLANNED | NO ICO PRE-ALPHA - ACTIVE DEVELOPMENT Current development milestone: v0.0.9j | December 20, 2026 01 | INTRODUCTION Hello BitcoinTalk community, We are excited to introduce Sovareon (SVAE) , an independent Proof-of-Work cryptocurrency currently under active development. Sovareon was born out of a passion for traditional cryptocurrency mining, decentralized blockchain technology and the original principles of independent digital currencies. Our goal is to create an independent blockchain with transparent consensus rules, predictable long-term monetary policy and a fai"
+      "snippet": "S O V A R E O N SVAE Independent by Design. SHA-256d | Proof of Work | ASERT | SLE-10 NO PREMINE PLANNED | NO DEV FEE PLANNED | NO ICO PRE-ALPHA - ACTIVE DEVELOPMENT Latest completed development milestone: v0.0.9k | December 20, 2026 01 | INTRODUCTION Hello BitcoinTalk community, We are excited to introduce Sovareon (SVAE) , an independent Proof-of-Work cryptocurrency currently under active development. Sovareon was born out of a passion for traditional cryptocurrency mining, decentralized blockchain technology and the original principles of independent digital currencies. Our goal is to create an independent blockchain with transparent consensus rules, predictable long-term monetary policy "
     },
     {
       "source": "github-events",
@@ -279,7 +332,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603172.0",
       "published": null,
       "first_seen": "2026-12-17T04:28:56.346415+00:00",
-      "last_seen": "2026-12-20T07:32:12.410743+00:00",
+      "last_seen": "2026-12-20T13:43:11.751754+00:00",
       "score": 46,
       "flags": [
         "+9:no premine",
@@ -309,7 +362,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-20T07:31:45.880615+00:00",
+      "last_seen": "2026-12-20T13:42:46.870245+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -327,7 +380,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602875.0",
       "published": null,
       "first_seen": "2026-12-16T23:54:27.411096+00:00",
-      "last_seen": "2026-12-20T07:32:09.842356+00:00",
+      "last_seen": "2026-12-20T13:43:10.599162+00:00",
       "score": 43,
       "flags": [
         "+9:no premine",
@@ -529,7 +582,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5594747.0",
       "published": null,
       "first_seen": "2026-12-15T00:42:08.367492+00:00",
-      "last_seen": "2026-12-20T07:32:22.253274+00:00",
+      "last_seen": "2026-12-20T09:35:26.325717+00:00",
       "score": 53,
       "flags": [
         "+9:no premine",
@@ -632,7 +685,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602785.0",
       "published": null,
       "first_seen": "2026-12-13T17:22:26.227561+00:00",
-      "last_seen": "2026-12-20T07:32:29.521981+00:00",
+      "last_seen": "2026-12-20T13:43:30.312249+00:00",
       "score": 21,
       "flags": [
         "+5:mainnet",
@@ -651,7 +704,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600546.0",
       "published": null,
       "first_seen": "2026-12-13T05:02:39.310962+00:00",
-      "last_seen": "2026-12-16T15:40:56.892748+00:00",
+      "last_seen": "2026-12-20T13:43:19.006737+00:00",
       "score": 38,
       "flags": [
         "+9:no premine",
@@ -822,7 +875,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602609.0",
       "published": null,
       "first_seen": "2026-12-11T20:20:31.504846+00:00",
-      "last_seen": "2026-12-20T07:32:23.420576+00:00",
+      "last_seen": "2026-12-20T09:04:44.978302+00:00",
       "score": 36,
       "flags": [
         "+9:no premine",
@@ -875,7 +928,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-20T07:31:59.469452+00:00",
+      "last_seen": "2026-12-20T13:43:00.296192+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -892,7 +945,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-20T07:31:59.473895+00:00",
+      "last_seen": "2026-12-20T13:43:00.301286+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -909,7 +962,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-20T07:31:59.477898+00:00",
+      "last_seen": "2026-12-20T13:43:00.306245+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -926,7 +979,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-20T07:31:59.481137+00:00",
+      "last_seen": "2026-12-20T13:43:00.310647+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1135,7 +1188,7 @@
       "url": "https://github.com/lumenluz/blokun",
       "published": "2026-12-10T07:09:13Z",
       "first_seen": "2026-12-17T20:22:07.249265+00:00",
-      "last_seen": "2026-12-20T07:31:45.879368+00:00",
+      "last_seen": "2026-12-20T13:42:46.870895+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -1484,7 +1537,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602090.0",
       "published": null,
       "first_seen": "2026-12-07T22:24:24.334334+00:00",
-      "last_seen": "2026-12-20T07:32:14.705264+00:00",
+      "last_seen": "2026-12-20T13:43:21.428833+00:00",
       "score": 15,
       "flags": [
         "+5:mainnet",
@@ -1666,7 +1719,7 @@
       "url": "https://github.com/cannergtfo-commits/blazar-bot-chain",
       "published": "2026-12-06T10:11:24Z",
       "first_seen": "2026-12-14T02:37:03.816577+00:00",
-      "last_seen": "2026-12-20T07:31:50.842444+00:00",
+      "last_seen": "2026-12-20T13:42:51.854398+00:00",
       "score": 32,
       "flags": [
         "+7:fair launch",
@@ -1687,7 +1740,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601919.0",
       "published": null,
       "first_seen": "2026-12-06T08:23:21.890774+00:00",
-      "last_seen": "2026-12-17T10:09:36.095769+00:00",
+      "last_seen": "2026-12-20T13:43:17.797242+00:00",
       "score": 17,
       "flags": [
         "+9:no premine",
@@ -1779,7 +1832,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-29250747163",
       "published": "2026-12-04T21:04:44Z",
       "first_seen": "2026-12-05T21:38:54.365078+00:00",
-      "last_seen": "2026-12-20T07:31:59.483559+00:00",
+      "last_seen": "2026-12-20T13:43:00.313889+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -1815,54 +1868,6 @@
         "+3:runnable-artifact"
       ],
       "snippet": "TrapCoin (TRAP) A CPU-mineable cryptocurrency built on Bitcoin Core 32.1 with RandomX proof of work. Fair launch: no premine, no ICO, no dev fee. Every coin is mined. SPECS - Algorithm: RandomX (CPU, ASIC resistant) - Max supply: 25,000,000 TRAP - Block time: 5 minutes - Reward: 25 TRAP, halving every 500,000 blocks (~4.75 years) - Difficulty: LWMA, every block - Maturity: 100 blocks - Ports: P2P 41337 / RPC 41340 - Genesis: acc4df7ea1fba9763eb73b2b9866b6b1f6954640de722cea7a3e7d04045fdbf2 FAIR LAUNCH Block 1 starts at a realistic difficulty, so the first miners can't grab dozens of free blocks. No coins reserved for the developer. DOWNLOADS - Website: https://duccio2001dm-design.github.io/tr"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] z0 | Post-Quantum Privacy | Native ZK | 3-Algorithm PoW | PoS Finality",
-      "url": "https://bitcointalk.org/index.php?topic=5601717.0",
-      "published": null,
-      "first_seen": "2026-12-04T08:16:59.184823+00:00",
-      "last_seen": "2026-12-10T19:15:06.074138+00:00",
-      "score": 26,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+2:miner",
-        "+2:mining",
-        "+2:privacy",
-        "+2:post-quantum",
-        "-5:points",
-        "+4:dated-launch",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "z0 Private cash. Protected by design. Website | Explorer | Pool | Discord | X z0 is an independent Layer 1 payment network written in Rust. Every payment is shielded by a zero-knowledge proof, every primitive in the spending path is chosen to resist a quantum adversary, and settlement becomes final through stake checkpoints on top of merge-mined Proof-of-Work. This post describes the design, the state of the implementation and the path ahead. We intend to release the first mainnet version next week. Why A payment network makes two promises. Only the owner can spend, and a settled payment stays settled. The first promise rests on the hardness of a signature scheme. The second rests on the cos"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN][TESTNET] SIWORLD (SIP) | Post-quantum private payments | Native STARK PoW",
-      "url": "https://bitcointalk.org/index.php?topic=5601633.0",
-      "published": null,
-      "first_seen": "2026-12-04T02:06:10.318914+00:00",
-      "last_seen": "2026-12-13T20:26:32.068753+00:00",
-      "score": 36,
-      "flags": [
-        "+9:no premine",
-        "+5:mainnet",
-        "+5:genesis",
-        "+1:testnet",
-        "+4:proof of work",
-        "+2:pow",
-        "+4:cpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+2:emission",
-        "+3:compute",
-        "+2:post-quantum",
-        "-5:points"
-      ],
-      "snippet": "SIWORLD SIVault seals your data and files in vaults only you can open, on a private ledger that was post-quantum from block one. Private by default. Post-quantum by design. Mined on everyday CPUs. Website | Whitepaper | Explorer | Mining | GitHub | X PUBLIC TESTNET GENESIS: DECEMBER 6, 2026 Testnet tokens may have no value; depending on how things progress, they might be directly convertible into SIWORLD mainnet tokens. This is a public test. Run it, mine it, break it, and report what you find. What is SIWORLD? SIVault seals your data and files in vaults only you can open, on a private ledger that was post-quantum from block one.: transparent ledgers expose everyone's financial history, and "
     }
   ],
   "announcement_backtraces": [],
@@ -1873,7 +1878,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-20T07:32:42.980782+00:00",
+      "checked": "2026-12-20T13:43:43.695645+00:00",
       "last_state_change": null
     },
     {
@@ -1881,7 +1886,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-20T07:32:34.970830+00:00",
+      "checked": "2026-12-20T13:43:35.685802+00:00",
       "last_state_change": null
     },
     {
@@ -1889,7 +1894,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-20T07:32:38.976058+00:00",
+      "checked": "2026-12-20T13:43:39.690774+00:00",
       "last_state_change": null
     }
   ]
