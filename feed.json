@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-21T00:12:51.644034+00:00",
+  "generated_at": "2026-12-21T05:31:46.430456+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -14,7 +14,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600215.0",
       "published": null,
       "first_seen": "2026-12-20T22:57:54.592040+00:00",
-      "last_seen": "2026-12-20T23:58:54.163858+00:00",
+      "last_seen": "2026-12-21T05:06:52.055033+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -41,7 +41,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603540.0",
       "published": null,
       "first_seen": "2026-12-20T19:21:03.960509+00:00",
-      "last_seen": "2026-12-20T23:58:51.627758+00:00",
+      "last_seen": "2026-12-21T05:06:48.344571+00:00",
       "score": 45,
       "flags": [
         "+9:no premine",
@@ -75,7 +75,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603494.0",
       "published": null,
       "first_seen": "2026-12-20T10:37:29.349657+00:00",
-      "last_seen": "2026-12-20T23:59:02.800289+00:00",
+      "last_seen": "2026-12-21T05:07:01.775662+00:00",
       "score": 35,
       "flags": [
         "+7:no presale",
@@ -179,7 +179,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600514.0",
       "published": null,
       "first_seen": "2026-12-19T02:11:32.067954+00:00",
-      "last_seen": "2026-12-20T23:58:50.611606+00:00",
+      "last_seen": "2026-12-21T05:06:46.112928+00:00",
       "score": 51,
       "flags": [
         "+9:no premine",
@@ -279,7 +279,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2026-12-20T23:58:46.729991+00:00",
+      "last_seen": "2026-12-21T05:06:42.403237+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -345,7 +345,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603227.0",
       "published": null,
       "first_seen": "2026-12-17T16:46:59.716994+00:00",
-      "last_seen": "2026-12-20T23:59:07.621185+00:00",
+      "last_seen": "2026-12-21T02:33:24.588036+00:00",
       "score": 15,
       "flags": [
         "+9:no premine",
@@ -393,7 +393,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603172.0",
       "published": null,
       "first_seen": "2026-12-17T04:28:56.346415+00:00",
-      "last_seen": "2026-12-20T23:58:52.984092+00:00",
+      "last_seen": "2026-12-21T05:06:59.503806+00:00",
       "score": 46,
       "flags": [
         "+9:no premine",
@@ -423,7 +423,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-20T23:58:29.052075+00:00",
+      "last_seen": "2026-12-21T05:06:26.295639+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -468,7 +468,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603159.0",
       "published": null,
       "first_seen": "2026-12-16T23:23:08.805296+00:00",
-      "last_seen": "2026-12-20T23:58:56.552058+00:00",
+      "last_seen": "2026-12-21T05:06:54.332019+00:00",
       "score": 52,
       "flags": [
         "+9:no premine",
@@ -746,7 +746,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602785.0",
       "published": null,
       "first_seen": "2026-12-13T17:22:26.227561+00:00",
-      "last_seen": "2026-12-20T23:59:11.444969+00:00",
+      "last_seen": "2026-12-21T05:07:09.505260+00:00",
       "score": 21,
       "flags": [
         "+5:mainnet",
@@ -765,7 +765,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600546.0",
       "published": null,
       "first_seen": "2026-12-13T05:02:39.310962+00:00",
-      "last_seen": "2026-12-20T23:59:06.401300+00:00",
+      "last_seen": "2026-12-21T05:07:05.435962+00:00",
       "score": 38,
       "flags": [
         "+9:no premine",
@@ -989,7 +989,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-20T23:58:42.868941+00:00",
+      "last_seen": "2026-12-21T05:06:38.490222+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1006,7 +1006,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-20T23:58:42.873409+00:00",
+      "last_seen": "2026-12-21T05:06:38.493631+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1023,7 +1023,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-20T23:58:42.876502+00:00",
+      "last_seen": "2026-12-21T05:06:38.496758+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1040,7 +1040,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-20T23:58:42.879667+00:00",
+      "last_seen": "2026-12-21T05:06:38.499937+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1163,7 +1163,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601717.0",
       "published": null,
       "first_seen": "2026-12-10T19:45:49.727998+00:00",
-      "last_seen": "2026-12-20T23:59:01.778681+00:00",
+      "last_seen": "2026-12-21T05:07:00.787916+00:00",
       "score": 24,
       "flags": [
         "+5:mainnet",
@@ -1249,7 +1249,7 @@
       "url": "https://github.com/lumenluz/blokun",
       "published": "2026-12-10T07:09:13Z",
       "first_seen": "2026-12-17T20:22:07.249265+00:00",
-      "last_seen": "2026-12-20T23:58:29.051366+00:00",
+      "last_seen": "2026-12-21T05:06:26.294822+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -1801,7 +1801,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601919.0",
       "published": null,
       "first_seen": "2026-12-06T08:23:21.890774+00:00",
-      "last_seen": "2026-12-20T23:59:05.183805+00:00",
+      "last_seen": "2026-12-21T05:07:04.232020+00:00",
       "score": 17,
       "flags": [
         "+9:no premine",
@@ -1833,7 +1833,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601888.0",
       "published": null,
       "first_seen": "2026-12-06T00:11:58.471850+00:00",
-      "last_seen": "2026-12-20T23:58:58.965569+00:00",
+      "last_seen": "2026-12-21T05:06:56.926010+00:00",
       "score": 37,
       "flags": [
         "+9:no premine",
@@ -1861,8 +1861,8 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-05T03:13:12.182919+00:00",
-      "last_seen": "2026-12-20T23:59:00.391235+00:00",
-      "score": 23,
+      "last_seen": "2026-12-21T05:06:58.311336+00:00",
+      "score": 24,
       "flags": [
         "+9:no premine",
         "+7:fair launch",
@@ -1876,16 +1876,16 @@
         "+2:miner",
         "+3:block reward",
         "+3:compute",
-        "+2:storage",
         "+2:post-quantum",
         "+1:p2p",
         "-8:presale",
         "-7:ico",
         "-8:dev fee",
         "-8:developer fee",
-        "-8:premine"
+        "-8:premine",
+        "+3:runnable-artifact"
       ],
-      "snippet": "Q512 Build History and Guides: our main updates page When the NSA says it's time, it's time. Q512. On 2 December 2026 the U.S. National Security Agency advised national security system owners, operators and vendors to accelerate the transition to post-quantum cryptography immediately: NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems . That headline is committed in the Q512 genesis block. Code home: gitlab.com/q512-group (Q512 node, QuantumX, QBot), mirrored on Bitbucket . What Q512 is Q512 is a new, CPU-mineable cryptocurrency from Q512 Developers. This is a fair launch: no premine, no ICO, no presale, no developer fee, no developer reward, n"
+      "snippet": "Home: q512.dev | On X: @Q512coin | Repo & Mirrors: q512.dev/repo/ | Releases: q512.dev/releases/ | Build History: q512.dev/history/ | Delivered: q512.dev/delivered.html | Stats: q512.dev/stats/ When the NSA says it's time, it's time. Q512. On 2 December 2026 the U.S. National Security Agency advised national security system owners, operators and vendors to accelerate the transition to post-quantum cryptography immediately: NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems . That headline is committed in the Q512 genesis block. Code home: q512.dev/repo/ , our own self-hosted Git mirrors on q512.dev ( q512.git , qbot.git , quantumx.git , qzip.gi"
     }
   ],
   "announcement_backtraces": [],
@@ -1896,7 +1896,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-20T23:59:24.877084+00:00",
+      "checked": "2026-12-21T05:07:22.835976+00:00",
       "last_state_change": null
     },
     {
@@ -1904,7 +1904,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-20T23:59:16.866694+00:00",
+      "checked": "2026-12-21T05:07:14.828054+00:00",
       "last_state_change": null
     },
     {
@@ -1912,7 +1912,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-20T23:59:20.871817+00:00",
+      "checked": "2026-12-21T05:07:18.831218+00:00",
       "last_state_change": null
     }
   ]
