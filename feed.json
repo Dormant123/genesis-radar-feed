@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-21T05:31:46.430456+00:00",
+  "generated_at": "2026-12-21T13:26:04.404995+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,119 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN][PoW] SHEAR (SHE) | SHE is private | CPU-mined ShearHash | MAINNET LIVE!",
+      "url": "https://bitcointalk.org/index.php?topic=5592284.0",
+      "published": null,
+      "first_seen": "2026-12-21T12:16:55.101471+00:00",
+      "last_seen": "2026-12-21T13:19:15.724317+00:00",
+      "score": 42,
+      "flags": [
+        "+9:zero premine",
+        "+6:no ico",
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:launch",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+4:cpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+2:privacy",
+        "+2:post-quantum",
+        "+1:p2p",
+        "-7:ico"
+      ],
+      "snippet": "SHEAR (SHE)  SHE is private MAINNET IS LIVE  launched 21 December 2026 at 12:00 UTC. CPU-mined proof-of-work. Amounts, coins, receivers, claims, and votes stay off the public record. What Shear is A proof-of-work chain written from scratch for people who want their money to stay quiet about what they do with it. Mine it on the CPU you already own. Zero premine (0 SHE at mainnet genesis) , no founder reward, no ICO, no airdrop, and the developers don't sell SHE. Every coin is either mined or created by the Reserve's fixed protocol rules. Post-Quantum Privacy by Default  Live from Block One Shear runs on a hash-only, post-quantum stack under Shear's Quantum-Immune Ledger Locks , removing el"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] PowMachina (POWM) | CPU + GPU PoW | No premine | Mainnet live",
+      "url": "https://bitcointalk.org/index.php?topic=5603589.0",
+      "published": null,
+      "first_seen": "2026-12-21T09:13:42.175580+00:00",
+      "last_seen": "2026-12-21T13:19:18.092278+00:00",
+      "score": 14,
+      "flags": [
+        "+9:no premine",
+        "+7:no presale",
+        "+6:no ico",
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:launch",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+2:emission",
+        "+1:p2p",
+        "+5:pre-ann",
+        "-8:presale",
+        "-7:ico",
+        "-10:founder allocation",
+        "-8:dev fee",
+        "-8:premine"
+      ],
+      "snippet": "CPU + GPU proof-of-work. Two algorithms, each with its own difficulty. Mainnet has been live since December 21, 2026, 09:00 UTC. Block 1: explorer . Genesis bfcc83e3c12946b4869f0ec3ce6f5c18a7ec80fca7d3acfa1704982929d486c3 Website | Source (GitHub) | Downloads | Explorer | Docs | Whitepaper | Discord | X Pre-announcement thread: topic 5601919 PowMachina is a new proof-of-work chain, written from scratch in Go  not a fork. CPU miners and GPU miners each get about half of the blocks, because the split is in consensus: two algorithms, two difficulties, and after two blocks of one the next has to come from the other. Mining pays out through the Sharepool , a pool built into the chain: every shar"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[PRE-ANN] Dual-PQ unbonded proof of stake | Spek",
+      "url": "https://bitcointalk.org/index.php?topic=5600208.0",
+      "published": null,
+      "first_seen": "2026-12-21T07:10:10.032266+00:00",
+      "last_seen": "2026-12-21T13:19:19.250904+00:00",
+      "score": 26,
+      "flags": [
+        "+7:no presale",
+        "+6:no ico",
+        "+6:no token sale",
+        "+5:genesis",
+        "+2:launch",
+        "+1:testnet",
+        "+2:open source",
+        "+2:miner",
+        "+3:block reward",
+        "+2:post-quantum",
+        "+5:pre-ann",
+        "-8:presale",
+        "-7:ico"
+      ],
+      "snippet": "This post was drafted by me and edited by Claude. The whole project was built with Claude Code. Spek is a new blockchain, written from scratch in Rust, built entirely with Claude Code over the last 18 months. The code was built and reviewed only by Claude. There has been no independent human security audit. Anthropic is not a partner and doesn't endorse it. Unbonded stake After the 45-day launch phase, a key is eligible while its stake address holds one output worth at least 80% of the block reward, at least about a day old. A block reward is 50 coins. Nothing is locked and nothing is slashed. The output stays an ordinary coin; spending it ends eligibility. No validator set, no registration,"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[PRE-ANN] VEZRAQUN (QZV) | Dual Post-Quantum | QCA | GPU PoW | Fair Launch",
+      "url": "https://bitcointalk.org/index.php?topic=5603575.0",
+      "published": null,
+      "first_seen": "2026-12-21T05:37:20.883231+00:00",
+      "last_seen": "2026-12-21T13:19:20.317036+00:00",
+      "score": 29,
+      "flags": [
+        "+7:fair launch",
+        "+5:mainnet",
+        "+2:launch",
+        "+1:testnet",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+2:post-quantum",
+        "+1:decentralized",
+        "+5:pre-ann",
+        "-8:premine",
+        "+4:dated-launch"
+      ],
+      "snippet": "VEZRAQUN (QZV) Engineering the next generation of post-quantum cryptocurrency security. VEZRAQUN (QZV) is an independent, GPU-oriented Proof-of-Work blockchain currently undergoing development, testnet testing and security validation. Our mission is to develop a decentralized cryptocurrency designed to address both contemporary cybersecurity threats and emerging quantum-computing risks through a multilayered cryptographic architecture. What makes VEZRAQUN different? Unlike designs that depend on a single digital signature algorithm, VEZRAQUN is being developed around two distinct post-quantum cryptographic algorithms: - ML-DSA-87  lattice-based digital signatures. - SLH-DSA-SHA2-256s  stat"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN] Quinvium (QU) | GPU PoW (Ethash) | EVM | No premine | P2P DEX | Mainnet",
       "url": "https://bitcointalk.org/index.php?topic=5600215.0",
       "published": null,
       "first_seen": "2026-12-20T22:57:54.592040+00:00",
-      "last_seen": "2026-12-21T05:06:52.055033+00:00",
+      "last_seen": "2026-12-21T13:19:25.491604+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -41,7 +149,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603540.0",
       "published": null,
       "first_seen": "2026-12-20T19:21:03.960509+00:00",
-      "last_seen": "2026-12-21T05:06:48.344571+00:00",
+      "last_seen": "2026-12-21T13:19:14.365621+00:00",
       "score": 45,
       "flags": [
         "+9:no premine",
@@ -75,7 +183,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603494.0",
       "published": null,
       "first_seen": "2026-12-20T10:37:29.349657+00:00",
-      "last_seen": "2026-12-21T05:07:01.775662+00:00",
+      "last_seen": "2026-12-21T13:19:13.190019+00:00",
       "score": 35,
       "flags": [
         "+7:no presale",
@@ -179,7 +287,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600514.0",
       "published": null,
       "first_seen": "2026-12-19T02:11:32.067954+00:00",
-      "last_seen": "2026-12-21T05:06:46.112928+00:00",
+      "last_seen": "2026-12-21T13:19:24.251336+00:00",
       "score": 51,
       "flags": [
         "+9:no premine",
@@ -279,7 +387,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2026-12-21T05:06:42.403237+00:00",
+      "last_seen": "2026-12-21T13:19:09.571836+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -393,7 +501,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603172.0",
       "published": null,
       "first_seen": "2026-12-17T04:28:56.346415+00:00",
-      "last_seen": "2026-12-21T05:06:59.503806+00:00",
+      "last_seen": "2026-12-21T13:19:32.012231+00:00",
       "score": 46,
       "flags": [
         "+9:no premine",
@@ -423,7 +531,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-21T05:06:26.295639+00:00",
+      "last_seen": "2026-12-21T13:18:51.959432+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -468,7 +576,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603159.0",
       "published": null,
       "first_seen": "2026-12-16T23:23:08.805296+00:00",
-      "last_seen": "2026-12-21T05:06:54.332019+00:00",
+      "last_seen": "2026-12-21T11:46:59.956985+00:00",
       "score": 52,
       "flags": [
         "+9:no premine",
@@ -746,7 +854,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602785.0",
       "published": null,
       "first_seen": "2026-12-13T17:22:26.227561+00:00",
-      "last_seen": "2026-12-21T05:07:09.505260+00:00",
+      "last_seen": "2026-12-21T13:19:35.858331+00:00",
       "score": 21,
       "flags": [
         "+5:mainnet",
@@ -765,7 +873,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600546.0",
       "published": null,
       "first_seen": "2026-12-13T05:02:39.310962+00:00",
-      "last_seen": "2026-12-21T05:07:05.435962+00:00",
+      "last_seen": "2026-12-21T10:46:00.742677+00:00",
       "score": 38,
       "flags": [
         "+9:no premine",
@@ -989,7 +1097,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-21T05:06:38.490222+00:00",
+      "last_seen": "2026-12-21T13:19:05.608000+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1006,7 +1114,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-21T05:06:38.493631+00:00",
+      "last_seen": "2026-12-21T13:19:05.611805+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1023,7 +1131,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-21T05:06:38.496758+00:00",
+      "last_seen": "2026-12-21T13:19:05.615611+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1040,7 +1148,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-21T05:06:38.499937+00:00",
+      "last_seen": "2026-12-21T13:19:05.619193+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1163,7 +1271,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601717.0",
       "published": null,
       "first_seen": "2026-12-10T19:45:49.727998+00:00",
-      "last_seen": "2026-12-21T05:07:00.787916+00:00",
+      "last_seen": "2026-12-21T12:17:12.840922+00:00",
       "score": 24,
       "flags": [
         "+5:mainnet",
@@ -1249,7 +1357,7 @@
       "url": "https://github.com/lumenluz/blokun",
       "published": "2026-12-10T07:09:13Z",
       "first_seen": "2026-12-17T20:22:07.249265+00:00",
-      "last_seen": "2026-12-21T05:06:26.294822+00:00",
+      "last_seen": "2026-12-21T13:18:51.960164+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -1773,119 +1881,6 @@
         "+3:runnable-artifact"
       ],
       "snippet": "Riecoin Reborn  community maintenance of Riecoin Core and rieMiner Riecoin Core 2612 (Bitcoin Core 32.1 base) and rieMiner 2612  test builds available Hello everyone, I would like to help bring the Riecoin project back to life. I tried to reach Pttn, the developer who maintained Riecoin Core and rieMiner over the last years, but could not get in contact through any channel. Because the software should not fall behind, I started publishing updates from a new GitHub repository. If Pttn returns, all of this work is open and can be merged back. Nothing changes for the network. There is no fork and no rule change. The chain, the addresses (ric1 ), wallets, pools and exchanges keep working exact"
-    },
-    {
-      "source": "github-search",
-      "title": "cannergtfo-commits/blazar-bot-chain",
-      "url": "https://github.com/cannergtfo-commits/blazar-bot-chain",
-      "published": "2026-12-06T10:11:24Z",
-      "first_seen": "2026-12-14T02:37:03.816577+00:00",
-      "last_seen": "2026-12-20T23:58:34.330535+00:00",
-      "score": 32,
-      "flags": [
-        "+7:fair launch",
-        "+5:mainnet",
-        "+2:launch",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+4:cpu mining",
-        "+4:gpu mining",
-        "+2:mining",
-        "+2:post-quantum"
-      ],
-      "snippet": "Post-quantum proof-of-work chain for AI agents and games. Mainnet beta is live: fair launch, ML-DSA signatures, ProgPoW CPU/GPU mining, WASM contracts. Set up CPU mining in about a minute. created 2026-12-06T10:11:24Z updated 2026-12-20T05:28:44Z language Rust topics ai-agents blockchain cpu-mining crypto-mining fair-launch gpu-mining layer-1 llms-txt mcp ml-dsa post-quantum post-quantum-cryptography progpow proof-of-work rust smart-contracts wasm"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[PRE-ANN] PowMachina (POWM) | CPU + GPU PoW | No premine | Mainnet Dec 21, 2026",
-      "url": "https://bitcointalk.org/index.php?topic=5601919.0",
-      "published": null,
-      "first_seen": "2026-12-06T08:23:21.890774+00:00",
-      "last_seen": "2026-12-21T05:07:04.232020+00:00",
-      "score": 17,
-      "flags": [
-        "+9:no premine",
-        "+7:no presale",
-        "+6:no ico",
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:launch",
-        "+1:testnet",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+2:emission",
-        "+5:pre-ann",
-        "-8:presale",
-        "-7:ico",
-        "-10:founder allocation",
-        "-8:dev fee",
-        "-8:premine",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "CPU + GPU proof-of-work. Two algorithms, each with its own difficulty. Mainnet genesis: December 21, 2026, 09:00 UTC. The testnet is open now. Website | Source (GitHub) | Downloads | Explorer (testnet) | Docs | Discord | X Code: Premine 0 no ICO, no presale, no founder allocation Dev fee 5 % of the block subsidy, blocks 1  2,099,999 (~2 years) then 0 %  the end is written into consensus from genesis Dev fee total 1,045,001 POWM (~1.2 % of the ~84 M halving supply) Transaction fees never touched  they belong to the miner in full Dev fee address one key, generated offline, published in this thread before genesis; changing it takes a hard fork While it runs, the dev fee is the first output o"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[PRE-ANN] BTCQ  post-quantum Bitcoin Core fork | Testnet live | No premine.",
-      "url": "https://bitcointalk.org/index.php?topic=5601888.0",
-      "published": null,
-      "first_seen": "2026-12-06T00:11:58.471850+00:00",
-      "last_seen": "2026-12-21T05:06:56.926010+00:00",
-      "score": 37,
-      "flags": [
-        "+9:no premine",
-        "+6:no ico",
-        "+5:mainnet",
-        "+5:genesis",
-        "+5:block 0",
-        "+1:testnet",
-        "+4:proof of work",
-        "+2:pow",
-        "+2:miner",
-        "+2:mining",
-        "+3:compute",
-        "+2:post-quantum",
-        "+1:p2p",
-        "+5:pre-ann",
-        "-7:ico",
-        "-8:dev fee"
-      ],
-      "snippet": "BTCQ  Bitcoin Quantum Proof Bitcoin's rules. Post-quantum signatures from block 0. Built together. Website | Download | Source code | Testnet | Explorer | Faucet | Pool | Discord | X: @btcqproof Hi everyone, We've been working on something we think matters, and today we want to open it up: BTCQ, a copy of Bitcoin that is safe against quantum computers from the very first block. The public testnet is live, the wallet works, and you can mine it in one click. Now we need you. Why we built it Bitcoin's signatures (ECDSA and Schnorr) can be broken by a large enough quantum computer. Nobody knows when that day comes, but when it does, any coin that only needs a signature from a public key visible"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] Q512 | NINJA LAUNCH | Post-quantum CPU coin | Encrypted cargo | No premine",
-      "url": "https://bitcointalk.org/index.php?topic=5601806.0",
-      "published": null,
-      "first_seen": "2026-12-05T03:13:12.182919+00:00",
-      "last_seen": "2026-12-21T05:06:58.311336+00:00",
-      "score": 24,
-      "flags": [
-        "+9:no premine",
-        "+7:fair launch",
-        "+7:no presale",
-        "+6:no ico",
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:launch",
-        "+4:proof of work",
-        "+4:proof-of-work",
-        "+2:miner",
-        "+3:block reward",
-        "+3:compute",
-        "+2:post-quantum",
-        "+1:p2p",
-        "-8:presale",
-        "-7:ico",
-        "-8:dev fee",
-        "-8:developer fee",
-        "-8:premine",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "Home: q512.dev | On X: @Q512coin | Repo & Mirrors: q512.dev/repo/ | Releases: q512.dev/releases/ | Build History: q512.dev/history/ | Delivered: q512.dev/delivered.html | Stats: q512.dev/stats/ When the NSA says it's time, it's time. Q512. On 2 December 2026 the U.S. National Security Agency advised national security system owners, operators and vendors to accelerate the transition to post-quantum cryptography immediately: NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems . That headline is committed in the Q512 genesis block. Code home: q512.dev/repo/ , our own self-hosted Git mirrors on q512.dev ( q512.git , qbot.git , quantumx.git , qzip.gi"
     }
   ],
   "announcement_backtraces": [],
@@ -1896,7 +1891,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-21T05:07:22.835976+00:00",
+      "checked": "2026-12-21T13:19:50.070046+00:00",
       "last_state_change": null
     },
     {
@@ -1904,7 +1899,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-21T05:07:14.828054+00:00",
+      "checked": "2026-12-21T13:19:42.059789+00:00",
       "last_state_change": null
     },
     {
@@ -1912,7 +1907,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-21T05:07:18.831218+00:00",
+      "checked": "2026-12-21T13:19:46.065332+00:00",
       "last_state_change": null
     }
   ]
