@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-21T13:26:04.404995+00:00",
+  "generated_at": "2026-12-21T21:45:42.746664+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,36 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] Lattice (LATT) | int8 GEMM GPU PoW, Pearl fork | No premine | Launch Jan 2",
+      "url": "https://bitcointalk.org/index.php?topic=5603629.0",
+      "published": null,
+      "first_seen": "2026-12-21T14:50:35.719082+00:00",
+      "last_seen": "2026-12-21T21:33:02.392393+00:00",
+      "score": 41,
+      "flags": [
+        "+9:no premine",
+        "+7:fair launch",
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:launch",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+2:emission",
+        "+7:proof of useful work",
+        "+5:useful work",
+        "+3:no exchange",
+        "-10:founder allocation"
+      ],
+      "snippet": "Lattice (LATT) Proof of useful work: mining is integer matrix multiplication, checked with a zero-knowledge proof. Fair launch: Saturday 2 January 2027, 18:00 UTC What it is Lattice is a fork of Pearl. The consensus and the int8 NoisyGEMM work function are Pearl's (credited, ISC licensed). What Lattice changes is the money and who can mine. Why now Pearl's proposed FP8 fork (PIP-3) limits Pearl mining to NVIDIA Hopper and Blackwell. RTX 20/30/40 cards, AMD and Intel would be left out. Lattice keeps the int8 work function, so your card does the same kind of work it does on Pearl today. Two salt constants differ, so the chains cannot share work. Coin Block time 40 s, reward starts at 2 LATT (4"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN][PoW] SHEAR (SHE) | SHE is private | CPU-mined ShearHash | MAINNET LIVE!",
       "url": "https://bitcointalk.org/index.php?topic=5592284.0",
       "published": null,
       "first_seen": "2026-12-21T12:16:55.101471+00:00",
-      "last_seen": "2026-12-21T13:19:15.724317+00:00",
+      "last_seen": "2026-12-21T21:33:04.854864+00:00",
       "score": 42,
       "flags": [
         "+9:zero premine",
@@ -41,7 +66,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603589.0",
       "published": null,
       "first_seen": "2026-12-21T09:13:42.175580+00:00",
-      "last_seen": "2026-12-21T13:19:18.092278+00:00",
+      "last_seen": "2026-12-21T21:32:57.889527+00:00",
       "score": 14,
       "flags": [
         "+9:no premine",
@@ -72,7 +97,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600208.0",
       "published": null,
       "first_seen": "2026-12-21T07:10:10.032266+00:00",
-      "last_seen": "2026-12-21T13:19:19.250904+00:00",
+      "last_seen": "2026-12-21T21:33:07.166832+00:00",
       "score": 26,
       "flags": [
         "+7:no presale",
@@ -97,7 +122,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603575.0",
       "published": null,
       "first_seen": "2026-12-21T05:37:20.883231+00:00",
-      "last_seen": "2026-12-21T13:19:20.317036+00:00",
+      "last_seen": "2026-12-21T21:33:08.195058+00:00",
       "score": 29,
       "flags": [
         "+7:fair launch",
@@ -122,7 +147,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600215.0",
       "published": null,
       "first_seen": "2026-12-20T22:57:54.592040+00:00",
-      "last_seen": "2026-12-21T13:19:25.491604+00:00",
+      "last_seen": "2026-12-21T21:02:00.583574+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -149,7 +174,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603540.0",
       "published": null,
       "first_seen": "2026-12-20T19:21:03.960509+00:00",
-      "last_seen": "2026-12-21T13:19:14.365621+00:00",
+      "last_seen": "2026-12-21T21:32:58.996483+00:00",
       "score": 45,
       "flags": [
         "+9:no premine",
@@ -183,7 +208,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603494.0",
       "published": null,
       "first_seen": "2026-12-20T10:37:29.349657+00:00",
-      "last_seen": "2026-12-21T13:19:13.190019+00:00",
+      "last_seen": "2026-12-21T21:32:55.460014+00:00",
       "score": 35,
       "flags": [
         "+7:no presale",
@@ -287,7 +312,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600514.0",
       "published": null,
       "first_seen": "2026-12-19T02:11:32.067954+00:00",
-      "last_seen": "2026-12-21T13:19:24.251336+00:00",
+      "last_seen": "2026-12-21T21:33:12.093147+00:00",
       "score": 51,
       "flags": [
         "+9:no premine",
@@ -387,7 +412,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2026-12-21T13:19:09.571836+00:00",
+      "last_seen": "2026-12-21T21:32:46.925321+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -501,7 +526,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603172.0",
       "published": null,
       "first_seen": "2026-12-17T04:28:56.346415+00:00",
-      "last_seen": "2026-12-21T13:19:32.012231+00:00",
+      "last_seen": "2026-12-21T13:50:09.837349+00:00",
       "score": 46,
       "flags": [
         "+9:no premine",
@@ -531,7 +556,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-21T13:18:51.959432+00:00",
+      "last_seen": "2026-12-21T21:32:28.883814+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -541,7 +566,7 @@
         "+2:pow",
         "+2:mining"
       ],
-      "snippet": "Veinium (VNM): merged-mined, multi-algorithm proof-of-work cryptocurrency in pure Go. Fair launch 2 Jan 2027 17:00 UTC, no premine. created 2026-12-17T00:13:40Z updated 2026-12-17T23:01:56Z language Go topics asic-mining auxpow blockchain crypto-mining crypto-wallet cryptocurrency fair-launch full-node golang gpu-mining groestl kawpow merged-mining mining multi-algorithm proof-of-work scrypt sha256 veinium x11"
+      "snippet": "Veinium (VNM): merged-mined, multi-algorithm proof-of-work cryptocurrency in pure Go. Fair launch 2 Jan 2027 17:00 UTC, no premine. created 2026-12-17T00:13:40Z updated 2026-12-21T14:19:31Z language Go topics asic-mining auxpow blockchain crypto-mining crypto-wallet cryptocurrency fair-launch full-node golang gpu-mining groestl kawpow merged-mining mining multi-algorithm proof-of-work scrypt sha256 veinium x11"
     },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
@@ -576,7 +601,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603159.0",
       "published": null,
       "first_seen": "2026-12-16T23:23:08.805296+00:00",
-      "last_seen": "2026-12-21T11:46:59.956985+00:00",
+      "last_seen": "2026-12-21T21:33:01.353566+00:00",
       "score": 52,
       "flags": [
         "+9:no premine",
@@ -854,7 +879,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602785.0",
       "published": null,
       "first_seen": "2026-12-13T17:22:26.227561+00:00",
-      "last_seen": "2026-12-21T13:19:35.858331+00:00",
+      "last_seen": "2026-12-21T21:33:15.813134+00:00",
       "score": 21,
       "flags": [
         "+5:mainnet",
@@ -943,14 +968,15 @@
       "url": "https://bitcointalk.org/index.php?topic=5602679.0",
       "published": null,
       "first_seen": "2026-12-12T16:47:25.516116+00:00",
-      "last_seen": "2026-12-18T16:27:37.112793+00:00",
-      "score": 27,
+      "last_seen": "2026-12-21T21:33:00.224710+00:00",
+      "score": 29,
       "flags": [
         "+9:no premine",
         "+7:no presale",
         "+5:mainnet",
         "+5:genesis",
         "+2:launch",
+        "+2:open source",
         "+4:proof-of-work",
         "+2:pow",
         "+4:gpu mining",
@@ -964,7 +990,7 @@
         "-8:premine",
         "+3:runnable-artifact"
       ],
-      "snippet": "Nember (NEMB) GPU proof-of-work for the cards people almost threw away Website | Explorer | GitHub | Downloads | Discord | Telegram | X Hi all Nember is a small GPU proof-of-work project I have been working on as a hobby. The idea came from something I noticed after Ethereum moved to proof-of-stake in 2022. A lot of older graphics cards, especially 4-8 GB models, became much less useful for mining. I also looked at other GPU coins. Some needed more VRAM, others had a premine. I wanted to try something different. So I started working on Nember, using Ravencoin Core as the base and building a separate network with its own mining algorithm variant. The main idea is to give older graphics cards "
+      "snippet": "Nember (NEMB) GPU proof-of-work for the cards people almost threw away Website | Explorer | Web wallet | GitHub | Downloads | Discord | Telegram | X | Network status Hi all Nember is a small GPU proof-of-work project I have been working on as a hobby. The idea came from something I noticed after Ethereum moved to proof-of-stake in 2022. A lot of older graphics cards, especially 4-8 GB models, became much less useful for mining. I also looked at other GPU coins. Some needed more VRAM, others had a premine. I wanted to try something different. So I started working on Nember, using Ravencoin Core as the base and building a separate network with its own mining algorithm variant. The main idea is"
     },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
@@ -1097,7 +1123,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-21T13:19:05.608000+00:00",
+      "last_seen": "2026-12-21T21:32:42.965093+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1114,7 +1140,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-21T13:19:05.611805+00:00",
+      "last_seen": "2026-12-21T21:32:42.968763+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1131,7 +1157,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-21T13:19:05.615611+00:00",
+      "last_seen": "2026-12-21T21:32:42.972125+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1148,7 +1174,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-21T13:19:05.619193+00:00",
+      "last_seen": "2026-12-21T21:32:42.974539+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1357,7 +1383,7 @@
       "url": "https://github.com/lumenluz/blokun",
       "published": "2026-12-10T07:09:13Z",
       "first_seen": "2026-12-17T20:22:07.249265+00:00",
-      "last_seen": "2026-12-21T13:18:51.960164+00:00",
+      "last_seen": "2026-12-21T21:32:28.882439+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -1459,7 +1485,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602281.0",
       "published": null,
       "first_seen": "2026-12-09T17:33:45.484804+00:00",
-      "last_seen": "2026-12-13T14:18:04.034423+00:00",
+      "last_seen": "2026-12-21T21:33:03.602830+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -1860,27 +1886,6 @@
         "+3:runnable-artifact"
       ],
       "snippet": "Korsis ( KRSS ) is an independent, open-source post-quantum Proof-of-Work Layer-1 blockchain written in Rust. This post opens the 7-day public review and preparation window ahead of mainnet genesis. Fair-Launch Parameters Supply: 21,000,000 KRSS hard cap Premine / Dev Tax / ICO: 0% Genesis Anchor: Bitcoin Block #979,988 (+1,008 BTC blocks from #978,980, estimated ~December 13, 2026) Software Release: v1.0.1 (commit 1dab75d8e7dbd12b7d54af4eedbf2b3b2782b0c4 ) No genesis block exists yet. The mainnet genesis hash cannot be computed until Bitcoin Block #979,988 is mined, preventing any secret pre-mining before launch. Technical Overview Post-Quantum Primitives: NIST FIPS 203 (ML-KEM-768), FIPS 2"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN][RIC] Riecoin Reborn - Riecoin Core 2612 & rieMiner 2612 (CPU mining)",
-      "url": "https://bitcointalk.org/index.php?topic=5601984.0",
-      "published": null,
-      "first_seen": "2026-12-06T19:43:27.623387+00:00",
-      "last_seen": "2026-12-07T10:03:18.663813+00:00",
-      "score": 24,
-      "flags": [
-        "+5:mainnet",
-        "+1:testnet",
-        "+4:proof of work",
-        "+4:cpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+2:post-quantum",
-        "+1:p2p",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "Riecoin Reborn  community maintenance of Riecoin Core and rieMiner Riecoin Core 2612 (Bitcoin Core 32.1 base) and rieMiner 2612  test builds available Hello everyone, I would like to help bring the Riecoin project back to life. I tried to reach Pttn, the developer who maintained Riecoin Core and rieMiner over the last years, but could not get in contact through any channel. Because the software should not fall behind, I started publishing updates from a new GitHub repository. If Pttn returns, all of this work is open and can be merged back. Nothing changes for the network. There is no fork and no rule change. The chain, the addresses (ric1 ), wallets, pools and exchanges keep working exact"
     }
   ],
   "announcement_backtraces": [],
@@ -1891,7 +1896,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-21T13:19:50.070046+00:00",
+      "checked": "2026-12-21T21:33:29.157059+00:00",
       "last_state_change": null
     },
     {
@@ -1899,7 +1904,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-21T13:19:42.059789+00:00",
+      "checked": "2026-12-21T21:33:21.146934+00:00",
       "last_state_change": null
     },
     {
@@ -1907,7 +1912,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-21T13:19:46.065332+00:00",
+      "checked": "2026-12-21T21:33:25.152392+00:00",
       "last_state_change": null
     }
   ]
