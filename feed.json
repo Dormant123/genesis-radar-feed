@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-22T17:08:44.606255+00:00",
+  "generated_at": "2026-12-22T21:54:16.143752+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,34 @@
   "public_findings": [
     {
       "source": "bitcointalk:Mining (Altcoins)",
+      "title": "[ANN] Numen Web Miner | Browser-Based CPU & GPU Mining | Proof of Scan |",
+      "url": "https://bitcointalk.org/index.php?topic=5603775.0",
+      "published": null,
+      "first_seen": "2026-12-22T20:37:57.992239+00:00",
+      "last_seen": "2026-12-22T21:40:03.302754+00:00",
+      "score": 28,
+      "flags": [
+        "+2:launch",
+        "+2:open source",
+        "+2:pow",
+        "+4:cpu mining",
+        "+4:gpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+3:compute",
+        "+3:optimization",
+        "+1:decentralized",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "# Numen Web Miner  Bringing Decentralized Mining to Your Browser **What if mining a Layer 1 blockchain was as simple as opening a website?** Today, participating in cryptocurrency mining often requires downloading specialized software, installing drivers, configuring mining engines and dealing with operating system compatibility. We believe mining should be more accessible. Introducing **Numen Web Miner**, an open-source, browser-based mining application developed for Numen Network and its Proof of Scan (PoScan) consensus mechanism. ## Mining Without Installation Numen Web Miner is designed to allow users to participate in mining directly through their web browsers without installing dedica"
+    },
+    {
+      "source": "bitcointalk:Mining (Altcoins)",
       "title": "[ANN] NORDPOOL | 100% Non-Custodial CPU Mining Pool | SOLO & PPLNS",
       "url": "https://bitcointalk.org/index.php?topic=5603756.0",
       "published": null,
       "first_seen": "2026-12-22T15:59:04.371948+00:00",
-      "last_seen": "2026-12-22T17:01:09.708361+00:00",
+      "last_seen": "2026-12-22T21:40:04.386137+00:00",
       "score": 20,
       "flags": [
         "+2:launch",
@@ -34,7 +57,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603692.0",
       "published": null,
       "first_seen": "2026-12-22T12:23:53.229028+00:00",
-      "last_seen": "2026-12-22T17:01:01.001560+00:00",
+      "last_seen": "2026-12-22T21:40:00.597370+00:00",
       "score": 35,
       "flags": [
         "+5:mainnet",
@@ -57,7 +80,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603687.0",
       "published": null,
       "first_seen": "2026-12-22T02:40:58.892796+00:00",
-      "last_seen": "2026-12-22T17:01:07.037201+00:00",
+      "last_seen": "2026-12-22T21:09:05.354051+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -135,8 +158,8 @@
       "url": "https://bitcointalk.org/index.php?topic=5603589.0",
       "published": null,
       "first_seen": "2026-12-21T09:13:42.175580+00:00",
-      "last_seen": "2026-12-22T17:00:48.887214+00:00",
-      "score": 14,
+      "last_seen": "2026-12-22T21:39:49.405928+00:00",
+      "score": 13,
       "flags": [
         "+9:no premine",
         "+7:no presale",
@@ -150,7 +173,6 @@
         "+2:mining",
         "+3:block reward",
         "+2:emission",
-        "+1:p2p",
         "+5:pre-ann",
         "-8:presale",
         "-7:ico",
@@ -191,7 +213,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603575.0",
       "published": null,
       "first_seen": "2026-12-21T05:37:20.883231+00:00",
-      "last_seen": "2026-12-21T23:36:08.987566+00:00",
+      "last_seen": "2026-12-22T21:39:51.783382+00:00",
       "score": 29,
       "flags": [
         "+7:fair launch",
@@ -243,7 +265,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603540.0",
       "published": null,
       "first_seen": "2026-12-20T19:21:03.960509+00:00",
-      "last_seen": "2026-12-22T17:00:51.367732+00:00",
+      "last_seen": "2026-12-22T21:39:59.514144+00:00",
       "score": 45,
       "flags": [
         "+9:no premine",
@@ -277,7 +299,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603494.0",
       "published": null,
       "first_seen": "2026-12-20T10:37:29.349657+00:00",
-      "last_seen": "2026-12-22T17:00:55.790392+00:00",
+      "last_seen": "2026-12-22T21:39:54.187106+00:00",
       "score": 35,
       "flags": [
         "+7:no presale",
@@ -381,7 +403,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600514.0",
       "published": null,
       "first_seen": "2026-12-19T02:11:32.067954+00:00",
-      "last_seen": "2026-12-22T17:00:45.056703+00:00",
+      "last_seen": "2026-12-22T21:39:45.558365+00:00",
       "score": 51,
       "flags": [
         "+9:no premine",
@@ -458,7 +480,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602516.0",
       "published": null,
       "first_seen": "2026-12-18T13:21:49.857382+00:00",
-      "last_seen": "2026-12-20T21:24:42.173665+00:00",
+      "last_seen": "2026-12-22T21:39:53.030648+00:00",
       "score": 31,
       "flags": [
         "+9:no premine",
@@ -481,7 +503,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2026-12-22T17:00:41.247103+00:00",
+      "last_seen": "2026-12-22T21:39:36.662953+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -547,7 +569,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603227.0",
       "published": null,
       "first_seen": "2026-12-17T16:46:59.716994+00:00",
-      "last_seen": "2026-12-22T17:00:59.891766+00:00",
+      "last_seen": "2026-12-22T21:39:58.345817+00:00",
       "score": 15,
       "flags": [
         "+9:no premine",
@@ -624,7 +646,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-22T16:29:32.296893+00:00",
+      "last_seen": "2026-12-22T21:39:18.138927+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -634,7 +656,7 @@
         "+2:pow",
         "+2:mining"
       ],
-      "snippet": "Veinium (VNM): merged-mined, multi-algorithm proof-of-work cryptocurrency in pure Go. Fair launch 2 Jan 2027 17:00 UTC, no premine. created 2026-12-17T00:13:40Z updated 2026-12-21T14:19:31Z language Go topics asic-mining auxpow blockchain crypto-mining crypto-wallet cryptocurrency fair-launch full-node golang gpu-mining groestl kawpow merged-mining mining multi-algorithm proof-of-work scrypt sha256 veinium x11"
+      "snippet": "Veinium (VNM): merged-mined, multi-algorithm proof-of-work cryptocurrency in pure Go. Fair launch 2 Jan 2027 17:00 UTC, no premine. created 2026-12-17T00:13:40Z updated 2026-12-22T16:42:16Z language Go topics asic-mining auxpow blockchain crypto-mining crypto-wallet cryptocurrency fair-launch full-node golang gpu-mining groestl kawpow merged-mining mining multi-algorithm proof-of-work scrypt sha256 veinium x11"
     },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
@@ -947,7 +969,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602785.0",
       "published": null,
       "first_seen": "2026-12-13T17:22:26.227561+00:00",
-      "last_seen": "2026-12-22T17:01:17.334600+00:00",
+      "last_seen": "2026-12-22T20:06:51.945577+00:00",
       "score": 21,
       "flags": [
         "+5:mainnet",
@@ -1036,7 +1058,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602679.0",
       "published": null,
       "first_seen": "2026-12-12T16:47:25.516116+00:00",
-      "last_seen": "2026-12-22T17:00:50.160617+00:00",
+      "last_seen": "2026-12-22T21:39:50.699730+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -1191,7 +1213,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-22T17:00:37.226914+00:00",
+      "last_seen": "2026-12-22T21:39:32.579082+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1208,7 +1230,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-22T17:00:37.230715+00:00",
+      "last_seen": "2026-12-22T21:39:32.583627+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1225,7 +1247,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-22T17:00:37.233634+00:00",
+      "last_seen": "2026-12-22T21:39:32.587931+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1242,7 +1264,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-22T17:00:37.236332+00:00",
+      "last_seen": "2026-12-22T21:39:32.592237+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1451,7 +1473,7 @@
       "url": "https://github.com/lumenluz/blokun",
       "published": "2026-12-10T07:09:13Z",
       "first_seen": "2026-12-17T20:22:07.249265+00:00",
-      "last_seen": "2026-12-22T16:29:32.295632+00:00",
+      "last_seen": "2026-12-22T21:39:18.138192+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -1858,26 +1880,6 @@
         "+5:pre-ann"
       ],
       "snippet": "Every Bitcoin address you have ever spent from has its public key on chain. A big enough quantum computer turns that key back into the private key. Here's a chain where that can't happen, and you can mine it today. Hi miners, Look at what happened this week: Coins from early mining rewards, untouched since 20092010, were reported moving after 15+ years of silence. Binance moved hundreds of thousands of BTC from old cold wallets to fresh addresses whose public keys have never been revealed, and committed $10M to a post-quantum support program. Nobody can break Bitcoin's signatures today. But the biggest custodians in the industry are no longer willing to bet that it stays that way. And hidin"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[BTCN2] v4.2.0  A New Chapter, Not a New Genesis",
-      "url": "https://bitcointalk.org/index.php?topic=5602031.0",
-      "published": null,
-      "first_seen": "2026-12-07T10:34:45.003915+00:00",
-      "last_seen": "2026-12-09T09:19:42.107109+00:00",
-      "score": 24,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+5:block zero",
-        "+2:launch",
-        "+1:testnet",
-        "+2:pow",
-        "+2:miner",
-        "+2:mining"
-      ],
-      "snippet": "1. Current Network Status BTC Native2 (BTCN2) launched with low mining difficulty. During the early stages of the network, blocks were discovered rapidly, causing the mining difficulty to increase significantly. My node currently reports that the blockchain is stalled at block 18,923. One possible explanation is that substantial hashrate joined the network while difficulty was low and subsequently left after difficulty increased, leaving insufficient mining capacity to maintain the intended block production rate. However, the exact cause and the identities of those who participated in early mining have not been independently verified. BTCN2 currently has no established market price. Therefor"
     }
   ],
   "announcement_backtraces": [],
@@ -1888,7 +1890,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-22T17:01:30.892752+00:00",
+      "checked": "2026-12-22T21:40:19.324133+00:00",
       "last_state_change": null
     },
     {
@@ -1896,7 +1898,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-22T17:01:22.883013+00:00",
+      "checked": "2026-12-22T21:40:11.314177+00:00",
       "last_state_change": null
     },
     {
@@ -1904,7 +1906,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-22T17:01:26.888033+00:00",
+      "checked": "2026-12-22T21:40:15.319250+00:00",
       "last_state_change": null
     }
   ]
