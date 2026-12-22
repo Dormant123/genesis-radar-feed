@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-21T21:45:42.746664+00:00",
+  "generated_at": "2026-12-22T02:52:08.623267+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,37 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN][CANARY][PoW] Post-Quantum Lattice PoW | 4-Scheme Ladder | No Premine",
+      "url": "https://bitcointalk.org/index.php?topic=5603687.0",
+      "published": null,
+      "first_seen": "2026-12-22T02:40:58.892796+00:00",
+      "last_seen": "2026-12-22T02:40:58.892796+00:00",
+      "score": 23,
+      "flags": [
+        "+9:no premine",
+        "+5:mainnet",
+        "+2:launch",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+2:emission",
+        "+2:post-quantum",
+        "+1:p2p",
+        "-7:ico",
+        "-8:premine",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "Canary (CANARY) is a post-quantum proof-of-work cryptocurrency written in Rust. Mainnet is live. Instead of betting the chain on a single post-quantum signature scheme holding forever, Canary builds a four-scheme upgrade ladder directly into consensus, backed by an on-chain honeypot bounty on the active scheme and a lattice-record trigger. This is experimental software. It has not had a third-party security audit, and there is no claim that the launch parameters are battle-tested. Read the code and whitepaper before touching it. ------------------------------------------------------------ LINKS ------------------------------------------------------------ Website & Explorer: https://canarycoi"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN] Lattice (LATT) | int8 GEMM GPU PoW, Pearl fork | No premine | Launch Jan 2",
       "url": "https://bitcointalk.org/index.php?topic=5603629.0",
       "published": null,
       "first_seen": "2026-12-21T14:50:35.719082+00:00",
-      "last_seen": "2026-12-21T21:33:02.392393+00:00",
+      "last_seen": "2026-12-22T02:41:05.075342+00:00",
       "score": 41,
       "flags": [
         "+9:no premine",
@@ -39,7 +65,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5592284.0",
       "published": null,
       "first_seen": "2026-12-21T12:16:55.101471+00:00",
-      "last_seen": "2026-12-21T21:33:04.854864+00:00",
+      "last_seen": "2026-12-22T02:09:26.709556+00:00",
       "score": 42,
       "flags": [
         "+9:zero premine",
@@ -66,7 +92,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603589.0",
       "published": null,
       "first_seen": "2026-12-21T09:13:42.175580+00:00",
-      "last_seen": "2026-12-21T21:32:57.889527+00:00",
+      "last_seen": "2026-12-22T02:40:55.520341+00:00",
       "score": 14,
       "flags": [
         "+9:no premine",
@@ -97,7 +123,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600208.0",
       "published": null,
       "first_seen": "2026-12-21T07:10:10.032266+00:00",
-      "last_seen": "2026-12-21T21:33:07.166832+00:00",
+      "last_seen": "2026-12-21T23:36:07.963700+00:00",
       "score": 26,
       "flags": [
         "+7:no presale",
@@ -122,7 +148,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603575.0",
       "published": null,
       "first_seen": "2026-12-21T05:37:20.883231+00:00",
-      "last_seen": "2026-12-21T21:33:08.195058+00:00",
+      "last_seen": "2026-12-21T23:36:08.987566+00:00",
       "score": 29,
       "flags": [
         "+7:fair launch",
@@ -147,7 +173,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600215.0",
       "published": null,
       "first_seen": "2026-12-20T22:57:54.592040+00:00",
-      "last_seen": "2026-12-21T21:02:00.583574+00:00",
+      "last_seen": "2026-12-22T02:41:02.940934+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -174,7 +200,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603540.0",
       "published": null,
       "first_seen": "2026-12-20T19:21:03.960509+00:00",
-      "last_seen": "2026-12-21T21:32:58.996483+00:00",
+      "last_seen": "2026-12-22T02:40:56.626560+00:00",
       "score": 45,
       "flags": [
         "+9:no premine",
@@ -208,7 +234,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603494.0",
       "published": null,
       "first_seen": "2026-12-20T10:37:29.349657+00:00",
-      "last_seen": "2026-12-21T21:32:55.460014+00:00",
+      "last_seen": "2026-12-22T02:40:53.102437+00:00",
       "score": 35,
       "flags": [
         "+7:no presale",
@@ -312,7 +338,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600514.0",
       "published": null,
       "first_seen": "2026-12-19T02:11:32.067954+00:00",
-      "last_seen": "2026-12-21T21:33:12.093147+00:00",
+      "last_seen": "2026-12-22T02:41:00.192019+00:00",
       "score": 51,
       "flags": [
         "+9:no premine",
@@ -412,7 +438,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2026-12-21T21:32:46.925321+00:00",
+      "last_seen": "2026-12-22T02:40:49.573244+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -556,7 +582,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-21T21:32:28.883814+00:00",
+      "last_seen": "2026-12-22T02:39:57.498022+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -601,7 +627,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603159.0",
       "published": null,
       "first_seen": "2026-12-16T23:23:08.805296+00:00",
-      "last_seen": "2026-12-21T21:33:01.353566+00:00",
+      "last_seen": "2026-12-22T02:41:04.076534+00:00",
       "score": 52,
       "flags": [
         "+9:no premine",
@@ -879,7 +905,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602785.0",
       "published": null,
       "first_seen": "2026-12-13T17:22:26.227561+00:00",
-      "last_seen": "2026-12-21T21:33:15.813134+00:00",
+      "last_seen": "2026-12-22T02:41:10.366321+00:00",
       "score": 21,
       "flags": [
         "+5:mainnet",
@@ -968,7 +994,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602679.0",
       "published": null,
       "first_seen": "2026-12-12T16:47:25.516116+00:00",
-      "last_seen": "2026-12-21T21:33:00.224710+00:00",
+      "last_seen": "2026-12-22T02:40:57.868473+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -1123,7 +1149,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-21T21:32:42.965093+00:00",
+      "last_seen": "2026-12-22T02:09:05.628456+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1140,7 +1166,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-21T21:32:42.968763+00:00",
+      "last_seen": "2026-12-22T02:09:05.632333+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1157,7 +1183,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-21T21:32:42.972125+00:00",
+      "last_seen": "2026-12-22T02:09:05.636254+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1174,7 +1200,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-21T21:32:42.974539+00:00",
+      "last_seen": "2026-12-22T02:09:05.640989+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1383,7 +1409,7 @@
       "url": "https://github.com/lumenluz/blokun",
       "published": "2026-12-10T07:09:13Z",
       "first_seen": "2026-12-17T20:22:07.249265+00:00",
-      "last_seen": "2026-12-21T21:32:28.882439+00:00",
+      "last_seen": "2026-12-22T02:39:57.497166+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -1485,7 +1511,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602281.0",
       "published": null,
       "first_seen": "2026-12-09T17:33:45.484804+00:00",
-      "last_seen": "2026-12-21T21:33:03.602830+00:00",
+      "last_seen": "2026-12-22T02:41:06.255378+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -1861,31 +1887,6 @@
         "-8:team allocation"
       ],
       "snippet": "GRAO (Grão) A mineable token on Base. Fair launch. No premine. No ICO. Website | Mine | Live view | Block explorer | Transparency | Basescan What is it GRAO is an experimental ERC-20 token on Base that can only be created by mining. Supply started at zero on 6 December 2026 (00:00 UTC-3). There was no premine, no sale and no team allocation. One block per minute. Everyone who mines during that minute splits the reward in proportion to their work. If nobody mines in a minute, there is no block. The block reward depends only on the block number, so nothing is lost or burned while the chain \"sleeps\". Proof of work: sha256(challenge[32] || address[20] || nonce[8]) with a minimum number of leadin"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN][KRSS] Korsis | Post-Quantum PoW | 0% Premine | BTC #979,988 Fair Launch",
-      "url": "https://bitcointalk.org/index.php?topic=5601988.0",
-      "published": null,
-      "first_seen": "2026-12-06T20:13:46.921398+00:00",
-      "last_seen": "2026-12-16T17:43:58.368329+00:00",
-      "score": 22,
-      "flags": [
-        "+7:fair launch",
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:launch",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+2:mining",
-        "+3:compute",
-        "+2:storage",
-        "+2:post-quantum",
-        "-7:ico",
-        "-8:premine",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "Korsis ( KRSS ) is an independent, open-source post-quantum Proof-of-Work Layer-1 blockchain written in Rust. This post opens the 7-day public review and preparation window ahead of mainnet genesis. Fair-Launch Parameters Supply: 21,000,000 KRSS hard cap Premine / Dev Tax / ICO: 0% Genesis Anchor: Bitcoin Block #979,988 (+1,008 BTC blocks from #978,980, estimated ~December 13, 2026) Software Release: v1.0.1 (commit 1dab75d8e7dbd12b7d54af4eedbf2b3b2782b0c4 ) No genesis block exists yet. The mainnet genesis hash cannot be computed until Bitcoin Block #979,988 is mined, preventing any secret pre-mining before launch. Technical Overview Post-Quantum Primitives: NIST FIPS 203 (ML-KEM-768), FIPS 2"
     }
   ],
   "announcement_backtraces": [],
@@ -1896,7 +1897,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-21T21:33:29.157059+00:00",
+      "checked": "2026-12-22T02:41:23.794995+00:00",
       "last_state_change": null
     },
     {
@@ -1904,7 +1905,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-21T21:33:21.146934+00:00",
+      "checked": "2026-12-22T02:41:15.784869+00:00",
       "last_state_change": null
     },
     {
@@ -1912,7 +1913,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-21T21:33:25.152392+00:00",
+      "checked": "2026-12-22T02:41:19.790276+00:00",
       "last_state_change": null
     }
   ]
