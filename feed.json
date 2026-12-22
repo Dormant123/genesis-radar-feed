@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-22T09:36:19.843191+00:00",
+  "generated_at": "2026-12-22T17:08:44.606255+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -9,12 +9,55 @@
   },
   "public_findings": [
     {
+      "source": "bitcointalk:Mining (Altcoins)",
+      "title": "[ANN] NORDPOOL | 100% Non-Custodial CPU Mining Pool | SOLO & PPLNS",
+      "url": "https://bitcointalk.org/index.php?topic=5603756.0",
+      "published": null,
+      "first_seen": "2026-12-22T15:59:04.371948+00:00",
+      "last_seen": "2026-12-22T17:01:09.708361+00:00",
+      "score": 20,
+      "flags": [
+        "+2:launch",
+        "+1:testnet",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+4:cpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward"
+      ],
+      "snippet": ">_ NORD[/color]POOL █ [/font][/b][/size] N O R D B Y T E L A B S ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% NON-CUSTODIAL MINING POOL CPU MINING / SOLO / PPLNS WEBSITE | DISCORD | X / TWITTER ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ >_ ABOUT NORDPOOL Hi everyone, NORDPOOL is an independent CPU mining pool developed by NordByte Labs, focused on supporting new and established Proof-of-Work projects. Our payout model is 100% non-custodial. Block rewards are distributed directly to miners' wallets according to the selected mining mode, rather than being held in a custodial pool balance. Both SOLO and PPLNS mining are available. We have recently launched our new website and are loo"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN][TESTNET] BitTruss (TRSS): CPU-mined, Quantum-Safe, Proof of Work",
+      "url": "https://bitcointalk.org/index.php?topic=5603692.0",
+      "published": null,
+      "first_seen": "2026-12-22T12:23:53.229028+00:00",
+      "last_seen": "2026-12-22T17:01:01.001560+00:00",
+      "score": 35,
+      "flags": [
+        "+5:mainnet",
+        "+5:genesis",
+        "+1:testnet",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+4:cpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+3:compute",
+        "+2:post-quantum",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "Hello all, I've been working on BitTruss, a proof-of-work coin built on the Litecoin Core 0.21 codebase, and the public testnet is now running. I'm posting here to ask for testers and for critical eyes before anything goes to mainnet. What it is CPU mining with a RandomX variant ( rx/trss ). XMRig works with a small patch. 2.5-minute blocks, 25 TRSS reward, halving every 960,000 blocks, 48,000,000 maximum supply. Per-block difficulty adjustment (LWMA-1), so blocks stay near target when miners come and go. Quantum-safe addresses: a spend needs both an ML-DSA-44 signature (the NIST post-quantum standard) and a Schnorr signature, so breaking either one alone is not enough. The public keys stay "
+    },
+    {
       "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN][CANARY][PoW] Post-Quantum Lattice PoW | 4-Scheme Ladder | No Premine",
       "url": "https://bitcointalk.org/index.php?topic=5603687.0",
       "published": null,
       "first_seen": "2026-12-22T02:40:58.892796+00:00",
-      "last_seen": "2026-12-22T09:20:31.075811+00:00",
+      "last_seen": "2026-12-22T17:01:07.037201+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -92,7 +135,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603589.0",
       "published": null,
       "first_seen": "2026-12-21T09:13:42.175580+00:00",
-      "last_seen": "2026-12-22T09:20:27.515352+00:00",
+      "last_seen": "2026-12-22T17:00:48.887214+00:00",
       "score": 14,
       "flags": [
         "+9:no premine",
@@ -173,7 +216,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600215.0",
       "published": null,
       "first_seen": "2026-12-20T22:57:54.592040+00:00",
-      "last_seen": "2026-12-22T09:20:33.766914+00:00",
+      "last_seen": "2026-12-22T13:56:20.590888+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -200,7 +243,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603540.0",
       "published": null,
       "first_seen": "2026-12-20T19:21:03.960509+00:00",
-      "last_seen": "2026-12-22T09:20:25.038598+00:00",
+      "last_seen": "2026-12-22T17:00:51.367732+00:00",
       "score": 45,
       "flags": [
         "+9:no premine",
@@ -234,7 +277,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603494.0",
       "published": null,
       "first_seen": "2026-12-20T10:37:29.349657+00:00",
-      "last_seen": "2026-12-22T09:20:22.526298+00:00",
+      "last_seen": "2026-12-22T17:00:55.790392+00:00",
       "score": 35,
       "flags": [
         "+7:no presale",
@@ -254,7 +297,7 @@
         "-7:ico",
         "+3:runnable-artifact"
       ],
-      "snippet": "BI3LYX (BI3) Proof-of-work chain based on Bitcoin Core, with hybrid post-quantum addresses and CPU mining Links Website: https://bi3lyx.com Explorer: https://bi3lyx.com/en/explorer Downloads: https://bi3lyx.com/en/telechargements Source code: https://github.com/BI3LYX-Foundation/bi3lyx Whitepaper: https://bi3lyx.com/downloads/BI3LYX-Whitepaper.pdf Transparency: https://bi3lyx.com/en/transparence X: https://x.com/bi3lyx Specifications Based on Bitcoin Core 32.1, own genesis block (Mainnet running since November 2026) Max supply: 21,000,000 BI3. Reward: 50 BI3 per block, halving every 210,000 blocks Block time: 10 minutes. ASERT difficulty adjustment on every block Proof of work: yespower 1.0 "
+      "snippet": "BI3LYX (BI3) Proof-of-work chain based on Bitcoin Core, with hybrid post-quantum addresses and CPU mining Links Website: https://bi3lyx.com Explorer: https://bi3lyx.com/en/explorer Downloads: https://bi3lyx.com/en/telechargements Source code: https://github.com/BI3LYX-Foundation/bi3lyx Whitepaper: https://bi3lyx.com/downloads/BI3LYX-Whitepaper.pdf Transparency: https://bi3lyx.com/en/transparence X: https://x.com/bi3lyx Discord: https://discord.gg/5MqJySNVYw Specifications Based on Bitcoin Core 32.1, own genesis block (Mainnet running since November 2026) Max supply: 21,000,000 BI3. Reward: 50 BI3 per block, halving every 210,000 blocks Block time: 10 minutes. ASERT difficulty adjustment on e"
     },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
@@ -338,7 +381,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600514.0",
       "published": null,
       "first_seen": "2026-12-19T02:11:32.067954+00:00",
-      "last_seen": "2026-12-22T09:20:23.783374+00:00",
+      "last_seen": "2026-12-22T17:00:45.056703+00:00",
       "score": 51,
       "flags": [
         "+9:no premine",
@@ -438,7 +481,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2026-12-22T09:20:18.903350+00:00",
+      "last_seen": "2026-12-22T17:00:41.247103+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -504,7 +547,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603227.0",
       "published": null,
       "first_seen": "2026-12-17T16:46:59.716994+00:00",
-      "last_seen": "2026-12-21T02:33:24.588036+00:00",
+      "last_seen": "2026-12-22T17:00:59.891766+00:00",
       "score": 15,
       "flags": [
         "+9:no premine",
@@ -512,14 +555,13 @@
         "+6:no ico",
         "+5:mainnet",
         "+2:launch",
-        "+1:testnet",
         "+4:proof of work",
         "+4:proof-of-work",
         "+2:mining",
         "+3:block reward",
         "+2:emission",
+        "+2:storage",
         "+2:privacy",
-        "+1:decentralized",
         "+1:p2p",
         "+5:pre-ann",
         "-8:presale",
@@ -528,7 +570,7 @@
         "-8:developer fee",
         "-8:premine"
       ],
-      "snippet": "S O V A R E O N SVAE Independent by Design. SHA-256d | Proof of Work | ASERT | SLE-10 NO PREMINE PLANNED | NO DEV FEE PLANNED | NO ICO PRE-ALPHA - ACTIVE DEVELOPMENT Latest completed development milestone: v0.0.9k | December 20, 2026 01 | INTRODUCTION Hello BitcoinTalk community, We are excited to introduce Sovareon (SVAE) , an independent Proof-of-Work cryptocurrency currently under active development. Sovareon was born out of a passion for traditional cryptocurrency mining, decentralized blockchain technology and the original principles of independent digital currencies. Our goal is to create an independent blockchain with transparent consensus rules, predictable long-term monetary policy "
+      "snippet": "S O V A R E O N SVAE Independent by Design. SHA-256d | Proof of Work | ASERT | SLE-10 NO PREMINE PLANNED | NO DEV FEE PLANNED | NO ICO PRE-ALPHA - ACTIVE DEVELOPMENT Latest completed development milestone: v0.0.9o Last updated: December 22, 2026 01 | INTRODUCTION Welcome to the official Sovareon development thread. Sovareon (SVAE) is an independent Proof-of-Work cryptocurrency currently under development, built on the foundations of Bitcoin Core. The project focuses on traditional cryptocurrency mining, independent blockchain infrastructure, predictable monetary policy and a carefully prepared fair launch. Sovareon is not a token operating on another blockchain. Development and testing curre"
     },
     {
       "source": "github-events",
@@ -582,7 +624,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-22T09:20:00.961073+00:00",
+      "last_seen": "2026-12-22T16:29:32.296893+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -627,7 +669,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603159.0",
       "published": null,
       "first_seen": "2026-12-16T23:23:08.805296+00:00",
-      "last_seen": "2026-12-22T09:20:34.960256+00:00",
+      "last_seen": "2026-12-22T11:53:34.836221+00:00",
       "score": 52,
       "flags": [
         "+9:no premine",
@@ -905,7 +947,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602785.0",
       "published": null,
       "first_seen": "2026-12-13T17:22:26.227561+00:00",
-      "last_seen": "2026-12-22T09:20:39.234983+00:00",
+      "last_seen": "2026-12-22T17:01:17.334600+00:00",
       "score": 21,
       "flags": [
         "+5:mainnet",
@@ -994,7 +1036,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602679.0",
       "published": null,
       "first_seen": "2026-12-12T16:47:25.516116+00:00",
-      "last_seen": "2026-12-22T09:20:28.752573+00:00",
+      "last_seen": "2026-12-22T17:00:50.160617+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -1149,7 +1191,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-22T09:20:14.972355+00:00",
+      "last_seen": "2026-12-22T17:00:37.226914+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1166,7 +1208,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-22T09:20:14.978213+00:00",
+      "last_seen": "2026-12-22T17:00:37.230715+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1183,7 +1225,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-22T09:20:14.982743+00:00",
+      "last_seen": "2026-12-22T17:00:37.233634+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1200,7 +1242,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-22T09:20:14.987643+00:00",
+      "last_seen": "2026-12-22T17:00:37.236332+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1409,7 +1451,7 @@
       "url": "https://github.com/lumenluz/blokun",
       "published": "2026-12-10T07:09:13Z",
       "first_seen": "2026-12-17T20:22:07.249265+00:00",
-      "last_seen": "2026-12-22T09:20:00.959295+00:00",
+      "last_seen": "2026-12-22T16:29:32.295632+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -1836,57 +1878,6 @@
         "+2:mining"
       ],
       "snippet": "1. Current Network Status BTC Native2 (BTCN2) launched with low mining difficulty. During the early stages of the network, blocks were discovered rapidly, causing the mining difficulty to increase significantly. My node currently reports that the blockchain is stalled at block 18,923. One possible explanation is that substantial hashrate joined the network while difficulty was low and subsequently left after difficulty increased, leaving insufficient mining capacity to maintain the intended block production rate. However, the exact cause and the identities of those who participated in early mining have not been independently verified. BTCN2 currently has no established market price. Therefor"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN][TESTNET] Eonproof (EPROOF) - post-quantum proof of work, fair launch",
-      "url": "https://bitcointalk.org/index.php?topic=5602010.0",
-      "published": null,
-      "first_seen": "2026-12-07T04:25:05.334103+00:00",
-      "last_seen": "2026-12-16T00:47:57.557857+00:00",
-      "score": 51,
-      "flags": [
-        "+9:no premine",
-        "+7:fair launch",
-        "+6:no ico",
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:launch",
-        "+1:testnet",
-        "+2:open source",
-        "+4:proof of work",
-        "+4:proof-of-work",
-        "+4:gpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+3:compute",
-        "+2:post-quantum",
-        "-7:ico"
-      ],
-      "snippet": "Eonproof Proof-of-work money with signatures built to survive quantum computers. Public testnet is live. Mainnet date not yet announced. What it is A store-of-value coin in the mould of Bitcoin, with one change at the root: every account is controlled by a post-quantum signature. The elliptic-curve signatures that protect coins today are the part of a blockchain that a large quantum computer breaks. Eonproof never depended on them alone. Fair launch No premine. No dev fund. No ICO. No coins at genesis. The developers mine after public launch like everyone else. The GPU miner is published with the node, so GPU mining is nobody's private advantage. Specifications Ticker: EPROOF Supply: 21,000,"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] GRAO (Grão) | Fair launch, no premine | Mineable token on Base",
-      "url": "https://bitcointalk.org/index.php?topic=5601985.0",
-      "published": null,
-      "first_seen": "2026-12-06T20:13:47.956385+00:00",
-      "last_seen": "2026-12-07T17:47:14.936957+00:00",
-      "score": 22,
-      "flags": [
-        "+9:no premine",
-        "+7:fair launch",
-        "+6:no ico",
-        "+2:launch",
-        "+4:proof of work",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+2:emission",
-        "-7:ico",
-        "-8:team allocation"
-      ],
-      "snippet": "GRAO (Grão) A mineable token on Base. Fair launch. No premine. No ICO. Website | Mine | Live view | Block explorer | Transparency | Basescan What is it GRAO is an experimental ERC-20 token on Base that can only be created by mining. Supply started at zero on 6 December 2026 (00:00 UTC-3). There was no premine, no sale and no team allocation. One block per minute. Everyone who mines during that minute splits the reward in proportion to their work. If nobody mines in a minute, there is no block. The block reward depends only on the block number, so nothing is lost or burned while the chain \"sleeps\". Proof of work: sha256(challenge[32] || address[20] || nonce[8]) with a minimum number of leadin"
     }
   ],
   "announcement_backtraces": [],
@@ -1897,7 +1888,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-22T09:20:52.743283+00:00",
+      "checked": "2026-12-22T17:01:30.892752+00:00",
       "last_state_change": null
     },
     {
@@ -1905,7 +1896,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-22T09:20:44.732744+00:00",
+      "checked": "2026-12-22T17:01:22.883013+00:00",
       "last_state_change": null
     },
     {
@@ -1913,7 +1904,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-22T09:20:48.738280+00:00",
+      "checked": "2026-12-22T17:01:26.888033+00:00",
       "last_state_change": null
     }
   ]
