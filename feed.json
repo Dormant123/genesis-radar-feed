@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-23T15:15:18.718143+00:00",
+  "generated_at": "2026-12-23T20:43:12.265601+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,37 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN][TESTNET] Quantaur (QAU) | Post-quantum from block 0 | RandomX (CPU)",
+      "url": "https://bitcointalk.org/index.php?topic=5603893.0",
+      "published": null,
+      "first_seen": "2026-12-23T20:16:35.928657+00:00",
+      "last_seen": "2026-12-23T20:16:35.928657+00:00",
+      "score": 16,
+      "flags": [
+        "+7:fair launch",
+        "+7:no presale",
+        "+6:no ico",
+        "+5:block 0",
+        "+2:launch",
+        "+1:testnet",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:mining",
+        "+3:block reward",
+        "+2:post-quantum",
+        "-8:presale",
+        "-10:private sale",
+        "-7:ico"
+      ],
+      "snippet": "The text of this post is AI-generated, checked and approved by the project. In the post-quantum era, digital assets will need protection. This project was created to answer that need. What it is Quantaur is a proof-of-work coin that you mine with an ordinary processor (RandomX). It is built on Bitcoin Core. Every coin is locked by ML-DSA-44, a NIST post-quantum signature (FIPS 204), from the first block. There are no elliptic-curve outputs. The rules Supply cap: 78,573,350 QAU Block time: 60 seconds Block reward: starts at 37 QAU, halves every two years, ends after twelve years No ICO, no presale, no private sale Project share: part in the first block and part of the block reward for the fir"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN] Vearl | Proof of Useful Work | Verified AI on GPU | Testnet 2: 12 Jan 2027",
       "url": "https://bitcointalk.org/index.php?topic=5595958.0",
       "published": null,
       "first_seen": "2026-12-23T05:52:48.890683+00:00",
-      "last_seen": "2026-12-23T15:08:02.951575+00:00",
+      "last_seen": "2026-12-23T20:16:44.687396+00:00",
       "score": 27,
       "flags": [
         "+5:genesis",
@@ -33,7 +59,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600514.0",
       "published": null,
       "first_seen": "2026-12-23T01:46:19.282264+00:00",
-      "last_seen": "2026-12-23T15:07:57.971952+00:00",
+      "last_seen": "2026-12-23T20:16:38.557815+00:00",
       "score": 51,
       "flags": [
         "+9:no premine",
@@ -66,7 +92,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603775.0",
       "published": null,
       "first_seen": "2026-12-22T20:37:57.992239+00:00",
-      "last_seen": "2026-12-23T15:08:10.063206+00:00",
+      "last_seen": "2026-12-23T20:16:48.846045+00:00",
       "score": 28,
       "flags": [
         "+2:launch",
@@ -290,7 +316,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600215.0",
       "published": null,
       "first_seen": "2026-12-20T22:57:54.592040+00:00",
-      "last_seen": "2026-12-23T15:08:01.691843+00:00",
+      "last_seen": "2026-12-23T20:16:43.476371+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -555,7 +581,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2026-12-23T15:07:50.307128+00:00",
+      "last_seen": "2026-12-23T20:16:28.415967+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -698,7 +724,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-23T15:07:32.484913+00:00",
+      "last_seen": "2026-12-23T20:15:12.057372+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -743,7 +769,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603159.0",
       "published": null,
       "first_seen": "2026-12-16T23:23:08.805296+00:00",
-      "last_seen": "2026-12-22T11:53:34.836221+00:00",
+      "last_seen": "2026-12-23T20:16:39.735317+00:00",
       "score": 52,
       "flags": [
         "+9:no premine",
@@ -1212,7 +1238,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602609.0",
       "published": null,
       "first_seen": "2026-12-11T20:20:31.504846+00:00",
-      "last_seen": "2026-12-23T15:07:54.031158+00:00",
+      "last_seen": "2026-12-23T20:16:32.219759+00:00",
       "score": 36,
       "flags": [
         "+9:no premine",
@@ -1265,7 +1291,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-23T15:07:46.277257+00:00",
+      "last_seen": "2026-12-23T20:16:24.377392+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1282,7 +1308,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-23T15:07:46.281386+00:00",
+      "last_seen": "2026-12-23T20:16:24.382831+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1299,7 +1325,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-23T15:07:46.284823+00:00",
+      "last_seen": "2026-12-23T20:16:24.387294+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1316,7 +1342,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-23T15:07:46.288219+00:00",
+      "last_seen": "2026-12-23T20:16:24.392625+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1525,7 +1551,7 @@
       "url": "https://github.com/lumenluz/blokun",
       "published": "2026-12-10T07:09:13Z",
       "first_seen": "2026-12-17T20:22:07.249265+00:00",
-      "last_seen": "2026-12-23T15:07:32.483913+00:00",
+      "last_seen": "2026-12-23T19:44:31.822256+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -1627,7 +1653,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602281.0",
       "published": null,
       "first_seen": "2026-12-09T17:33:45.484804+00:00",
-      "last_seen": "2026-12-23T15:07:59.231636+00:00",
+      "last_seen": "2026-12-23T20:16:40.989340+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -1867,22 +1893,6 @@
         "+2:otc"
       ],
       "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/btxchain/btx/issues/1165\", \"repository_url\": \"https://api.github.com/repos/btxchain/btx\", \"labels_url\": \"https://api.github.com/repos/btxchain/btx/issues/1165/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/btxchain/btx/issues/1165/comments\", \"events_url\": \"https://api.github.com/repos/btxchain/btx/issues/1165/events\", \"html_url\": \"https://github.com/btxchain/btx/pull/1165\", \"id\": 6817570315, \"node_id\": \"PR_kwDOR8Ja_88AAAABUdN4xg\", \"number\": 1165, \"title\": \"doc: fix the build guides and two contrib READMEs that no longer match the code\", \"user\": {\"login\": \"Jpp-matata\", \"id\": 316162885, \"node_id\": \"U_kgDOEthDRQ"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] Latens (LTNS) | Private payments with Halo2 zero-knowledge proofs | Mainnet Beta (unaudited)",
-      "url": "https://bitcointalk.org/index.php?topic=5602090.0",
-      "published": null,
-      "first_seen": "2026-12-07T22:24:24.334334+00:00",
-      "last_seen": "2026-12-20T22:26:47.041109+00:00",
-      "score": 15,
-      "flags": [
-        "+5:mainnet",
-        "+3:compute",
-        "+4:dated-launch",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "Latens (LTNS): a private-payments coin you can try today (unaudited beta) Latens is a new cryptocurrency built for private payments. Amounts, senders and receivers are hidden with zero-knowledge proofs (Halo2, no trusted setup). It went live on December 2 as an unaudited Mainnet Beta, so only try it with money you can afford to lose. What you can do today Download the wallet for Mac, Windows or Linux from https://latensnetwork.com . Your key is created on your own computer and can be passphrase-protected. Send and receive privately, make invoices for shops, and get receipts. Check your download yourself: signed checksums and build steps are in the repo. New wallets come with a 24-word recove"
     }
   ],
   "announcement_backtraces": [],
@@ -1893,7 +1903,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-23T15:08:24.890904+00:00",
+      "checked": "2026-12-23T20:17:08.620826+00:00",
       "last_state_change": null
     },
     {
@@ -1901,7 +1911,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-23T15:08:16.880926+00:00",
+      "checked": "2026-12-23T20:17:00.612719+00:00",
       "last_state_change": null
     },
     {
@@ -1909,7 +1919,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-23T15:08:20.886112+00:00",
+      "checked": "2026-12-23T20:17:04.618593+00:00",
       "last_state_change": null
     }
   ]
