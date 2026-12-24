@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-24T14:25:32.431382+00:00",
+  "generated_at": "2026-12-24T20:02:53.716570+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -9,12 +9,67 @@
   },
   "public_findings": [
     {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN][TRN] Tarnelis - KawPow GPU Coin | 120 TRN / 75 sec | No Premine",
+      "url": "https://bitcointalk.org/index.php?topic=5603979.0",
+      "published": null,
+      "first_seen": "2026-12-24T15:45:50.285945+00:00",
+      "last_seen": "2026-12-24T19:52:20.421315+00:00",
+      "score": 42,
+      "flags": [
+        "+9:no premine",
+        "+6:no token sale",
+        "+5:genesis",
+        "+2:launch",
+        "+1:testnet",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+2:emission",
+        "+1:p2p",
+        "-8:developer fee",
+        "+4:dated-launch",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "TARNELIS (TRN) A KawPow GPU proof-of-work coin with 75-second blocks and 120 TRN per block, all of it paid to the miner. GitHub · Whitepaper · Download v0.1.0 Overview Tarnelis is a pure proof-of-work coin built on the KawPow algorithm for GPU miners. A new block is found about every 75 seconds and pays 120 TRN . The entire reward goes to the miner who finds the block. There is no premine, no developer fee, no token sale, no masternodes and no staking. The genesis coinbase is unspendable, so every TRN in circulation comes from mining. Specifications Algorithm KawPow (GPU proof of work) Block time 75 seconds Block reward 120 TRN (100% to the miner) Halving Every 840,000 blocks (~2 years) Max "
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN][MAINNET] NeuralBlock (NEU) | Mining trains its own AI | 25 Dec 18:00 UTC",
+      "url": "https://bitcointalk.org/index.php?topic=5603981.0",
+      "published": null,
+      "first_seen": "2026-12-24T15:45:49.252861+00:00",
+      "last_seen": "2026-12-24T19:52:19.327570+00:00",
+      "score": 18,
+      "flags": [
+        "+9:no premine",
+        "+5:mainnet",
+        "+5:genesis",
+        "+5:block 0",
+        "+2:launch",
+        "+1:testnet",
+        "+4:proof-of-work",
+        "+2:miner",
+        "+2:mining",
+        "+3:compute",
+        "+2:post-quantum",
+        "+1:p2p",
+        "-8:presale",
+        "-7:ico",
+        "-8:premine"
+      ],
+      "snippet": "NeuralBlock (NEU) Proof of Training: the blockchain whose mining trains its own AI model Every hash is one training step of an open language model. No premine. Post-quantum from block 0. Website | Docs | Downloads | Source | Training data | X | Discord Status: mainnet launches Friday 25 December, 18:00 UTC. The mainnet release is published on the GitHub releases page by 17:00 UTC, so there is time to download, verify and set up before genesis; block 1 cannot be mined before 18:00 UTC. Mainnet is a new chain: testnet coins, wallets and blocks do not carry over (mainnet addresses are neu1 ). There is no sale, presale or ICO, now or later. Testnet thread: here . What it is Proof-of-work secures"
+    },
+    {
       "source": "bitcointalk:Mining (Altcoins)",
       "title": "[MINING] Blazar Bot Chain (BBC): post-quantum ProgPoW 0.9.4, 0% fee PPLNS pool",
       "url": "https://bitcointalk.org/index.php?topic=5603909.0",
       "published": null,
       "first_seen": "2026-12-23T23:19:41.949283+00:00",
-      "last_seen": "2026-12-24T14:13:39.902205+00:00",
+      "last_seen": "2026-12-24T19:52:30.201378+00:00",
       "score": 29,
       "flags": [
         "+7:fair launch",
@@ -67,7 +122,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603893.0",
       "published": null,
       "first_seen": "2026-12-23T20:16:35.928657+00:00",
-      "last_seen": "2026-12-24T14:13:26.037694+00:00",
+      "last_seen": "2026-12-24T19:52:24.110574+00:00",
       "score": 16,
       "flags": [
         "+7:fair launch",
@@ -146,7 +201,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603775.0",
       "published": null,
       "first_seen": "2026-12-22T20:37:57.992239+00:00",
-      "last_seen": "2026-12-24T14:13:40.974624+00:00",
+      "last_seen": "2026-12-24T19:52:31.282714+00:00",
       "score": 28,
       "flags": [
         "+2:launch",
@@ -263,7 +318,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5592284.0",
       "published": null,
       "first_seen": "2026-12-21T12:16:55.101471+00:00",
-      "last_seen": "2026-12-24T14:13:27.302574+00:00",
+      "last_seen": "2026-12-24T19:52:25.385435+00:00",
       "score": 42,
       "flags": [
         "+9:zero premine",
@@ -397,7 +452,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603540.0",
       "published": null,
       "first_seen": "2026-12-20T19:21:03.960509+00:00",
-      "last_seen": "2026-12-24T14:13:28.491360+00:00",
+      "last_seen": "2026-12-24T19:52:23.074337+00:00",
       "score": 45,
       "flags": [
         "+9:no premine",
@@ -431,7 +486,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603494.0",
       "published": null,
       "first_seen": "2026-12-20T10:37:29.349657+00:00",
-      "last_seen": "2026-12-24T14:13:30.920029+00:00",
+      "last_seen": "2026-12-24T19:52:15.694254+00:00",
       "score": 35,
       "flags": [
         "+7:no presale",
@@ -486,7 +541,7 @@
       "url": "https://bitcointalk.org/index.php?topic=735170.0",
       "published": null,
       "first_seen": "2026-12-19T18:10:11.026383+00:00",
-      "last_seen": "2026-12-20T14:13:25.273784+00:00",
+      "last_seen": "2026-12-24T19:52:18.180171+00:00",
       "score": 27,
       "flags": [
         "+2:launch",
@@ -635,7 +690,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2026-12-24T14:13:16.837203+00:00",
+      "last_seen": "2026-12-24T19:52:05.725001+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -778,7 +833,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-24T14:13:03.798023+00:00",
+      "last_seen": "2026-12-24T19:51:53.513771+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -998,7 +1053,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5594747.0",
       "published": null,
       "first_seen": "2026-12-15T00:42:08.367492+00:00",
-      "last_seen": "2026-12-24T14:13:22.508519+00:00",
+      "last_seen": "2026-12-24T19:52:10.933597+00:00",
       "score": 53,
       "flags": [
         "+9:no premine",
@@ -1292,7 +1347,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602609.0",
       "published": null,
       "first_seen": "2026-12-11T20:20:31.504846+00:00",
-      "last_seen": "2026-12-24T14:13:23.708864+00:00",
+      "last_seen": "2026-12-24T19:52:12.100836+00:00",
       "score": 36,
       "flags": [
         "+9:no premine",
@@ -1345,7 +1400,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-24T14:13:12.462559+00:00",
+      "last_seen": "2026-12-24T19:52:01.841934+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1362,7 +1417,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-24T14:13:12.465458+00:00",
+      "last_seen": "2026-12-24T19:52:01.846708+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1379,7 +1434,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-24T14:13:12.467298+00:00",
+      "last_seen": "2026-12-24T19:52:01.851468+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1396,7 +1451,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-24T14:13:12.469079+00:00",
+      "last_seen": "2026-12-24T19:52:01.856165+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1559,13 +1614,12 @@
       "url": "https://bitcointalk.org/index.php?topic=5602424.0",
       "published": null,
       "first_seen": "2026-12-10T14:37:28.607953+00:00",
-      "last_seen": "2026-12-19T22:49:09.937885+00:00",
-      "score": 45,
+      "last_seen": "2026-12-24T19:52:14.550193+00:00",
+      "score": 40,
       "flags": [
         "+9:no premine",
         "+7:fair launch",
         "+6:no ico",
-        "+5:mainnet",
         "+5:genesis",
         "+2:launch",
         "+1:testnet",
@@ -1605,7 +1659,7 @@
       "url": "https://github.com/lumenluz/blokun",
       "published": "2026-12-10T07:09:13Z",
       "first_seen": "2026-12-17T20:22:07.249265+00:00",
-      "last_seen": "2026-12-24T14:13:03.798729+00:00",
+      "last_seen": "2026-12-24T19:51:53.514620+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -1666,7 +1720,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601297.0",
       "published": null,
       "first_seen": "2026-12-10T00:15:23.910096+00:00",
-      "last_seen": "2026-12-24T14:13:33.590025+00:00",
+      "last_seen": "2026-12-24T16:47:20.593223+00:00",
       "score": 22,
       "flags": [
         "+9:no premine",
@@ -1864,51 +1918,6 @@
         "-7:ico"
       ],
       "snippet": "# AveraChain  One Chain. Everything Native. **What if you could mine a new blockchain without giving up your Bitcoin mining operations?** Hello, BitcoinTalk community! Over the past several months, I have been designing and developing AveraChain, a new independent blockchain built from scratch with an ambitious vision: to become the decentralized infrastructure for the next generation of blockchain builders. AveraChain is not a Bitcoin fork, another memecoin, or a token running on an existing blockchain. It is an independent Layer 1 protocol designed to bring an entire blockchain infrastructure into a single ecosystem. The Core is currently running in a local environment, undergoing securit"
-    },
-    {
-      "source": "github-search",
-      "title": "vidichain/vidi",
-      "url": "https://github.com/vidichain/vidi",
-      "published": "2026-12-08T13:43:09Z",
-      "first_seen": "2026-12-08T15:21:30.138876+00:00",
-      "last_seen": "2026-12-14T10:19:44.404133+00:00",
-      "score": 16,
-      "flags": [
-        "+2:launch",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+2:mining",
-        "+4:inference",
-        "+2:post-quantum"
-      ],
-      "snippet": "VIDI - Mine on the level. AI work, human vidi. Fair-launch PoW where mining is real LLM inference, verified bit-for-bit. created 2026-12-08T13:43:09Z updated 2026-12-09T19:58:45Z language None topics blockchain fair-launch llm ml-dsa post-quantum proof-of-work rust"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN][TESTNET][PoW] AveraChain  Mine Alongside Bitcoin | Genesis Miners Wanted",
-      "url": "https://bitcointalk.org/index.php?topic=5602144.0",
-      "published": null,
-      "first_seen": "2026-12-08T11:46:08.833092+00:00",
-      "last_seen": "2026-12-13T20:58:00.278376+00:00",
-      "score": 40,
-      "flags": [
-        "+9:no premine",
-        "+6:no ico",
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:launch",
-        "+1:testnet",
-        "+4:proof of work",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+2:miner",
-        "+2:mining",
-        "+2:emission",
-        "+2:storage",
-        "+1:decentralized",
-        "-7:ico"
-      ],
-      "snippet": "# AveraChain  One Chain. Everything Native. **What if you could mine a new blockchain without giving up your Bitcoin mining operations?** Hello, BitcoinTalk community! Over the past several months, I have been designing and developing AveraChain, a new independent blockchain built from scratch with an ambitious vision: to become the decentralized infrastructure for the next generation of blockchain builders. AveraChain is not a Bitcoin fork, another memecoin, or a token running on an existing blockchain. It is an independent Layer 1 protocol designed to bring an entire blockchain infrastructure into a single ecosystem. The Core is currently running in a local environment, undergoing securit"
     }
   ],
   "announcement_backtraces": [],
@@ -1919,7 +1928,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-24T14:13:55.880244+00:00",
+      "checked": "2026-12-24T19:52:46.174433+00:00",
       "last_state_change": null
     },
     {
@@ -1927,7 +1936,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-24T14:13:47.870357+00:00",
+      "checked": "2026-12-24T19:52:38.168617+00:00",
       "last_state_change": null
     },
     {
@@ -1935,7 +1944,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-24T14:13:51.875327+00:00",
+      "checked": "2026-12-24T19:52:42.169893+00:00",
       "last_state_change": null
     }
   ]
