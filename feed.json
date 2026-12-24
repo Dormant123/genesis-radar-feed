@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-24T00:49:41.519757+00:00",
+  "generated_at": "2026-12-24T06:47:23.726768+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -14,7 +14,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603909.0",
       "published": null,
       "first_seen": "2026-12-23T23:19:41.949283+00:00",
-      "last_seen": "2026-12-24T00:21:44.112756+00:00",
+      "last_seen": "2026-12-24T06:32:57.806593+00:00",
       "score": 29,
       "flags": [
         "+7:fair launch",
@@ -42,7 +42,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603906.0",
       "published": null,
       "first_seen": "2026-12-23T23:19:29.446901+00:00",
-      "last_seen": "2026-12-24T00:21:33.217835+00:00",
+      "last_seen": "2026-12-24T06:32:47.827440+00:00",
       "score": 22,
       "flags": [
         "+7:fair launch",
@@ -67,7 +67,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603893.0",
       "published": null,
       "first_seen": "2026-12-23T20:16:35.928657+00:00",
-      "last_seen": "2026-12-24T00:21:35.501413+00:00",
+      "last_seen": "2026-12-24T06:32:50.242014+00:00",
       "score": 16,
       "flags": [
         "+7:fair launch",
@@ -112,8 +112,8 @@
       "url": "https://bitcointalk.org/index.php?topic=5600514.0",
       "published": null,
       "first_seen": "2026-12-23T01:46:19.282264+00:00",
-      "last_seen": "2026-12-24T00:21:36.754629+00:00",
-      "score": 51,
+      "last_seen": "2026-12-24T06:32:51.539914+00:00",
+      "score": 55,
       "flags": [
         "+9:no premine",
         "+7:fair launch",
@@ -135,9 +135,10 @@
         "-8:presale",
         "-7:ico",
         "-5:points",
+        "+4:dated-launch",
         "+3:runnable-artifact"
       ],
-      "snippet": "Keystead's mainnet launch is postponed. Security researchers reviewing the published source found problems in how the network would protect its earliest blocks. We've confirmed them, and fixing them properly before launch is better than asking everyone to update after it. If you installed version 1.0.0, please close it, including kstd-node and kstd-miner. Any blocks mined on that version won't count. Keep your recovery phrase. We'll publish a new version and a new date once the fix has been tested and independently reviewed. We'll share the details after that. Thank you to the researchers who reported this privately. Keystead (KSTD) A fair-launch Layer-1 you fully own  hold, send, mine, sta"
+      "snippet": "Keystead's mainnet launch is postponed. Security researchers reviewing the published source found problems in how the network would protect its earliest blocks. We've confirmed them, and fixing them properly before launch is better than asking everyone to update after it. If you installed version 1.0.0, please close it, including kstd-node and kstd-miner. Any blocks mined on that version won't count. Keep your recovery phrase. We'll publish a new version and a new date once the fix has been tested and independently reviewed. We'll share the details after that. Thank you to the researchers who reported this privately. Small update - since mainnet announcement the keystead team has received ov"
     },
     {
       "source": "bitcointalk:Mining (Altcoins)",
@@ -145,7 +146,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603775.0",
       "published": null,
       "first_seen": "2026-12-22T20:37:57.992239+00:00",
-      "last_seen": "2026-12-24T00:21:45.134432+00:00",
+      "last_seen": "2026-12-24T06:32:58.849684+00:00",
       "score": 28,
       "flags": [
         "+2:launch",
@@ -634,7 +635,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2026-12-24T00:21:23.225146+00:00",
+      "last_seen": "2026-12-24T06:32:36.667435+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -777,7 +778,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-24T00:21:10.593776+00:00",
+      "last_seen": "2026-12-24T06:01:10.680454+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -822,7 +823,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603159.0",
       "published": null,
       "first_seen": "2026-12-16T23:23:08.805296+00:00",
-      "last_seen": "2026-12-24T00:21:37.925358+00:00",
+      "last_seen": "2026-12-24T06:32:52.777189+00:00",
       "score": 52,
       "flags": [
         "+9:no premine",
@@ -997,7 +998,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5594747.0",
       "published": null,
       "first_seen": "2026-12-15T00:42:08.367492+00:00",
-      "last_seen": "2026-12-20T09:35:26.325717+00:00",
+      "last_seen": "2026-12-24T06:32:40.368343+00:00",
       "score": 53,
       "flags": [
         "+9:no premine",
@@ -1291,7 +1292,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602609.0",
       "published": null,
       "first_seen": "2026-12-11T20:20:31.504846+00:00",
-      "last_seen": "2026-12-24T00:21:26.939722+00:00",
+      "last_seen": "2026-12-24T06:32:41.543612+00:00",
       "score": 36,
       "flags": [
         "+9:no premine",
@@ -1344,7 +1345,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-24T00:21:19.179997+00:00",
+      "last_seen": "2026-12-24T06:32:32.688799+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1361,7 +1362,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-24T00:21:19.186231+00:00",
+      "last_seen": "2026-12-24T06:32:32.693246+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1378,7 +1379,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-24T00:21:19.192077+00:00",
+      "last_seen": "2026-12-24T06:32:32.697493+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1395,7 +1396,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-24T00:21:19.198405+00:00",
+      "last_seen": "2026-12-24T06:32:32.701724+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1604,7 +1605,7 @@
       "url": "https://github.com/lumenluz/blokun",
       "published": "2026-12-10T07:09:13Z",
       "first_seen": "2026-12-17T20:22:07.249265+00:00",
-      "last_seen": "2026-12-23T23:19:04.341448+00:00",
+      "last_seen": "2026-12-24T04:59:35.757015+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -1665,7 +1666,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601297.0",
       "published": null,
       "first_seen": "2026-12-10T00:15:23.910096+00:00",
-      "last_seen": "2026-12-10T13:05:18.190274+00:00",
+      "last_seen": "2026-12-24T06:32:43.989473+00:00",
       "score": 22,
       "flags": [
         "+9:no premine",
@@ -1706,7 +1707,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602281.0",
       "published": null,
       "first_seen": "2026-12-09T17:33:45.484804+00:00",
-      "last_seen": "2026-12-24T00:21:39.211033+00:00",
+      "last_seen": "2026-12-24T06:32:54.042991+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -1918,7 +1919,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-24T00:21:59.851288+00:00",
+      "checked": "2026-12-24T06:33:13.703019+00:00",
       "last_state_change": null
     },
     {
@@ -1926,7 +1927,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-24T00:21:51.840306+00:00",
+      "checked": "2026-12-24T06:33:05.693143+00:00",
       "last_state_change": null
     },
     {
@@ -1934,7 +1935,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-24T00:21:55.846252+00:00",
+      "checked": "2026-12-24T06:33:09.698268+00:00",
       "last_state_change": null
     }
   ]
