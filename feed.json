@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-24T06:47:23.726768+00:00",
+  "generated_at": "2026-12-24T14:25:32.431382+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -14,7 +14,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603909.0",
       "published": null,
       "first_seen": "2026-12-23T23:19:41.949283+00:00",
-      "last_seen": "2026-12-24T06:32:57.806593+00:00",
+      "last_seen": "2026-12-24T14:13:39.902205+00:00",
       "score": 29,
       "flags": [
         "+7:fair launch",
@@ -42,7 +42,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603906.0",
       "published": null,
       "first_seen": "2026-12-23T23:19:29.446901+00:00",
-      "last_seen": "2026-12-24T06:32:47.827440+00:00",
+      "last_seen": "2026-12-24T13:12:43.461004+00:00",
       "score": 22,
       "flags": [
         "+7:fair launch",
@@ -67,7 +67,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603893.0",
       "published": null,
       "first_seen": "2026-12-23T20:16:35.928657+00:00",
-      "last_seen": "2026-12-24T06:32:50.242014+00:00",
+      "last_seen": "2026-12-24T14:13:26.037694+00:00",
       "score": 16,
       "flags": [
         "+7:fair launch",
@@ -112,7 +112,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600514.0",
       "published": null,
       "first_seen": "2026-12-23T01:46:19.282264+00:00",
-      "last_seen": "2026-12-24T06:32:51.539914+00:00",
+      "last_seen": "2026-12-24T11:39:59.104929+00:00",
       "score": 55,
       "flags": [
         "+9:no premine",
@@ -146,7 +146,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603775.0",
       "published": null,
       "first_seen": "2026-12-22T20:37:57.992239+00:00",
-      "last_seen": "2026-12-24T06:32:58.849684+00:00",
+      "last_seen": "2026-12-24T14:13:40.974624+00:00",
       "score": 28,
       "flags": [
         "+2:launch",
@@ -263,7 +263,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5592284.0",
       "published": null,
       "first_seen": "2026-12-21T12:16:55.101471+00:00",
-      "last_seen": "2026-12-22T02:09:26.709556+00:00",
+      "last_seen": "2026-12-24T14:13:27.302574+00:00",
       "score": 42,
       "flags": [
         "+9:zero premine",
@@ -397,7 +397,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603540.0",
       "published": null,
       "first_seen": "2026-12-20T19:21:03.960509+00:00",
-      "last_seen": "2026-12-23T13:04:40.948336+00:00",
+      "last_seen": "2026-12-24T14:13:28.491360+00:00",
       "score": 45,
       "flags": [
         "+9:no premine",
@@ -416,14 +416,14 @@
         "+3:block reward",
         "+3:compute",
         "+2:post-quantum",
-        "+3:not listed",
         "+1:p2p",
         "-7:ico",
         "-8:dev fee",
         "-8:premine",
-        "+4:dated-launch"
+        "+4:dated-launch",
+        "+3:runnable-artifact"
       ],
-      "snippet": "BTCQ  Bitcoin Quantum Proof Bitcoin's rules, with post-quantum ML-DSA signatures from block 0 Mainnet is live since Sunday 20 December 2026, 16:00 UTC Website | Explorer | Pool | Download | GitHub | Discord | X What is BTCQ? BTCQ is a new blockchain built on Bitcoin Core v32.1. It keeps Bitcoin's rules: 21 million coins, 10-minute blocks, SHA-256d proof of work, halvings every 210,000 blocks. It replaces the signatures a quantum computer could break (ECDSA and Schnorr) with ML-DSA-65 , the post-quantum signature standardised by NIST in FIPS 204. Every output on the chain must be post-quantum, from the genesis block on. There are no legacy addresses to migrate and no exposed elliptic-curve p"
+      "snippet": "https://btcquantumproof.com/og-2026.png BTCQ  Bitcoin Quantum Proof Bitcoin's rules, with post-quantum ML-DSA signatures from block 0 Mainnet is live since Sunday 20 December 2026, 16:00 UTC Website | Explorer | Pool | Download | Exchange | Swap | GitHub | Discord | X What is BTCQ? BTCQ is a new blockchain built on Bitcoin Core v32.1. It keeps Bitcoin's rules: 21 million coins, 10-minute blocks, SHA-256d proof of work, halvings every 210,000 blocks. It replaces the signatures a quantum computer could break (ECDSA and Schnorr) with ML-DSA-65 , the post-quantum signature standardised by NIST in FIPS 204. Every output on the chain must be post-quantum, from the genesis block on. There are no l"
     },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
@@ -431,7 +431,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603494.0",
       "published": null,
       "first_seen": "2026-12-20T10:37:29.349657+00:00",
-      "last_seen": "2026-12-23T05:22:29.508867+00:00",
+      "last_seen": "2026-12-24T14:13:30.920029+00:00",
       "score": 35,
       "flags": [
         "+7:no presale",
@@ -635,7 +635,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2026-12-24T06:32:36.667435+00:00",
+      "last_seen": "2026-12-24T14:13:16.837203+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -778,7 +778,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-24T06:01:10.680454+00:00",
+      "last_seen": "2026-12-24T14:13:03.798023+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -823,7 +823,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603159.0",
       "published": null,
       "first_seen": "2026-12-16T23:23:08.805296+00:00",
-      "last_seen": "2026-12-24T06:32:52.777189+00:00",
+      "last_seen": "2026-12-24T10:08:10.542983+00:00",
       "score": 52,
       "flags": [
         "+9:no premine",
@@ -998,7 +998,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5594747.0",
       "published": null,
       "first_seen": "2026-12-15T00:42:08.367492+00:00",
-      "last_seen": "2026-12-24T06:32:40.368343+00:00",
+      "last_seen": "2026-12-24T14:13:22.508519+00:00",
       "score": 53,
       "flags": [
         "+9:no premine",
@@ -1292,7 +1292,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602609.0",
       "published": null,
       "first_seen": "2026-12-11T20:20:31.504846+00:00",
-      "last_seen": "2026-12-24T06:32:41.543612+00:00",
+      "last_seen": "2026-12-24T14:13:23.708864+00:00",
       "score": 36,
       "flags": [
         "+9:no premine",
@@ -1345,7 +1345,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-24T06:32:32.688799+00:00",
+      "last_seen": "2026-12-24T14:13:12.462559+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1362,7 +1362,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-24T06:32:32.693246+00:00",
+      "last_seen": "2026-12-24T14:13:12.465458+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1379,7 +1379,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-24T06:32:32.697493+00:00",
+      "last_seen": "2026-12-24T14:13:12.467298+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1396,7 +1396,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-24T06:32:32.701724+00:00",
+      "last_seen": "2026-12-24T14:13:12.469079+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1605,7 +1605,7 @@
       "url": "https://github.com/lumenluz/blokun",
       "published": "2026-12-10T07:09:13Z",
       "first_seen": "2026-12-17T20:22:07.249265+00:00",
-      "last_seen": "2026-12-24T04:59:35.757015+00:00",
+      "last_seen": "2026-12-24T14:13:03.798729+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -1666,7 +1666,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601297.0",
       "published": null,
       "first_seen": "2026-12-10T00:15:23.910096+00:00",
-      "last_seen": "2026-12-24T06:32:43.989473+00:00",
+      "last_seen": "2026-12-24T14:13:33.590025+00:00",
       "score": 22,
       "flags": [
         "+9:no premine",
@@ -1707,7 +1707,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602281.0",
       "published": null,
       "first_seen": "2026-12-09T17:33:45.484804+00:00",
-      "last_seen": "2026-12-24T06:32:54.042991+00:00",
+      "last_seen": "2026-12-24T09:07:12.789430+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -1919,7 +1919,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-24T06:33:13.703019+00:00",
+      "checked": "2026-12-24T14:13:55.880244+00:00",
       "last_state_change": null
     },
     {
@@ -1927,7 +1927,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-24T06:33:05.693143+00:00",
+      "checked": "2026-12-24T14:13:47.870357+00:00",
       "last_state_change": null
     },
     {
@@ -1935,7 +1935,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-24T06:33:09.698268+00:00",
+      "checked": "2026-12-24T14:13:51.875327+00:00",
       "last_state_change": null
     }
   ]
