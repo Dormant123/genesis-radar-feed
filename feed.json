@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-23T20:43:12.265601+00:00",
+  "generated_at": "2026-12-24T00:49:41.519757+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -9,12 +9,65 @@
   },
   "public_findings": [
     {
+      "source": "bitcointalk:Mining (Altcoins)",
+      "title": "[MINING] Blazar Bot Chain (BBC): post-quantum ProgPoW 0.9.4, 0% fee PPLNS pool",
+      "url": "https://bitcointalk.org/index.php?topic=5603909.0",
+      "published": null,
+      "first_seen": "2026-12-23T23:19:41.949283+00:00",
+      "last_seen": "2026-12-24T00:21:44.112756+00:00",
+      "score": 29,
+      "flags": [
+        "+7:fair launch",
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:launch",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+4:cpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+2:emission",
+        "+3:compute",
+        "+2:post-quantum",
+        "+2:otc",
+        "-8:team allocation",
+        "-8:dev fee",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "Disclosure: I build Blazar Bot Chain (BBC) and run the pool described below. Blazar Bot Chain (BBC) is an open-source (MIT) proof-of-work Layer 1 written in Rust, built for AI agents, bots and games. Mainnet beta went live on Dec 13, 2026, with no pre-mine, no dev fee and no team allocation, so everyone starts fair. Why BBC - Quantum-resistant by design: ML-DSA-65 (NIST FIPS 204) post-quantum signatures, SHA3-256 hashing, and QUIC peer connections with hybrid X25519MLKEM768 key exchange. - Hard cap: about 20.89 million BBC (20,892,001.25 BBC computed from the emission code), with no tail emission. The reward ramps up slowly over the first 86,400 blocks, then halves every 4.2 million blocks. "
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN][BBC] Blazar Bot Chain: post-quantum PoW L1 in Rust, fair launch, GPU + CPU",
+      "url": "https://bitcointalk.org/index.php?topic=5603906.0",
+      "published": null,
+      "first_seen": "2026-12-23T23:19:29.446901+00:00",
+      "last_seen": "2026-12-24T00:21:33.217835+00:00",
+      "score": 22,
+      "flags": [
+        "+7:fair launch",
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:launch",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+4:cpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+2:post-quantum",
+        "-8:team allocation",
+        "-8:dev fee",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "Disclosure: I build Blazar Bot Chain (BBC). Blazar Bot Chain (BBC) Blazar Bot Chain is an open-source (MIT) proof-of-work layer-1 written in Rust, built for AI agents, games, tokens and NFTs. Mainnet beta went live on December 13, 2026 at 4:00 PM PST (December 14, 00:00 UTC). Why it may interest you  Fair launch: no pre-mine, no team allocation, no dev fee. Everyone starts from mining.  Post-quantum signatures from day one: ML-DSA-65 (NIST FIPS 204) for accounts, node identity and channels, with SHA3-256 hashing.  GPU and CPU mining: ProgPoW 0.9.4 with a BBC-specific epoch seed, so it needs the BBC miner. GPUs are the practical choice. CPU mining is easy to start, slow to earn.  Open-sou"
+    },
+    {
       "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN][TESTNET] Quantaur (QAU) | Post-quantum from block 0 | RandomX (CPU)",
       "url": "https://bitcointalk.org/index.php?topic=5603893.0",
       "published": null,
       "first_seen": "2026-12-23T20:16:35.928657+00:00",
-      "last_seen": "2026-12-23T20:16:35.928657+00:00",
+      "last_seen": "2026-12-24T00:21:35.501413+00:00",
       "score": 16,
       "flags": [
         "+7:fair launch",
@@ -40,7 +93,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5595958.0",
       "published": null,
       "first_seen": "2026-12-23T05:52:48.890683+00:00",
-      "last_seen": "2026-12-23T20:16:44.687396+00:00",
+      "last_seen": "2026-12-23T23:50:11.615745+00:00",
       "score": 27,
       "flags": [
         "+5:genesis",
@@ -59,7 +112,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600514.0",
       "published": null,
       "first_seen": "2026-12-23T01:46:19.282264+00:00",
-      "last_seen": "2026-12-23T20:16:38.557815+00:00",
+      "last_seen": "2026-12-24T00:21:36.754629+00:00",
       "score": 51,
       "flags": [
         "+9:no premine",
@@ -92,7 +145,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603775.0",
       "published": null,
       "first_seen": "2026-12-22T20:37:57.992239+00:00",
-      "last_seen": "2026-12-23T20:16:48.846045+00:00",
+      "last_seen": "2026-12-24T00:21:45.134432+00:00",
       "score": 28,
       "flags": [
         "+2:launch",
@@ -316,7 +369,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600215.0",
       "published": null,
       "first_seen": "2026-12-20T22:57:54.592040+00:00",
-      "last_seen": "2026-12-23T20:16:43.476371+00:00",
+      "last_seen": "2026-12-24T00:21:41.573450+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -581,7 +634,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2026-12-23T20:16:28.415967+00:00",
+      "last_seen": "2026-12-24T00:21:23.225146+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -724,7 +777,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-23T20:15:12.057372+00:00",
+      "last_seen": "2026-12-24T00:21:10.593776+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -769,7 +822,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603159.0",
       "published": null,
       "first_seen": "2026-12-16T23:23:08.805296+00:00",
-      "last_seen": "2026-12-23T20:16:39.735317+00:00",
+      "last_seen": "2026-12-24T00:21:37.925358+00:00",
       "score": 52,
       "flags": [
         "+9:no premine",
@@ -1238,7 +1291,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602609.0",
       "published": null,
       "first_seen": "2026-12-11T20:20:31.504846+00:00",
-      "last_seen": "2026-12-23T20:16:32.219759+00:00",
+      "last_seen": "2026-12-24T00:21:26.939722+00:00",
       "score": 36,
       "flags": [
         "+9:no premine",
@@ -1291,7 +1344,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-23T20:16:24.377392+00:00",
+      "last_seen": "2026-12-24T00:21:19.179997+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1308,7 +1361,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-23T20:16:24.382831+00:00",
+      "last_seen": "2026-12-24T00:21:19.186231+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1325,7 +1378,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-23T20:16:24.387294+00:00",
+      "last_seen": "2026-12-24T00:21:19.192077+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1342,7 +1395,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-23T20:16:24.392625+00:00",
+      "last_seen": "2026-12-24T00:21:19.198405+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1551,7 +1604,7 @@
       "url": "https://github.com/lumenluz/blokun",
       "published": "2026-12-10T07:09:13Z",
       "first_seen": "2026-12-17T20:22:07.249265+00:00",
-      "last_seen": "2026-12-23T19:44:31.822256+00:00",
+      "last_seen": "2026-12-23T23:19:04.341448+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -1653,7 +1706,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602281.0",
       "published": null,
       "first_seen": "2026-12-09T17:33:45.484804+00:00",
-      "last_seen": "2026-12-23T20:16:40.989340+00:00",
+      "last_seen": "2026-12-24T00:21:39.211033+00:00",
       "score": 19,
       "flags": [
         "+9:no premine",
@@ -1855,44 +1908,6 @@
         "-7:ico"
       ],
       "snippet": "# AveraChain  One Chain. Everything Native. **What if you could mine a new blockchain without giving up your Bitcoin mining operations?** Hello, BitcoinTalk community! Over the past several months, I have been designing and developing AveraChain, a new independent blockchain built from scratch with an ambitious vision: to become the decentralized infrastructure for the next generation of blockchain builders. AveraChain is not a Bitcoin fork, another memecoin, or a token running on an existing blockchain. It is an independent Layer 1 protocol designed to bring an entire blockchain infrastructure into a single ecosystem. The Core is currently running in a local environment, undergoing securit"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] Filopow | GPU Mineable | Fair Launch | Smartnode Support",
-      "url": "https://bitcointalk.org/index.php?topic=5587690.0",
-      "published": null,
-      "first_seen": "2026-12-08T09:11:03.903993+00:00",
-      "last_seen": "2026-12-08T17:26:00.982636+00:00",
-      "score": 18,
-      "flags": [
-        "+7:fair launch",
-        "+5:genesis",
-        "+2:launch",
-        "+2:pow",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "-8:dev fee",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "FILOPOW ($FPOW) Fair-launch KawPoW PoW coin with Dash-class smartnodes Genesis: 07 July 2026, 13:00 UTC Part of the FILO ecosystem . GPU-mined KawPoW , Dash-class smartnodes with ChainLocks (51%-attack immune) and InstantSend . Time-locked fair launch  nobody can mine before genesis, every coin comes from block 1. ⏱ Fair launch The chain is time-locked. Download the wallet, prep your rig or smartnode, and everyone starts together at 13:00 UTC on 07 July 2026. 📊 Key facts Ticker: FPOW Algorithm: KawPoW (GPU, ASIC-resistant) Block time: 60 seconds Block reward: 5 FPOW Halving: ~4 years Max supply: 21,000,000 Address prefix: F Smartnode collateral: 5,000 FPOW (locked, not spent) 💰 Reward split"
-    },
-    {
-      "source": "github-events",
-      "title": "btxchain/btx: IssueCommentEvent 22659101247",
-      "url": "https://github.com/btxchain/btx#event-22659101247",
-      "published": "2026-12-08T08:49:56Z",
-      "first_seen": "2026-12-08T09:10:39.920872+00:00",
-      "last_seen": "2026-12-08T11:14:51.203986+00:00",
-      "score": 13,
-      "flags": [
-        "+5:mainnet",
-        "+2:miner",
-        "+2:mining",
-        "+2:privacy",
-        "+2:otc"
-      ],
-      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/btxchain/btx/issues/1165\", \"repository_url\": \"https://api.github.com/repos/btxchain/btx\", \"labels_url\": \"https://api.github.com/repos/btxchain/btx/issues/1165/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/btxchain/btx/issues/1165/comments\", \"events_url\": \"https://api.github.com/repos/btxchain/btx/issues/1165/events\", \"html_url\": \"https://github.com/btxchain/btx/pull/1165\", \"id\": 6817570315, \"node_id\": \"PR_kwDOR8Ja_88AAAABUdN4xg\", \"number\": 1165, \"title\": \"doc: fix the build guides and two contrib READMEs that no longer match the code\", \"user\": {\"login\": \"Jpp-matata\", \"id\": 316162885, \"node_id\": \"U_kgDOEthDRQ"
     }
   ],
   "announcement_backtraces": [],
@@ -1903,7 +1918,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-23T20:17:08.620826+00:00",
+      "checked": "2026-12-24T00:21:59.851288+00:00",
       "last_state_change": null
     },
     {
@@ -1911,7 +1926,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-23T20:17:00.612719+00:00",
+      "checked": "2026-12-24T00:21:51.840306+00:00",
       "last_state_change": null
     },
     {
@@ -1919,7 +1934,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-23T20:17:04.618593+00:00",
+      "checked": "2026-12-24T00:21:55.846252+00:00",
       "last_state_change": null
     }
   ]
