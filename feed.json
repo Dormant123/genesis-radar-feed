@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-25T18:55:55.650316+00:00",
+  "generated_at": "2026-12-25T23:13:57.646565+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,65 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN][TESTNET] ZOKA QUANTIC | Private STARK L1 | RandomX | Mainnet Q1 2027",
+      "url": "https://bitcointalk.org/index.php?topic=5585545.0",
+      "published": null,
+      "first_seen": "2026-12-25T23:06:12.057342+00:00",
+      "last_seen": "2026-12-25T23:06:12.057342+00:00",
+      "score": 24,
+      "flags": [
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:launch",
+        "+1:testnet",
+        "+4:proof of work",
+        "+2:pow",
+        "+4:cpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+2:storage",
+        "+2:privacy",
+        "+2:post-quantum",
+        "+1:p2p",
+        "-8:treasury allocation",
+        "-5:points",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "ZOKA QUANTIC PRIVATE BY DESIGN. POWERED BY ZERO KNOWLEDGE. Independent Layer 1 | STARK Proofs | Post-Quantum Cryptography | RandomX PUBLIC TESTNET v3 LIVE  MAINNET TARGET: Q1 2027 Website | Explorer | GitHub | X | Discord Development update  December 25, 2026 01. WHAT IS ZOKA QUANTIC? Zoka Quantic is an independent Layer 1 blockchain written in Rust, combining private-by-default transactions, STARK zero-knowledge proofs, post-quantum cryptographic components and CPU-accessible Proof of Work. Our objective is to build a network where financial privacy is a fundamental protocol property rather than an optional feature.  Shielded payments by default  Self-custodial wallets  Transparent zer"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "ANN] Internet Money (IMN) | Quantum-safe wallets | GPU mined | No premine",
+      "url": "https://bitcointalk.org/index.php?topic=5604121.0",
+      "published": null,
+      "first_seen": "2026-12-25T21:02:43.492151+00:00",
+      "last_seen": "2026-12-25T23:06:08.413127+00:00",
+      "score": 12,
+      "flags": [
+        "+9:no premine",
+        "+5:genesis",
+        "+2:launch",
+        "+4:proof-of-work",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+2:emission",
+        "+2:post-quantum",
+        "+3:no exchange",
+        "+1:p2p",
+        "-8:presale",
+        "-7:ico",
+        "-8:premine"
+      ],
+      "snippet": "[ANN] Internet Money (IMN) | Quantum-safe wallets | GPU mined | No premine | 1 Jan 2027 Internet Money (IMN) Quantum-safe money, mined with graphics cards Main network starts 1 January 2027, 00:00 UTC Website | Source code | Whitepaper | Explorer | Discord What it is A new proof-of-work coin written from scratch in Rust. It launches doing one thing: sending and receiving money. Every wallet has two locks. A normal address needs an Ed25519 signature and a SQIsign signature to spend. SQIsign is a post-quantum scheme in NIST's standardisation process, with the smallest keys and signatures of its kind. If one of the two is ever broken, the other still protects your coins. A quantum-safe spend ta"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN][SVK] Solvrik  RandomX (rx/0) CPU Coin | 64 SVK / 120s | Fair Launch",
       "url": "https://bitcointalk.org/index.php?topic=5604039.0",
       "published": null,
       "first_seen": "2026-12-25T07:41:44.476268+00:00",
-      "last_seen": "2026-12-25T18:29:49.000200+00:00",
+      "last_seen": "2026-12-25T18:59:57.436609+00:00",
       "score": 25,
       "flags": [
         "+7:fair launch",
@@ -97,7 +151,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603909.0",
       "published": null,
       "first_seen": "2026-12-23T23:19:41.949283+00:00",
-      "last_seen": "2026-12-25T18:29:56.436197+00:00",
+      "last_seen": "2026-12-25T23:06:30.654936+00:00",
       "score": 29,
       "flags": [
         "+7:fair launch",
@@ -125,7 +179,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603906.0",
       "published": null,
       "first_seen": "2026-12-23T23:19:29.446901+00:00",
-      "last_seen": "2026-12-25T18:29:47.940915+00:00",
+      "last_seen": "2026-12-25T23:06:23.140043+00:00",
       "score": 22,
       "flags": [
         "+7:fair launch",
@@ -150,7 +204,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603893.0",
       "published": null,
       "first_seen": "2026-12-23T20:16:35.928657+00:00",
-      "last_seen": "2026-12-25T18:29:51.638899+00:00",
+      "last_seen": "2026-12-25T23:06:27.072917+00:00",
       "score": 16,
       "flags": [
         "+7:fair launch",
@@ -229,7 +283,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603775.0",
       "published": null,
       "first_seen": "2026-12-22T20:37:57.992239+00:00",
-      "last_seen": "2026-12-25T18:29:57.512526+00:00",
+      "last_seen": "2026-12-25T23:06:31.694053+00:00",
       "score": 28,
       "flags": [
         "+2:launch",
@@ -295,7 +349,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603687.0",
       "published": null,
       "first_seen": "2026-12-22T02:40:58.892796+00:00",
-      "last_seen": "2026-12-25T18:29:38.674801+00:00",
+      "last_seen": "2026-12-25T23:06:10.802620+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -346,7 +400,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5592284.0",
       "published": null,
       "first_seen": "2026-12-21T12:16:55.101471+00:00",
-      "last_seen": "2026-12-25T18:29:46.888429+00:00",
+      "last_seen": "2026-12-25T23:06:21.948462+00:00",
       "score": 42,
       "flags": [
         "+9:zero premine",
@@ -373,7 +427,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603589.0",
       "published": null,
       "first_seen": "2026-12-21T09:13:42.175580+00:00",
-      "last_seen": "2026-12-25T18:29:37.493419+00:00",
+      "last_seen": "2026-12-25T23:06:09.643861+00:00",
       "score": 16,
       "flags": [
         "+9:no premine",
@@ -481,7 +535,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603540.0",
       "published": null,
       "first_seen": "2026-12-20T19:21:03.960509+00:00",
-      "last_seen": "2026-12-25T18:29:39.876071+00:00",
+      "last_seen": "2026-12-25T23:06:16.785037+00:00",
       "score": 45,
       "flags": [
         "+9:no premine",
@@ -515,7 +569,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603494.0",
       "published": null,
       "first_seen": "2026-12-20T10:37:29.349657+00:00",
-      "last_seen": "2026-12-25T18:29:43.096282+00:00",
+      "last_seen": "2026-12-25T23:06:17.953045+00:00",
       "score": 35,
       "flags": [
         "+7:no presale",
@@ -719,7 +773,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2026-12-25T18:29:32.202017+00:00",
+      "last_seen": "2026-12-25T23:06:04.753634+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -862,7 +916,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-25T18:29:16.884890+00:00",
+      "last_seen": "2026-12-25T23:05:47.033696+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -1204,7 +1258,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600546.0",
       "published": null,
       "first_seen": "2026-12-13T05:02:39.310962+00:00",
-      "last_seen": "2026-12-21T10:46:00.742677+00:00",
+      "last_seen": "2026-12-25T23:06:13.310086+00:00",
       "score": 38,
       "flags": [
         "+9:no premine",
@@ -1274,7 +1328,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602679.0",
       "published": null,
       "first_seen": "2026-12-12T16:47:25.516116+00:00",
-      "last_seen": "2026-12-23T10:30:38.953965+00:00",
+      "last_seen": "2026-12-25T23:06:14.543864+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -1376,7 +1430,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602609.0",
       "published": null,
       "first_seen": "2026-12-11T20:20:31.504846+00:00",
-      "last_seen": "2026-12-25T18:29:52.810762+00:00",
+      "last_seen": "2026-12-25T22:36:14.481262+00:00",
       "score": 36,
       "flags": [
         "+9:no premine",
@@ -1429,7 +1483,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-25T18:29:28.252238+00:00",
+      "last_seen": "2026-12-25T23:06:00.863806+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1446,7 +1500,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-25T18:29:28.254904+00:00",
+      "last_seen": "2026-12-25T23:06:00.868079+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1463,7 +1517,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-25T18:29:28.258471+00:00",
+      "last_seen": "2026-12-25T23:06:00.871841+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1480,7 +1534,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-25T18:29:28.262353+00:00",
+      "last_seen": "2026-12-25T23:06:00.875639+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1643,7 +1697,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602424.0",
       "published": null,
       "first_seen": "2026-12-10T14:37:28.607953+00:00",
-      "last_seen": "2026-12-25T17:58:57.277309+00:00",
+      "last_seen": "2026-12-25T19:30:12.617286+00:00",
       "score": 40,
       "flags": [
         "+9:no premine",
@@ -1875,51 +1929,6 @@
         "+3:runnable-artifact"
       ],
       "snippet": "[POW] Kryvon  Post-Quantum Proof-of-Work Blockchain | SQIsign Hi everyone, I would like to introduce Kryvon (KRVN) , a new Proof-of-Work blockchain focused on post-quantum cryptography. Kryvon aims to explore a Bitcoin alternative using post-quantum signatures while maintaining a lightweight UTXO-based architecture. Key Features Post-Quantum Signatures: Uses SQIsign, an isogeny-based post-quantum signature scheme. Compact Signatures: Approximately 200 bytes per signature and 83 bytes per public key. Proof-of-Work: Uses Eaglesong as its mining algorithm. UTXO Architecture: Based on the UTXO transaction model. Open Participation: Anyone can run a node and explore the network. Mining Specifica"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] 8TC | SHA-256 | Merged with BCH | 30s blocks | No premine",
-      "url": "https://bitcointalk.org/index.php?topic=5602222.0",
-      "published": null,
-      "first_seen": "2026-12-09T07:15:43.533239+00:00",
-      "last_seen": "2026-12-14T02:07:28.156948+00:00",
-      "score": 33,
-      "flags": [
-        "+9:no premine",
-        "+6:no ico",
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:launch",
-        "+4:proof of work",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+1:p2p",
-        "-7:ico",
-        "-8:premine",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "8TC  a SHA-256 coin in the B0RG family, merge mined with Bitcoin Cash b0rgcoin.com What is 8TC? 8TC is a new proof-of-work coin from the B0RG Collective. The node is built from Bitcoin Core 29.1 with Namecoin's merge-mining (AuxPoW) code. It uses SHA-256 proof of work and is merge mined with Bitcoin Cash, so SHA-256 miners such as Bitaxes and Bitcoin or Bitcoin Cash ASICs can mine 8TC alongside BCH: the same work counts for both chains. Mainnet launched December 8, 2026, 11:16 PM CST. Specs Ticker: 8TC Algorithm: SHA-256 (SHA256d), AuxPoW merge mined with Bitcoin Cash AuxPoW chain ID: 0x0838 (2104) Block time: 30 seconds Block reward: 1,750 8TC, halving every 2,000,000 blocks (~1.9 years) M"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] [XNV] NERVA: 'Cryptonight adaptive' algo CPU mining GPU/NH/ASIC resistant",
-      "url": "https://bitcointalk.org/index.php?topic=4312695.0",
-      "published": null,
-      "first_seen": "2026-12-09T06:44:38.992187+00:00",
-      "last_seen": "2026-12-10T18:13:13.758627+00:00",
-      "score": 15,
-      "flags": [
-        "+2:launch",
-        "+2:pow",
-        "+4:cpu mining",
-        "+2:mining",
-        "+3:block reward",
-        "+2:emission"
-      ],
-      "snippet": "The original NERVA announcement is here: https://bitcointalk.org/index.php?topic=3464367.0 I am a NERVA community member that created this thread to provide a presence on Bitcointalk for this coin with up-to-date information and links. I strongly suggest joining the Discord to keep up with the latest news about NERVA and to join the NERVA community. DISCLAIMER: This thread is for information purposes only. It is not investment advice. I take no responsibility for the use of any of the links provided, nor do I take any responsibility for any download and/or the use of any software. APR. 21 / 2022 maintenance update: Cleaned up dead links - added new website, github links etc. Reminder to foll"
     }
   ],
   "announcement_backtraces": [],
@@ -1930,7 +1939,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-25T18:30:12.297258+00:00",
+      "checked": "2026-12-25T23:06:47.592306+00:00",
       "last_state_change": null
     },
     {
@@ -1938,7 +1947,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-25T18:30:04.288569+00:00",
+      "checked": "2026-12-25T23:06:39.582826+00:00",
       "last_state_change": null
     },
     {
@@ -1946,7 +1955,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-25T18:30:08.292618+00:00",
+      "checked": "2026-12-25T23:06:43.587678+00:00",
       "last_state_change": null
     }
   ]
