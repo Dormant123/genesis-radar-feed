@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-26T15:50:18.659706+00:00",
+  "generated_at": "2026-12-26T19:43:22.007032+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,38 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN][BVX][PoW] Brelvox  KawPow GPU PoW | 50s blocks | 72 BVX | Fair launch",
+      "url": "https://bitcointalk.org/index.php?topic=5604202.0",
+      "published": null,
+      "first_seen": "2026-12-26T19:38:54.268873+00:00",
+      "last_seen": "2026-12-26T19:38:54.268873+00:00",
+      "score": 29,
+      "flags": [
+        "+9:no premine",
+        "+7:fair launch",
+        "+2:launch",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+4:gpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+2:emission",
+        "+1:p2p",
+        "-8:dev fee",
+        "-8:premine",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "BRELVOX [BVX] KawPow GPU proof of work · 50-second blocks · 72 BVX per block · no premine Source · Whitepaper · Wallet v0.1.0 · Emission · Mining Brelvox (BVX) is a GPU proof-of-work coin that uses KawPow (ProgPoW 0.9.4 with Keccak-f800). A block is targeted every 50 seconds and pays 72 BVX, all of it to the miner. Every BVX is mined from block 1, and the reward halves every 1,261,440 blocks, which is exactly two years. Specification Parameter Value Algorithm KawPow (ProgPoW 0.9.4 + Keccak-f800), GPU DAG epoch 7,500 blocks (~4.34 days), epoch-0 DAG ~1.00 GiB Block time 50 seconds (1,728 blocks/day) Block reward 72 BVX, 100% to the miner Halving every 1,261,440 blocks (2.00 years) Max supply "
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN][FND][PoW] Fendral - RandomX CPU PoW | 48 FND / 90s | Fair Launch",
       "url": "https://bitcointalk.org/index.php?topic=5604151.0",
       "published": null,
       "first_seen": "2026-12-26T07:50:38.157436+00:00",
-      "last_seen": "2026-12-26T15:31:23.059529+00:00",
+      "last_seen": "2026-12-26T19:39:06.075216+00:00",
       "score": 31,
       "flags": [
         "+7:fair launch",
@@ -43,7 +70,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5585545.0",
       "published": null,
       "first_seen": "2026-12-25T23:06:12.057342+00:00",
-      "last_seen": "2026-12-26T15:31:25.465864+00:00",
+      "last_seen": "2026-12-26T19:39:08.512635+00:00",
       "score": 24,
       "flags": [
         "+5:mainnet",
@@ -71,7 +98,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604121.0",
       "published": null,
       "first_seen": "2026-12-25T21:02:43.492151+00:00",
-      "last_seen": "2026-12-26T15:31:13.230425+00:00",
+      "last_seen": "2026-12-26T19:38:49.149747+00:00",
       "score": 12,
       "flags": [
         "+9:no premine",
@@ -180,7 +207,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603909.0",
       "published": null,
       "first_seen": "2026-12-23T23:19:41.949283+00:00",
-      "last_seen": "2026-12-26T15:31:31.644285+00:00",
+      "last_seen": "2026-12-26T19:39:13.459242+00:00",
       "score": 29,
       "flags": [
         "+7:fair launch",
@@ -233,7 +260,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603893.0",
       "published": null,
       "first_seen": "2026-12-23T20:16:35.928657+00:00",
-      "last_seen": "2026-12-26T15:31:20.563381+00:00",
+      "last_seen": "2026-12-26T19:39:04.998704+00:00",
       "score": 16,
       "flags": [
         "+7:fair launch",
@@ -312,7 +339,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603775.0",
       "published": null,
       "first_seen": "2026-12-22T20:37:57.992239+00:00",
-      "last_seen": "2026-12-26T15:31:32.730681+00:00",
+      "last_seen": "2026-12-26T19:39:14.536919+00:00",
       "score": 28,
       "flags": [
         "+2:launch",
@@ -378,7 +405,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603687.0",
       "published": null,
       "first_seen": "2026-12-22T02:40:58.892796+00:00",
-      "last_seen": "2026-12-26T15:31:15.705585+00:00",
+      "last_seen": "2026-12-26T19:38:53.227694+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -429,7 +456,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5592284.0",
       "published": null,
       "first_seen": "2026-12-21T12:16:55.101471+00:00",
-      "last_seen": "2026-12-26T08:21:31.919307+00:00",
+      "last_seen": "2026-12-26T19:38:55.637689+00:00",
       "score": 42,
       "flags": [
         "+9:zero premine",
@@ -456,7 +483,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603589.0",
       "published": null,
       "first_seen": "2026-12-21T09:13:42.175580+00:00",
-      "last_seen": "2026-12-26T15:31:14.509856+00:00",
+      "last_seen": "2026-12-26T19:38:52.075933+00:00",
       "score": 16,
       "flags": [
         "+9:no premine",
@@ -564,7 +591,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603540.0",
       "published": null,
       "first_seen": "2026-12-20T19:21:03.960509+00:00",
-      "last_seen": "2026-12-26T15:31:19.520383+00:00",
+      "last_seen": "2026-12-26T19:39:03.790309+00:00",
       "score": 45,
       "flags": [
         "+9:no premine",
@@ -802,7 +829,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2026-12-26T15:31:04.637541+00:00",
+      "last_seen": "2026-12-26T19:38:45.325382+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -945,7 +972,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-26T15:30:46.905830+00:00",
+      "last_seen": "2026-12-26T18:36:31.126667+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -963,7 +990,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602875.0",
       "published": null,
       "first_seen": "2026-12-16T23:54:27.411096+00:00",
-      "last_seen": "2026-12-20T20:53:40.601224+00:00",
+      "last_seen": "2026-12-26T19:38:59.474246+00:00",
       "score": 43,
       "flags": [
         "+9:no premine",
@@ -1117,7 +1144,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602010.0",
       "published": null,
       "first_seen": "2026-12-16T01:18:56.334253+00:00",
-      "last_seen": "2026-12-26T15:31:17.013977+00:00",
+      "last_seen": "2026-12-26T19:39:00.783904+00:00",
       "score": 53,
       "flags": [
         "+9:no premine",
@@ -1287,7 +1314,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600546.0",
       "published": null,
       "first_seen": "2026-12-13T05:02:39.310962+00:00",
-      "last_seen": "2026-12-26T15:31:26.729538+00:00",
+      "last_seen": "2026-12-26T17:04:04.210881+00:00",
       "score": 38,
       "flags": [
         "+9:no premine",
@@ -1357,7 +1384,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602679.0",
       "published": null,
       "first_seen": "2026-12-12T16:47:25.516116+00:00",
-      "last_seen": "2026-12-26T15:31:22.026528+00:00",
+      "last_seen": "2026-12-26T19:38:57.008629+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -1512,7 +1539,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-26T15:31:00.680767+00:00",
+      "last_seen": "2026-12-26T19:38:41.299493+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1529,7 +1556,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-26T15:31:00.685303+00:00",
+      "last_seen": "2026-12-26T19:38:41.303556+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1546,7 +1573,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-26T15:31:00.689550+00:00",
+      "last_seen": "2026-12-26T19:38:41.307025+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1563,7 +1590,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-26T15:31:00.693953+00:00",
+      "last_seen": "2026-12-26T19:38:41.310511+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1686,7 +1713,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601717.0",
       "published": null,
       "first_seen": "2026-12-10T19:45:49.727998+00:00",
-      "last_seen": "2026-12-21T12:17:12.840922+00:00",
+      "last_seen": "2026-12-26T19:38:50.478920+00:00",
       "score": 24,
       "flags": [
         "+5:mainnet",
@@ -1726,7 +1753,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602424.0",
       "published": null,
       "first_seen": "2026-12-10T14:37:28.607953+00:00",
-      "last_seen": "2026-12-25T19:30:12.617286+00:00",
+      "last_seen": "2026-12-26T19:38:58.271671+00:00",
       "score": 40,
       "flags": [
         "+9:no premine",
@@ -1917,28 +1944,6 @@
         "+4:dated-launch"
       ],
       "snippet": "AURA CORE Built for the Post-Quantum Era INTRODUCTION AURA is an open-source cryptocurrency built on Bitcoin Core, designed around post-quantum cryptography and accessible CPU mining. TECHNICAL SPECIFICATIONS Algorithm: RandomX (rx/0) Maximum supply: 70,000,000 AURA Block time: 2.5 minutes Initial reward: 40 AURA Halving: Every 875,000 blocks Coinbase maturity: 400 blocks Signatures: ML-DSA-65 Network encryption: BIP324 + ML-KEM-768 Premine: Zero ICO: None DEVELOPMENT FUND 10% of block rewards during the first emission era is allocated to a public 2-of-3 post-quantum multisignature development fund. TARGET MAINNET LAUNCH 14 December 2026 13:30 UTC | 7:00 PM IST Subject to testnet results and"
-    },
-    {
-      "source": "bitcointalk:Mining (Altcoins)",
-      "title": "[POW] Quidcoin (QDC)  Post-Quantum Signatures | RandomX CPU Mining |",
-      "url": "https://bitcointalk.org/index.php?topic=5602219.0",
-      "published": null,
-      "first_seen": "2026-12-09T13:58:47.645428+00:00",
-      "last_seen": "2026-12-09T20:40:05.134270+00:00",
-      "score": 13,
-      "flags": [
-        "+9:no premine",
-        "+2:pow",
-        "+4:cpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+2:emission",
-        "+2:post-quantum",
-        "-8:dev fee",
-        "-5:points",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "**What it is** Quidcoin is a Bitcoin Core fork in which every coin is locked by a post-quantum signature from block 1. The name comes from *quid pro quo*: something for something. There's no company, no team wallet and no roadmap of promises. The chain runs, and you can mine it. **Why it is different** - **Safest post-quantum choice:** SLH-DSA-256s (NIST FIPS 205, Level 5). It relies only on hash functions, with no new maths to trust. Lattice and isogeny schemes give smaller signatures but rest on younger assumptions. - **Home CPU mining:** RandomX. No ASIC exists for it, and a normal PC can take part. - **Fair:** no premine, no admin keys, no dev fee, no checkpoints. - **Simple:** Bitcoin U"
     }
   ],
   "announcement_backtraces": [],
@@ -1949,7 +1954,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-26T15:31:52.726921+00:00",
+      "checked": "2026-12-26T19:39:28.011285+00:00",
       "last_state_change": null
     },
     {
@@ -1957,7 +1962,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-26T15:31:44.717439+00:00",
+      "checked": "2026-12-26T19:39:20.001228+00:00",
       "last_state_change": null
     },
     {
@@ -1965,7 +1970,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-26T15:31:48.722421+00:00",
+      "checked": "2026-12-26T19:39:24.006488+00:00",
       "last_state_change": null
     }
   ]
