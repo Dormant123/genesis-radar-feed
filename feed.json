@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-26T19:43:22.007032+00:00",
+  "generated_at": "2026-12-26T22:59:53.646916+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,35 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[Pre-ANN] (LAVA) LavaCore - post quantum HDD/SSD blockchain (PoC mining)",
+      "url": "https://bitcointalk.org/index.php?topic=5604208.0",
+      "published": null,
+      "first_seen": "2026-12-26T21:42:04.392844+00:00",
+      "last_seen": "2026-12-26T22:44:57.594933+00:00",
+      "score": 20,
+      "flags": [
+        "+2:launch",
+        "+2:open source",
+        "+4:proof of work",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+2:storage",
+        "+2:post-quantum",
+        "+1:decentralized",
+        "+5:pre-ann",
+        "-8:premine",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "Lava Core (LAVA) Decentralized and post-quantum SSD/HDD Mining  Proof of Capacity Storage-based blockchain with a focus on energy efficiency and post-quantum security. Project Overview Lava Core is an independent cryptocurrency project based on Proof of Capacity (PoC). It uses SSD/HDD storage and pre-generated plot files for mining instead of continuous high-performance computational work. The goal is to make mining accessible using standard storage hardware while maintaining decentralized block production. Why Lava Core? Feature Description HDD-Based Mining Participate in blockchain consensus using available disk storage. Energy Efficiency Reduce continuous computational requirements compa"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN][BVX][PoW] Brelvox  KawPow GPU PoW | 50s blocks | 72 BVX | Fair launch",
       "url": "https://bitcointalk.org/index.php?topic=5604202.0",
       "published": null,
       "first_seen": "2026-12-26T19:38:54.268873+00:00",
-      "last_seen": "2026-12-26T19:38:54.268873+00:00",
+      "last_seen": "2026-12-26T21:11:27.830564+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -41,7 +65,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604151.0",
       "published": null,
       "first_seen": "2026-12-26T07:50:38.157436+00:00",
-      "last_seen": "2026-12-26T19:39:06.075216+00:00",
+      "last_seen": "2026-12-26T22:45:07.277217+00:00",
       "score": 31,
       "flags": [
         "+7:fair launch",
@@ -70,7 +94,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5585545.0",
       "published": null,
       "first_seen": "2026-12-25T23:06:12.057342+00:00",
-      "last_seen": "2026-12-26T19:39:08.512635+00:00",
+      "last_seen": "2026-12-26T21:42:17.730462+00:00",
       "score": 24,
       "flags": [
         "+5:mainnet",
@@ -98,7 +122,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604121.0",
       "published": null,
       "first_seen": "2026-12-25T21:02:43.492151+00:00",
-      "last_seen": "2026-12-26T19:38:49.149747+00:00",
+      "last_seen": "2026-12-26T22:44:52.710961+00:00",
       "score": 12,
       "flags": [
         "+9:no premine",
@@ -207,7 +231,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603909.0",
       "published": null,
       "first_seen": "2026-12-23T23:19:41.949283+00:00",
-      "last_seen": "2026-12-26T19:39:13.459242+00:00",
+      "last_seen": "2026-12-26T22:45:13.401504+00:00",
       "score": 29,
       "flags": [
         "+7:fair launch",
@@ -260,7 +284,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603893.0",
       "published": null,
       "first_seen": "2026-12-23T20:16:35.928657+00:00",
-      "last_seen": "2026-12-26T19:39:04.998704+00:00",
+      "last_seen": "2026-12-26T22:45:06.221555+00:00",
       "score": 16,
       "flags": [
         "+7:fair launch",
@@ -339,7 +363,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603775.0",
       "published": null,
       "first_seen": "2026-12-22T20:37:57.992239+00:00",
-      "last_seen": "2026-12-26T19:39:14.536919+00:00",
+      "last_seen": "2026-12-26T22:45:14.440897+00:00",
       "score": 28,
       "flags": [
         "+2:launch",
@@ -405,7 +429,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603687.0",
       "published": null,
       "first_seen": "2026-12-22T02:40:58.892796+00:00",
-      "last_seen": "2026-12-26T19:38:53.227694+00:00",
+      "last_seen": "2026-12-26T20:09:36.004604+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -456,14 +480,13 @@
       "url": "https://bitcointalk.org/index.php?topic=5592284.0",
       "published": null,
       "first_seen": "2026-12-21T12:16:55.101471+00:00",
-      "last_seen": "2026-12-26T19:38:55.637689+00:00",
-      "score": 42,
+      "last_seen": "2026-12-26T22:44:56.553577+00:00",
+      "score": 43,
       "flags": [
         "+9:zero premine",
         "+6:no ico",
         "+5:mainnet",
         "+5:genesis",
-        "+2:launch",
         "+4:proof-of-work",
         "+2:pow",
         "+4:cpu mining",
@@ -473,9 +496,10 @@
         "+2:privacy",
         "+2:post-quantum",
         "+1:p2p",
-        "-7:ico"
+        "-7:ico",
+        "+3:runnable-artifact"
       ],
-      "snippet": "SHEAR (SHE)  SHE is private MAINNET IS LIVE  launched 21 December 2026 at 12:00 UTC. CPU-mined proof-of-work. Amounts, coins, receivers, claims, and votes stay off the public record. What Shear is A proof-of-work chain written from scratch for people who want their money to stay quiet about what they do with it. Mine it on the CPU you already own. Zero premine (0 SHE at mainnet genesis) , no founder reward, no ICO, no airdrop, and the developers don't sell SHE. Every coin is either mined or created by the Reserve's fixed protocol rules. Post-Quantum Privacy by Default  Live from Block One Shear runs on a hash-only, post-quantum stack under Shear's Quantum-Immune Ledger Locks , removing el"
+      "snippet": "SHEAR (SHE): SHE is private MAINNET IS LIVE since 21 December 2026, 12:00 UTC. CPU-mined proof-of-work. Amounts, notes, receivers, claims and votes stay off the public record. Wallet update, 26 December 2026: please move to version 11.3.2 If you restored a wallet from an older backup, SHE sent to a private code may not have shown. It was never lost, and 11.3.2 finds it. Save a fresh backup first. Your balance is hidden for some minutes while the wallet checks older blocks. Download from GitHub or from our own Git server POOLS Pick any of them. The chain itself works out what every miner is due, so no pool ever holds your SHE. More pools make Shear stronger. 1. Shear Pool (run by the Shear te"
     },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
@@ -483,7 +507,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603589.0",
       "published": null,
       "first_seen": "2026-12-21T09:13:42.175580+00:00",
-      "last_seen": "2026-12-26T19:38:52.075933+00:00",
+      "last_seen": "2026-12-26T22:44:55.282160+00:00",
       "score": 16,
       "flags": [
         "+9:no premine",
@@ -591,7 +615,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603540.0",
       "published": null,
       "first_seen": "2026-12-20T19:21:03.960509+00:00",
-      "last_seen": "2026-12-26T19:39:03.790309+00:00",
+      "last_seen": "2026-12-26T22:45:05.164231+00:00",
       "score": 45,
       "flags": [
         "+9:no premine",
@@ -829,7 +853,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2026-12-26T19:38:45.325382+00:00",
+      "last_seen": "2026-12-26T22:44:49.114776+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -972,7 +996,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-26T18:36:31.126667+00:00",
+      "last_seen": "2026-12-26T22:44:31.535189+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -990,7 +1014,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602875.0",
       "published": null,
       "first_seen": "2026-12-16T23:54:27.411096+00:00",
-      "last_seen": "2026-12-26T19:38:59.474246+00:00",
+      "last_seen": "2026-12-26T22:45:01.261262+00:00",
       "score": 43,
       "flags": [
         "+9:no premine",
@@ -1144,7 +1168,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602010.0",
       "published": null,
       "first_seen": "2026-12-16T01:18:56.334253+00:00",
-      "last_seen": "2026-12-26T19:39:00.783904+00:00",
+      "last_seen": "2026-12-26T22:45:02.551897+00:00",
       "score": 53,
       "flags": [
         "+9:no premine",
@@ -1384,7 +1408,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602679.0",
       "published": null,
       "first_seen": "2026-12-12T16:47:25.516116+00:00",
-      "last_seen": "2026-12-26T19:38:57.008629+00:00",
+      "last_seen": "2026-12-26T22:44:58.842182+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -1539,7 +1563,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-26T19:38:41.299493+00:00",
+      "last_seen": "2026-12-26T22:44:45.112867+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1556,7 +1580,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-26T19:38:41.303556+00:00",
+      "last_seen": "2026-12-26T22:44:45.117014+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1573,7 +1597,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-26T19:38:41.307025+00:00",
+      "last_seen": "2026-12-26T22:44:45.120428+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1590,7 +1614,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-26T19:38:41.310511+00:00",
+      "last_seen": "2026-12-26T22:44:45.124916+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1713,7 +1737,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601717.0",
       "published": null,
       "first_seen": "2026-12-10T19:45:49.727998+00:00",
-      "last_seen": "2026-12-26T19:38:50.478920+00:00",
+      "last_seen": "2026-12-26T22:44:54.001596+00:00",
       "score": 24,
       "flags": [
         "+5:mainnet",
@@ -1753,7 +1777,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602424.0",
       "published": null,
       "first_seen": "2026-12-10T14:37:28.607953+00:00",
-      "last_seen": "2026-12-26T19:38:58.271671+00:00",
+      "last_seen": "2026-12-26T22:45:00.074420+00:00",
       "score": 40,
       "flags": [
         "+9:no premine",
@@ -1919,31 +1943,6 @@
         "+3:runnable-artifact"
       ],
       "snippet": "Bitcoin-03 (BTC03) A fork of Bitcoin Core v31.3 with a calibrated genesis block and an improved difficulty adjustment that works like Bitcoin's in calm conditions. Website · Explorer · Download · Whitepaper · Source Community chats: Discord (unmoderated, be careful) · Telegram Welcome to yet another Bitcoin fork. In one paragraph Bitcoin-03 is Bitcoin Core v31.3 with a new genesis block. Coins, block reward, halving, 10-minute blocks, SHA-256: all as in Bitcoin. Two things are adjusted so that a small network can survive: the chain starts at a real difficulty instead of 1, so there were no near-free early blocks, and in normal conditions difficulty can react within about a day instead of wai"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[PRE-ANN] AURA | Post-Quantum | RandomX CPU Mining | 70M Supply | Public Testnet",
-      "url": "https://bitcointalk.org/index.php?topic=5602283.0",
-      "published": null,
-      "first_seen": "2026-12-09T17:33:44.318811+00:00",
-      "last_seen": "2026-12-17T15:16:23.024611+00:00",
-      "score": 17,
-      "flags": [
-        "+5:mainnet",
-        "+2:launch",
-        "+1:testnet",
-        "+4:cpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+2:emission",
-        "+2:post-quantum",
-        "+5:pre-ann",
-        "-7:ico",
-        "-8:premine",
-        "+4:dated-launch"
-      ],
-      "snippet": "AURA CORE Built for the Post-Quantum Era INTRODUCTION AURA is an open-source cryptocurrency built on Bitcoin Core, designed around post-quantum cryptography and accessible CPU mining. TECHNICAL SPECIFICATIONS Algorithm: RandomX (rx/0) Maximum supply: 70,000,000 AURA Block time: 2.5 minutes Initial reward: 40 AURA Halving: Every 875,000 blocks Coinbase maturity: 400 blocks Signatures: ML-DSA-65 Network encryption: BIP324 + ML-KEM-768 Premine: Zero ICO: None DEVELOPMENT FUND 10% of block rewards during the first emission era is allocated to a public 2-of-3 post-quantum multisignature development fund. TARGET MAINNET LAUNCH 14 December 2026 13:30 UTC | 7:00 PM IST Subject to testnet results and"
     }
   ],
   "announcement_backtraces": [],
@@ -1954,7 +1953,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-26T19:39:28.011285+00:00",
+      "checked": "2026-12-26T22:45:33.186196+00:00",
       "last_state_change": null
     },
     {
@@ -1962,7 +1961,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-26T19:39:20.001228+00:00",
+      "checked": "2026-12-26T22:45:25.176197+00:00",
       "last_state_change": null
     },
     {
@@ -1970,7 +1969,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-26T19:39:24.006488+00:00",
+      "checked": "2026-12-26T22:45:29.181440+00:00",
       "last_state_change": null
     }
   ]
