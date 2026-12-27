@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-27T08:58:33.061467+00:00",
+  "generated_at": "2026-12-27T15:52:33.636619+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,67 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] KERYX | ON-CHAIN AI Inference | Proof of Model | GPU PoW | 10 BPS",
+      "url": "https://bitcointalk.org/index.php?topic=5580923.0",
+      "published": null,
+      "first_seen": "2026-12-27T14:37:22.771876+00:00",
+      "last_seen": "2026-12-27T15:39:43.909858+00:00",
+      "score": 37,
+      "flags": [
+        "+9:no premine",
+        "+7:fair launch",
+        "+6:no ico",
+        "+2:launch",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+4:inference",
+        "+3:compute",
+        "+1:decentralized",
+        "-7:ico",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "Keryx is not just another PoW coin. It is a decentralized infrastructure layer for verifiable AI. We are building a BlockDAG-based network where mining serves a dual purpose: securing the ledger and providing verifiable compute power for Small Language Models (SLM). 🧠 The Core Thesis Current AI inference is either closed-source and centralized or lacks cryptographic proof of execution. Keryx changes this by integrating Proof-of-Inference (OPoI) directly into the consensus mechanism. Miners do not just solve hashes; they execute deterministic AI tasks that the network can validate. 🛠 Technical Specifications Consensus: BlockDAG (High throughput, low latency). Mining Algorithm (KeryxHash): A s"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] Q512 | Fair Launch Post-Quantum CPU Coin | ML-DSA-87 | Cargo, Pi & Mesh",
+      "url": "https://bitcointalk.org/index.php?topic=5601806.0",
+      "published": null,
+      "first_seen": "2026-12-27T10:31:34.312738+00:00",
+      "last_seen": "2026-12-27T15:39:51.456730+00:00",
+      "score": 21,
+      "flags": [
+        "+9:no premine",
+        "+7:fair launch",
+        "+7:no presale",
+        "+6:no ico",
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:launch",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+2:miner",
+        "+3:block reward",
+        "+3:compute",
+        "+2:post-quantum",
+        "+1:p2p",
+        "-8:presale",
+        "-7:ico",
+        "-8:dev fee",
+        "-8:developer fee",
+        "-8:premine"
+      ],
+      "snippet": "Home: q512.dev | X: @Q512coin | Nostr: q512@q512.dev | Hackaday: hackaday.io/q512 | FAQ: q512.dev/faq/ | Repo & Mirrors: q512.dev/repo/ | Releases: q512.dev/releases/ | Build History: q512.dev/history/ | Delivered: q512.dev/delivered.html | Stats: q512.dev/stats/ When the NSA says it's time, it's time. Q512. On 2 December 2026 the U.S. National Security Agency advised national security system owners, operators and vendors to accelerate the transition to post-quantum cryptography immediately: NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems . That headline is committed in the Q512 genesis block. Code home: q512.dev/repo/ , our own self-hosted "
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN][NLV][PoW] Nolvir  KawPow GPU PoW | 40s blocks | 56 NLV | Fair launch",
       "url": "https://bitcointalk.org/index.php?topic=5604259.0",
       "published": null,
       "first_seen": "2026-12-27T08:29:12.151164+00:00",
-      "last_seen": "2026-12-27T08:29:12.151164+00:00",
+      "last_seen": "2026-12-27T11:02:07.933441+00:00",
       "score": 30,
       "flags": [
         "+7:fair launch",
@@ -42,7 +98,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5593547.0",
       "published": null,
       "first_seen": "2026-12-27T07:28:37.304591+00:00",
-      "last_seen": "2026-12-27T08:29:08.568895+00:00",
+      "last_seen": "2026-12-27T15:39:38.821070+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -65,7 +121,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-27T00:49:52.923787+00:00",
-      "last_seen": "2026-12-27T08:29:17.187968+00:00",
+      "last_seen": "2026-12-27T10:01:17.016190+00:00",
       "score": 27,
       "flags": [
         "+9:no premine",
@@ -98,7 +154,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604208.0",
       "published": null,
       "first_seen": "2026-12-26T21:42:04.392844+00:00",
-      "last_seen": "2026-12-27T08:29:18.230414+00:00",
+      "last_seen": "2026-12-27T15:39:44.950016+00:00",
       "score": 20,
       "flags": [
         "+2:launch",
@@ -206,7 +262,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604121.0",
       "published": null,
       "first_seen": "2026-12-25T21:02:43.492151+00:00",
-      "last_seen": "2026-12-27T08:29:11.077323+00:00",
+      "last_seen": "2026-12-27T10:01:08.525378+00:00",
       "score": 12,
       "flags": [
         "+9:no premine",
@@ -315,7 +371,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603909.0",
       "published": null,
       "first_seen": "2026-12-23T23:19:41.949283+00:00",
-      "last_seen": "2026-12-27T08:29:33.346612+00:00",
+      "last_seen": "2026-12-27T15:40:01.237307+00:00",
       "score": 29,
       "flags": [
         "+7:fair launch",
@@ -413,7 +469,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600514.0",
       "published": null,
       "first_seen": "2026-12-23T01:46:19.282264+00:00",
-      "last_seen": "2026-12-24T11:39:59.104929+00:00",
+      "last_seen": "2026-12-27T15:39:37.458147+00:00",
       "score": 55,
       "flags": [
         "+9:no premine",
@@ -439,7 +495,7 @@
         "+4:dated-launch",
         "+3:runnable-artifact"
       ],
-      "snippet": "Keystead's mainnet launch is postponed. Security researchers reviewing the published source found problems in how the network would protect its earliest blocks. We've confirmed them, and fixing them properly before launch is better than asking everyone to update after it. If you installed version 1.0.0, please close it, including kstd-node and kstd-miner. Any blocks mined on that version won't count. Keep your recovery phrase. We'll publish a new version and a new date once the fix has been tested and independently reviewed. We'll share the details after that. Thank you to the researchers who reported this privately. Small update - since mainnet announcement the keystead team has received ov"
+      "snippet": "Development update Mainnet is still postponed, and we're working on it every day. Here's where things stand. Since the source went public, independent researchers have gone through it and sent us detailed reports. Several found real problems, and we'd much rather hear about them now than after launch. We're fixing the confirmed ones, and each serious fix gets tests and a separate review before it goes in. What's next A new version on a new test network, so everyone can try it. The updated source published at the same time, with time for anyone to review it before mainnet. After that, a mainnet date. We won't announce one until the new test network has run well. If you have hardware ready to "
     },
     {
       "source": "bitcointalk:Mining (Altcoins)",
@@ -447,7 +503,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603775.0",
       "published": null,
       "first_seen": "2026-12-22T20:37:57.992239+00:00",
-      "last_seen": "2026-12-27T08:29:34.397226+00:00",
+      "last_seen": "2026-12-27T15:40:02.306674+00:00",
       "score": 28,
       "flags": [
         "+2:launch",
@@ -539,7 +595,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603629.0",
       "published": null,
       "first_seen": "2026-12-21T14:50:35.719082+00:00",
-      "last_seen": "2026-12-27T08:29:15.743184+00:00",
+      "last_seen": "2026-12-27T15:39:49.877499+00:00",
       "score": 41,
       "flags": [
         "+9:no premine",
@@ -564,7 +620,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5592284.0",
       "published": null,
       "first_seen": "2026-12-21T12:16:55.101471+00:00",
-      "last_seen": "2026-12-27T08:29:20.835501+00:00",
+      "last_seen": "2026-12-27T15:39:41.416576+00:00",
       "score": 43,
       "flags": [
         "+9:zero premine",
@@ -591,7 +647,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603589.0",
       "published": null,
       "first_seen": "2026-12-21T09:13:42.175580+00:00",
-      "last_seen": "2026-12-27T04:24:09.684940+00:00",
+      "last_seen": "2026-12-27T15:39:46.201593+00:00",
       "score": 16,
       "flags": [
         "+9:no premine",
@@ -699,7 +755,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603540.0",
       "published": null,
       "first_seen": "2026-12-20T19:21:03.960509+00:00",
-      "last_seen": "2026-12-27T08:29:28.226061+00:00",
+      "last_seen": "2026-12-27T14:06:50.363985+00:00",
       "score": 45,
       "flags": [
         "+9:no premine",
@@ -914,7 +970,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602516.0",
       "published": null,
       "first_seen": "2026-12-18T13:21:49.857382+00:00",
-      "last_seen": "2026-12-27T08:29:13.343506+00:00",
+      "last_seen": "2026-12-27T15:39:47.391387+00:00",
       "score": 31,
       "flags": [
         "+9:no premine",
@@ -937,7 +993,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2026-12-27T08:29:04.733260+00:00",
+      "last_seen": "2026-12-27T15:39:32.425380+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -1080,7 +1136,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-27T08:28:46.819447+00:00",
+      "last_seen": "2026-12-27T15:39:16.904867+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -1098,7 +1154,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602875.0",
       "published": null,
       "first_seen": "2026-12-16T23:54:27.411096+00:00",
-      "last_seen": "2026-12-27T08:29:24.511425+00:00",
+      "last_seen": "2026-12-27T15:39:56.270555+00:00",
       "score": 43,
       "flags": [
         "+9:no premine",
@@ -1252,7 +1308,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602010.0",
       "published": null,
       "first_seen": "2026-12-16T01:18:56.334253+00:00",
-      "last_seen": "2026-12-27T08:29:25.757202+00:00",
+      "last_seen": "2026-12-27T15:09:08.399856+00:00",
       "score": 53,
       "flags": [
         "+9:no premine",
@@ -1492,7 +1548,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602679.0",
       "published": null,
       "first_seen": "2026-12-12T16:47:25.516116+00:00",
-      "last_seen": "2026-12-27T08:29:22.136428+00:00",
+      "last_seen": "2026-12-27T15:39:53.897276+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -1594,7 +1650,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602609.0",
       "published": null,
       "first_seen": "2026-12-11T20:20:31.504846+00:00",
-      "last_seen": "2026-12-27T08:29:19.448708+00:00",
+      "last_seen": "2026-12-27T15:39:52.648667+00:00",
       "score": 36,
       "flags": [
         "+9:no premine",
@@ -1647,7 +1703,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-27T08:29:00.467787+00:00",
+      "last_seen": "2026-12-27T15:39:28.332732+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1664,7 +1720,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-27T08:29:00.470754+00:00",
+      "last_seen": "2026-12-27T15:39:28.336024+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1681,7 +1737,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-27T08:29:00.474323+00:00",
+      "last_seen": "2026-12-27T15:39:28.339935+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1698,7 +1754,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-27T08:29:00.479015+00:00",
+      "last_seen": "2026-12-27T15:39:28.343981+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1821,7 +1877,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601717.0",
       "published": null,
       "first_seen": "2026-12-10T19:45:49.727998+00:00",
-      "last_seen": "2026-12-27T08:29:09.941501+00:00",
+      "last_seen": "2026-12-27T15:39:40.107387+00:00",
       "score": 24,
       "flags": [
         "+5:mainnet",
@@ -1861,7 +1917,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602424.0",
       "published": null,
       "first_seen": "2026-12-10T14:37:28.607953+00:00",
-      "last_seen": "2026-12-27T08:29:23.351072+00:00",
+      "last_seen": "2026-12-27T15:39:55.116642+00:00",
       "score": 40,
       "flags": [
         "+9:no premine",
@@ -1916,50 +1972,6 @@
         "+2:post-quantum"
       ],
       "snippet": "Post-quantum proof-of-work blockchain. W-OTS+ hash-based signatures, Argon2id mining, 21M fixed supply, no premine. Browser wallet, explorer and exchange-ready node (Bitcoin Core-compatible RPC). created 2026-12-10T07:09:13Z updated 2026-12-17T19:27:29Z language JavaScript topics argon2 blockchain cryptocurrency fair-launch hash-based-signatures javascript nodejs nostr post-quantum proof-of-work pwa quantum-resistant utxo wots"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] Shbeeb Coin (SHBC) | GPU mining that trains AI | no premine, no ICO",
-      "url": "https://bitcointalk.org/index.php?topic=5602341.0",
-      "published": null,
-      "first_seen": "2026-12-10T02:50:01.266219+00:00",
-      "last_seen": "2026-12-10T13:36:00.915934+00:00",
-      "score": 40,
-      "flags": [
-        "+9:no premine",
-        "+7:fair launch",
-        "+6:no ico",
-        "+5:mainnet",
-        "+2:launch",
-        "+4:proof of work",
-        "+4:gpu mining",
-        "+2:mining",
-        "+3:block reward",
-        "+1:p2p",
-        "-7:ico",
-        "+4:dated-launch"
-      ],
-      "snippet": "Shbeeb Coin is a Bitcoin Core v32.1 fork that tries to make mining useful. Its proof of work, ShbeebHash, is built on matrix multiplication, the same math AI models run on, so graphics cards mine it. On top of that, a proof of training layer runs in consensus: every 60 blocks, trainers train a small shared language model on a fixed text, randomly chosen checkers replay slices of their work, and accepted trainers get 25% of the next round's block rewards. From block 3,600, every accepted trainer's work is averaged into the next model; from block 4,800 the network trains its first transformer. Specs Block time 2 min; ASERT difficulty every block Reward 10 SHBC, halving every 1,050,000 blocks; "
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN][TESTNET] NAU (New Gold) - CPU-mined, 21M supply, no premine",
-      "url": "https://bitcointalk.org/index.php?topic=5602343.0",
-      "published": null,
-      "first_seen": "2026-12-10T02:50:00.093588+00:00",
-      "last_seen": "2026-12-10T13:35:59.895254+00:00",
-      "score": 27,
-      "flags": [
-        "+9:no premine",
-        "+2:launch",
-        "+1:testnet",
-        "+4:proof of work",
-        "+4:proof-of-work",
-        "+2:miner",
-        "+2:mining",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "EXPERIMENTAL TESTNET: the code is not audited and the coins have no value. They will not carry over to any launch. NAU (New Gold) is an open-source proof-of-work coin written in Python that can be mined on an ordinary CPU. I'm looking for people to run it, report bugs and review the code. Rules: Max supply: 21,000,000 NAU Reward: 1.25 NAU per block, halving every 8,400,000 blocks (about 4 years) Block time: 15 seconds, difficulty adjusts every block Argon2id proof of work (16 MiB), no premine, no admin keys Minimum fee: 0.0001 NAU How to try it (Windows): download from GitHub, unzip, and double-click start-mining.bat. It creates a wallet and starts mining. Code (MIT-0): https://github.com/SE"
     }
   ],
   "announcement_backtraces": [],
@@ -1970,7 +1982,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-27T08:29:47.736361+00:00",
+      "checked": "2026-12-27T15:40:15.763499+00:00",
       "last_state_change": null
     },
     {
@@ -1978,7 +1990,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-27T08:29:39.727757+00:00",
+      "checked": "2026-12-27T15:40:07.754203+00:00",
       "last_state_change": null
     },
     {
@@ -1986,7 +1998,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-27T08:29:43.732587+00:00",
+      "checked": "2026-12-27T15:40:11.758963+00:00",
       "last_state_change": null
     }
   ]
