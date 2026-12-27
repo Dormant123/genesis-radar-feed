@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-27T20:12:22.780435+00:00",
+  "generated_at": "2026-12-27T23:48:21.942600+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,33 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[PRE-ANN] Steropes (STRO)  SHA-256 Hobby Coin for Home Miners (Launches Jan 3)",
+      "url": "https://bitcointalk.org/index.php?topic=5604339.0",
+      "published": null,
+      "first_seen": "2026-12-27T21:45:33.433435+00:00",
+      "last_seen": "2026-12-27T23:18:16.402164+00:00",
+      "score": 28,
+      "flags": [
+        "+9:no premine",
+        "+5:genesis",
+        "+5:block 0",
+        "+2:launch",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+5:pre-ann",
+        "-8:premine",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "I built a small SHA-256 hobby coin called Steropes (STRO) so my Bitaxes and other home miners have a chain of their own to mine. It's forked from Bitcoin Cash Node v29.2.0, with no premine, nothing for sale, and no investment pitch. Launch is Sunday, January 3, 2027 at noon Central (18:00 UTC) . The wallet connects before launch, though block 0 isn't mined yet. Page & countdown: kellysworkbench.com/steropes.html Repo: github.com/woolardkelly-dev/steropes Releases: Latest release Video: YouTube Rules & specs Algorithm: SHA-256 Block time: 2 minutes Block reward: 50 STRO, halving every 1,050,000 blocks (~4 years) Total supply: ~105 million STRO Difficulty: ASERT every block (1-hour half-life) "
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[PRE-ANN] Lattorion (LTOR) | LAWP PoW | Post-Quantum | CPU + GPU | No Premine",
       "url": "https://bitcointalk.org/index.php?topic=5604328.0",
       "published": null,
       "first_seen": "2026-12-27T19:43:50.500882+00:00",
-      "last_seen": "2026-12-27T19:43:50.500882+00:00",
+      "last_seen": "2026-12-27T23:18:17.448524+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -38,7 +60,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5580923.0",
       "published": null,
       "first_seen": "2026-12-27T14:37:22.771876+00:00",
-      "last_seen": "2026-12-27T19:43:58.705521+00:00",
+      "last_seen": "2026-12-27T23:18:24.298741+00:00",
       "score": 37,
       "flags": [
         "+9:no premine",
@@ -122,7 +144,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5593547.0",
       "published": null,
       "first_seen": "2026-12-27T07:28:37.304591+00:00",
-      "last_seen": "2026-12-27T19:43:48.153222+00:00",
+      "last_seen": "2026-12-27T23:18:09.033366+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -178,7 +200,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604208.0",
       "published": null,
       "first_seen": "2026-12-26T21:42:04.392844+00:00",
-      "last_seen": "2026-12-27T19:43:59.764810+00:00",
+      "last_seen": "2026-12-27T23:18:11.454728+00:00",
       "score": 20,
       "flags": [
         "+2:launch",
@@ -395,7 +417,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603909.0",
       "published": null,
       "first_seen": "2026-12-23T23:19:41.949283+00:00",
-      "last_seen": "2026-12-27T19:44:10.992295+00:00",
+      "last_seen": "2026-12-27T23:18:30.394082+00:00",
       "score": 29,
       "flags": [
         "+7:fair launch",
@@ -474,7 +496,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5595958.0",
       "published": null,
       "first_seen": "2026-12-23T05:52:48.890683+00:00",
-      "last_seen": "2026-12-27T19:43:51.786129+00:00",
+      "last_seen": "2026-12-27T23:18:18.677987+00:00",
       "score": 27,
       "flags": [
         "+5:genesis",
@@ -493,7 +515,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600514.0",
       "published": null,
       "first_seen": "2026-12-23T01:46:19.282264+00:00",
-      "last_seen": "2026-12-27T19:43:45.531389+00:00",
+      "last_seen": "2026-12-27T23:17:46.166736+00:00",
       "score": 55,
       "flags": [
         "+9:no premine",
@@ -527,7 +549,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603775.0",
       "published": null,
       "first_seen": "2026-12-22T20:37:57.992239+00:00",
-      "last_seen": "2026-12-27T19:44:07.513894+00:00",
+      "last_seen": "2026-12-27T23:18:26.993341+00:00",
       "score": 28,
       "flags": [
         "+2:launch",
@@ -619,7 +641,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603629.0",
       "published": null,
       "first_seen": "2026-12-21T14:50:35.719082+00:00",
-      "last_seen": "2026-12-27T19:44:04.675434+00:00",
+      "last_seen": "2026-12-27T21:15:33.023371+00:00",
       "score": 41,
       "flags": [
         "+9:no premine",
@@ -644,7 +666,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5592284.0",
       "published": null,
       "first_seen": "2026-12-21T12:16:55.101471+00:00",
-      "last_seen": "2026-12-27T19:43:56.228814+00:00",
+      "last_seen": "2026-12-27T23:18:12.721212+00:00",
       "score": 43,
       "flags": [
         "+9:zero premine",
@@ -671,7 +693,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603589.0",
       "published": null,
       "first_seen": "2026-12-21T09:13:42.175580+00:00",
-      "last_seen": "2026-12-27T19:44:00.965018+00:00",
+      "last_seen": "2026-12-27T22:17:03.339478+00:00",
       "score": 16,
       "flags": [
         "+9:no premine",
@@ -994,7 +1016,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602516.0",
       "published": null,
       "first_seen": "2026-12-18T13:21:49.857382+00:00",
-      "last_seen": "2026-12-27T19:44:02.193693+00:00",
+      "last_seen": "2026-12-27T21:15:30.677216+00:00",
       "score": 31,
       "flags": [
         "+9:no premine",
@@ -1017,7 +1039,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2026-12-27T19:43:41.545430+00:00",
+      "last_seen": "2026-12-27T23:17:42.020636+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -1160,7 +1182,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-27T19:43:26.246836+00:00",
+      "last_seen": "2026-12-27T23:17:26.590247+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -1332,7 +1354,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602010.0",
       "published": null,
       "first_seen": "2026-12-16T01:18:56.334253+00:00",
-      "last_seen": "2026-12-27T15:09:08.399856+00:00",
+      "last_seen": "2026-12-27T23:18:15.347683+00:00",
       "score": 53,
       "flags": [
         "+9:no premine",
@@ -1572,7 +1594,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602679.0",
       "published": null,
       "first_seen": "2026-12-12T16:47:25.516116+00:00",
-      "last_seen": "2026-12-27T17:11:14.165492+00:00",
+      "last_seen": "2026-12-27T22:17:02.068269+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -1727,7 +1749,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-27T19:43:37.005827+00:00",
+      "last_seen": "2026-12-27T23:17:37.082197+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1744,7 +1766,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-27T19:43:37.010258+00:00",
+      "last_seen": "2026-12-27T23:17:37.086927+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1761,7 +1783,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-27T19:43:37.014717+00:00",
+      "last_seen": "2026-12-27T23:17:37.091456+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1778,7 +1800,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-27T19:43:37.019399+00:00",
+      "last_seen": "2026-12-27T23:17:37.095975+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1901,7 +1923,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601717.0",
       "published": null,
       "first_seen": "2026-12-10T19:45:49.727998+00:00",
-      "last_seen": "2026-12-27T19:43:49.459324+00:00",
+      "last_seen": "2026-12-27T23:18:10.375994+00:00",
       "score": 24,
       "flags": [
         "+5:mainnet",
@@ -1960,25 +1982,6 @@
         "+3:runnable-artifact"
       ],
       "snippet": "FearDC (FDCX) https://miner.feardc.net/assets/fdcx-logo.svg A fair-launch proof-of-work coin mined on home GPUs, with its own hash. No premine, no ICO, no dev tax. Every coin is mined. Website | Explorer | Pool & Miner | FearDC Client | GitHub | Discord Specs Name / Ticker FearDC / FDCX Algorithm FDCXHash, made for graphics cards Block time 60 seconds Difficulty ASERT, new difficulty every block, half-life 288 blocks (4.8 hours) Block reward 64 FDCX, the same for every block (no halving) Emission Blocks 1 to 52,116,287 (about 99 years), after that fees only Max supply 3,335,442,368 FDCX Smallest unit 0.00000001 FDCX (8 decimals) Launch 6 December 2026, 18:00 UTC. The genesis block pays 0 FDC"
-    },
-    {
-      "source": "bitcointalk:Mining (Altcoins)",
-      "title": "[ANN] Progminer, our first mining software for ProgPoW is now ready to roll!",
-      "url": "https://bitcointalk.org/index.php?topic=5095346.0",
-      "published": null,
-      "first_seen": "2026-12-10T09:31:11.064718+00:00",
-      "last_seen": "2026-12-15T17:36:54.140935+00:00",
-      "score": 16,
-      "flags": [
-        "+5:mainnet",
-        "+2:launch",
-        "+1:testnet",
-        "+2:open source",
-        "+2:pow",
-        "+2:miner",
-        "+2:mining"
-      ],
-      "snippet": "original post: https://medium.com/ethereumprogpow/progminer-our-first-mining-software-to-support-progpow-is-now-ready-to-roll-fbb2d02797ca Dear GPU miners! Today, I am pleased to announce the public launch of Progminer, mining software to support ProgPoW mining! Based on the latest version of Ethminer software Progminer provides a powerful, stable, open source mining tool to connect mining pools and mine coins on ProgPoW. Currently Progminer is the only mining software that supports the latest spec of ProgPoW ( v0.9.2 ) , and Progminer is the only software to support mining on ethereum-like networks with commodity hardwares. As wed some QAs and bug fixes since the first version of Progminer"
     }
   ],
   "announcement_backtraces": [],
@@ -1989,7 +1992,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-27T19:44:24.578084+00:00",
+      "checked": "2026-12-27T23:18:44.101545+00:00",
       "last_state_change": null
     },
     {
@@ -1997,7 +2000,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-27T19:44:16.568694+00:00",
+      "checked": "2026-12-27T23:18:36.092020+00:00",
       "last_state_change": null
     },
     {
@@ -2005,7 +2008,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-27T19:44:20.573468+00:00",
+      "checked": "2026-12-27T23:18:40.096904+00:00",
       "last_state_change": null
     }
   ]
