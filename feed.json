@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-27T15:52:33.636619+00:00",
+  "generated_at": "2026-12-27T20:12:22.780435+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,35 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[PRE-ANN] Lattorion (LTOR) | LAWP PoW | Post-Quantum | CPU + GPU | No Premine",
+      "url": "https://bitcointalk.org/index.php?topic=5604328.0",
+      "published": null,
+      "first_seen": "2026-12-27T19:43:50.500882+00:00",
+      "last_seen": "2026-12-27T19:43:50.500882+00:00",
+      "score": 32,
+      "flags": [
+        "+9:no premine",
+        "+5:mainnet",
+        "+2:launch",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+2:post-quantum",
+        "+5:pre-ann",
+        "-8:premine"
+      ],
+      "snippet": "https://www.talkimg.com/images/2026/12/27/awOokJ.png 210 Million LTOR · No Premine · No Developer Allocation · Proof of Work If your PC is 10% faster than another miner's, should you really win 90% of the blocks? We expected a close race. Yet in one of our early simulations, the faster miner won 90.68% of 10,000 races. That result made us rethink how miners compete for blocks in Lattorion , the independent blockchain we're building around our own Proof-of-Work protocol, LAWP . Requiring 128 proofs in a row let a small speed advantage compound. So we tried letting a single winning proof decide the race. Over 100,000 simulations, the faster miner won 52.465% . That's close to the 52.38% we'd e"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN] KERYX | ON-CHAIN AI Inference | Proof of Model | GPU PoW | 10 BPS",
       "url": "https://bitcointalk.org/index.php?topic=5580923.0",
       "published": null,
       "first_seen": "2026-12-27T14:37:22.771876+00:00",
-      "last_seen": "2026-12-27T15:39:43.909858+00:00",
+      "last_seen": "2026-12-27T19:43:58.705521+00:00",
       "score": 37,
       "flags": [
         "+9:no premine",
@@ -39,7 +63,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-27T10:31:34.312738+00:00",
-      "last_seen": "2026-12-27T15:39:51.456730+00:00",
+      "last_seen": "2026-12-27T19:13:41.740310+00:00",
       "score": 21,
       "flags": [
         "+9:no premine",
@@ -98,7 +122,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5593547.0",
       "published": null,
       "first_seen": "2026-12-27T07:28:37.304591+00:00",
-      "last_seen": "2026-12-27T15:39:38.821070+00:00",
+      "last_seen": "2026-12-27T19:43:48.153222+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -154,7 +178,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604208.0",
       "published": null,
       "first_seen": "2026-12-26T21:42:04.392844+00:00",
-      "last_seen": "2026-12-27T15:39:44.950016+00:00",
+      "last_seen": "2026-12-27T19:43:59.764810+00:00",
       "score": 20,
       "flags": [
         "+2:launch",
@@ -371,7 +395,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603909.0",
       "published": null,
       "first_seen": "2026-12-23T23:19:41.949283+00:00",
-      "last_seen": "2026-12-27T15:40:01.237307+00:00",
+      "last_seen": "2026-12-27T19:44:10.992295+00:00",
       "score": 29,
       "flags": [
         "+7:fair launch",
@@ -450,7 +474,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5595958.0",
       "published": null,
       "first_seen": "2026-12-23T05:52:48.890683+00:00",
-      "last_seen": "2026-12-23T23:50:11.615745+00:00",
+      "last_seen": "2026-12-27T19:43:51.786129+00:00",
       "score": 27,
       "flags": [
         "+5:genesis",
@@ -469,7 +493,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600514.0",
       "published": null,
       "first_seen": "2026-12-23T01:46:19.282264+00:00",
-      "last_seen": "2026-12-27T15:39:37.458147+00:00",
+      "last_seen": "2026-12-27T19:43:45.531389+00:00",
       "score": 55,
       "flags": [
         "+9:no premine",
@@ -503,7 +527,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603775.0",
       "published": null,
       "first_seen": "2026-12-22T20:37:57.992239+00:00",
-      "last_seen": "2026-12-27T15:40:02.306674+00:00",
+      "last_seen": "2026-12-27T19:44:07.513894+00:00",
       "score": 28,
       "flags": [
         "+2:launch",
@@ -595,7 +619,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603629.0",
       "published": null,
       "first_seen": "2026-12-21T14:50:35.719082+00:00",
-      "last_seen": "2026-12-27T15:39:49.877499+00:00",
+      "last_seen": "2026-12-27T19:44:04.675434+00:00",
       "score": 41,
       "flags": [
         "+9:no premine",
@@ -620,7 +644,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5592284.0",
       "published": null,
       "first_seen": "2026-12-21T12:16:55.101471+00:00",
-      "last_seen": "2026-12-27T15:39:41.416576+00:00",
+      "last_seen": "2026-12-27T19:43:56.228814+00:00",
       "score": 43,
       "flags": [
         "+9:zero premine",
@@ -647,7 +671,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603589.0",
       "published": null,
       "first_seen": "2026-12-21T09:13:42.175580+00:00",
-      "last_seen": "2026-12-27T15:39:46.201593+00:00",
+      "last_seen": "2026-12-27T19:44:00.965018+00:00",
       "score": 16,
       "flags": [
         "+9:no premine",
@@ -970,7 +994,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602516.0",
       "published": null,
       "first_seen": "2026-12-18T13:21:49.857382+00:00",
-      "last_seen": "2026-12-27T15:39:47.391387+00:00",
+      "last_seen": "2026-12-27T19:44:02.193693+00:00",
       "score": 31,
       "flags": [
         "+9:no premine",
@@ -993,7 +1017,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2026-12-27T15:39:32.425380+00:00",
+      "last_seen": "2026-12-27T19:43:41.545430+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -1136,7 +1160,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-27T15:39:16.904867+00:00",
+      "last_seen": "2026-12-27T19:43:26.246836+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -1548,7 +1572,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602679.0",
       "published": null,
       "first_seen": "2026-12-12T16:47:25.516116+00:00",
-      "last_seen": "2026-12-27T15:39:53.897276+00:00",
+      "last_seen": "2026-12-27T17:11:14.165492+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -1650,7 +1674,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602609.0",
       "published": null,
       "first_seen": "2026-12-11T20:20:31.504846+00:00",
-      "last_seen": "2026-12-27T15:39:52.648667+00:00",
+      "last_seen": "2026-12-27T19:13:43.068028+00:00",
       "score": 36,
       "flags": [
         "+9:no premine",
@@ -1703,7 +1727,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-27T15:39:28.332732+00:00",
+      "last_seen": "2026-12-27T19:43:37.005827+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1720,7 +1744,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-27T15:39:28.336024+00:00",
+      "last_seen": "2026-12-27T19:43:37.010258+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1737,7 +1761,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-27T15:39:28.339935+00:00",
+      "last_seen": "2026-12-27T19:43:37.014717+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1754,7 +1778,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-27T15:39:28.343981+00:00",
+      "last_seen": "2026-12-27T19:43:37.019399+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1877,7 +1901,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601717.0",
       "published": null,
       "first_seen": "2026-12-10T19:45:49.727998+00:00",
-      "last_seen": "2026-12-27T15:39:40.107387+00:00",
+      "last_seen": "2026-12-27T19:43:49.459324+00:00",
       "score": 24,
       "flags": [
         "+5:mainnet",
@@ -1917,7 +1941,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602424.0",
       "published": null,
       "first_seen": "2026-12-10T14:37:28.607953+00:00",
-      "last_seen": "2026-12-27T15:39:55.116642+00:00",
+      "last_seen": "2026-12-27T16:09:59.068818+00:00",
       "score": 40,
       "flags": [
         "+9:no premine",
@@ -1955,23 +1979,6 @@
         "+2:mining"
       ],
       "snippet": "original post: https://medium.com/ethereumprogpow/progminer-our-first-mining-software-to-support-progpow-is-now-ready-to-roll-fbb2d02797ca Dear GPU miners! Today, I am pleased to announce the public launch of Progminer, mining software to support ProgPoW mining! Based on the latest version of Ethminer software Progminer provides a powerful, stable, open source mining tool to connect mining pools and mine coins on ProgPoW. Currently Progminer is the only mining software that supports the latest spec of ProgPoW ( v0.9.2 ) , and Progminer is the only software to support mining on ethereum-like networks with commodity hardwares. As wed some QAs and bug fixes since the first version of Progminer"
-    },
-    {
-      "source": "github-search",
-      "title": "lumenluz/blokun",
-      "url": "https://github.com/lumenluz/blokun",
-      "published": "2026-12-10T07:09:13Z",
-      "first_seen": "2026-12-17T20:22:07.249265+00:00",
-      "last_seen": "2026-12-24T23:57:26.407982+00:00",
-      "score": 19,
-      "flags": [
-        "+9:no premine",
-        "+2:launch",
-        "+4:proof-of-work",
-        "+2:mining",
-        "+2:post-quantum"
-      ],
-      "snippet": "Post-quantum proof-of-work blockchain. W-OTS+ hash-based signatures, Argon2id mining, 21M fixed supply, no premine. Browser wallet, explorer and exchange-ready node (Bitcoin Core-compatible RPC). created 2026-12-10T07:09:13Z updated 2026-12-17T19:27:29Z language JavaScript topics argon2 blockchain cryptocurrency fair-launch hash-based-signatures javascript nodejs nostr post-quantum proof-of-work pwa quantum-resistant utxo wots"
     }
   ],
   "announcement_backtraces": [],
@@ -1982,7 +1989,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-27T15:40:15.763499+00:00",
+      "checked": "2026-12-27T19:44:24.578084+00:00",
       "last_state_change": null
     },
     {
@@ -1990,7 +1997,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-27T15:40:07.754203+00:00",
+      "checked": "2026-12-27T19:44:16.568694+00:00",
       "last_state_change": null
     },
     {
@@ -1998,7 +2005,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-27T15:40:11.758963+00:00",
+      "checked": "2026-12-27T19:44:20.573468+00:00",
       "last_state_change": null
     }
   ]
