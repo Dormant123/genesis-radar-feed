@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-28T11:55:31.689477+00:00",
+  "generated_at": "2026-12-28T21:52:53.711534+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,60 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "VAQYRON (VQRN)|Layer-1 PoW Blockchain|YESPOWER|Zero Premine|Pure Fair Launch",
+      "url": "https://bitcointalk.org/index.php?topic=5604428.0",
+      "published": null,
+      "first_seen": "2026-12-28T18:15:18.635290+00:00",
+      "last_seen": "2026-12-28T20:48:40.965198+00:00",
+      "score": 36,
+      "flags": [
+        "+9:zero premine",
+        "+7:fair launch",
+        "+5:mainnet",
+        "+2:launch",
+        "+4:proof of work",
+        "+2:pow",
+        "+4:cpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+1:decentralized",
+        "-8:premine",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "V A Q Y R O N DECENTRALIZED LAYER-1 BLOCKCHAIN ZERO PREMINE | PURE FAIR LAUNCH OFFICIAL MAINNET LAUNCH 29 DECEMBER 2026 08:30 AM UTC | 02:00 PM IST OFFICIAL WEBSITE 01. INTRODUCTION VAQYRON (VQRN) is an independent Layer-1 blockchain project based on Proof of Work consensus and the YESPOWER mining algorithm. VAQYRON aims to make blockchain participation accessible through CPU and Android mining while promoting decentralization, transparency and open community participation. 02. TECHNICAL SPECIFICATIONS Blockchain Name: VAQYRON Native Coin: VQRN Network: Independent Layer-1 Blockchain Consensus Mechanism: Proof of Work (PoW) Mining Algorithm: YESPOWER Maximum Supply: 24,000,000 VQRN Target Bl"
+    },
+    {
+      "source": "bitcointalk:Mining (Altcoins)",
+      "title": "[ANN] PQMoney (PQM) Quantum | RandomX CPU Mining | Docker Images + One-Click",
+      "url": "https://bitcointalk.org/index.php?topic=5604427.0",
+      "published": null,
+      "first_seen": "2026-12-28T17:45:32.211023+00:00",
+      "last_seen": "2026-12-28T20:48:53.077212+00:00",
+      "score": 27,
+      "flags": [
+        "+5:genesis",
+        "+2:launch",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+4:cpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+2:emission",
+        "+2:post-quantum",
+        "-7:ico",
+        "+4:dated-launch",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "PQMoney (PQM)  Post-Quantum Digital Cash We've launched a new independent Proof-of-Work blockchain with post-quantum signatures from genesis, a fixed supply of 21 million coins and CPU mining through RandomX. Genesis was this week. Network hashrate is already climbing, and we're making it as easy as possible for additional miners to participate. READY-MADE DOCKER IMAGES  AVAILABLE NOW No compiling required.  Linux Intel/AMD (x86-64)  Linux ARM64  Apple Silicon Download the appropriate image, load it into Docker and follow the mining guide. ONE-CLICK DESKTOP MINING Remember when mining Bitcoin was as simple as opening your wallet? We've brought that experience back. Download the PQMoney "
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[PRE-ANN] Steropes (STRO)  SHA-256 Hobby Coin for Home Miners (Launches Jan 3)",
       "url": "https://bitcointalk.org/index.php?topic=5604339.0",
       "published": null,
       "first_seen": "2026-12-27T21:45:33.433435+00:00",
-      "last_seen": "2026-12-28T11:36:53.210083+00:00",
+      "last_seen": "2026-12-28T16:13:22.024347+00:00",
       "score": 28,
       "flags": [
         "+9:no premine",
@@ -36,7 +85,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604328.0",
       "published": null,
       "first_seen": "2026-12-27T19:43:50.500882+00:00",
-      "last_seen": "2026-12-28T11:36:54.979217+00:00",
+      "last_seen": "2026-12-28T13:38:38.412648+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -85,7 +134,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-27T10:31:34.312738+00:00",
-      "last_seen": "2026-12-28T11:36:00.448641+00:00",
+      "last_seen": "2026-12-28T18:46:04.344481+00:00",
       "score": 24,
       "flags": [
         "+9:no premine",
@@ -145,7 +194,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5593547.0",
       "published": null,
       "first_seen": "2026-12-27T07:28:37.304591+00:00",
-      "last_seen": "2026-12-28T11:35:52.161790+00:00",
+      "last_seen": "2026-12-28T19:47:23.061684+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -201,7 +250,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604208.0",
       "published": null,
       "first_seen": "2026-12-26T21:42:04.392844+00:00",
-      "last_seen": "2026-12-28T11:36:35.588469+00:00",
+      "last_seen": "2026-12-28T14:09:46.374307+00:00",
       "score": 20,
       "flags": [
         "+2:launch",
@@ -331,6 +380,22 @@
     },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "PQMoney - quantum-resistant from genesis - RandomX mining",
+      "url": "https://bitcointalk.org/index.php?topic=5604101.0",
+      "published": null,
+      "first_seen": "2026-12-25T17:58:43.741020+00:00",
+      "last_seen": "2026-12-28T20:48:42.072018+00:00",
+      "score": 13,
+      "flags": [
+        "+5:genesis",
+        "+4:proof of work",
+        "+2:mining",
+        "+2:post-quantum"
+      ],
+      "snippet": "PQMoney is digital cash with a fixed supply of 21,000,000 PQM. - Quantum-resistant from genesis: every payment uses post-quantum signatures (SLH-DSA, NIST FIPS 205) from the first block - No pre-mine. 20% foundation fund aiming for longevity of the chain. - RandomX proof of work, mined on ordinary CPUs - 120 second blocks (approx.) Website: https://pqmoney.org Block explorer: https://explorer.pqmoney.org Mining guide and updated software coming shortly."
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN][SVK] Solvrik  RandomX (rx/0) CPU Coin | 64 SVK / 120s | Fair Launch",
       "url": "https://bitcointalk.org/index.php?topic=5604039.0",
       "published": null,
@@ -418,7 +483,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603909.0",
       "published": null,
       "first_seen": "2026-12-23T23:19:41.949283+00:00",
-      "last_seen": "2026-12-28T11:05:57.856520+00:00",
+      "last_seen": "2026-12-28T19:47:43.542749+00:00",
       "score": 29,
       "flags": [
         "+7:fair launch",
@@ -497,7 +562,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5595958.0",
       "published": null,
       "first_seen": "2026-12-23T05:52:48.890683+00:00",
-      "last_seen": "2026-12-28T11:36:56.205536+00:00",
+      "last_seen": "2026-12-28T13:38:39.611499+00:00",
       "score": 27,
       "flags": [
         "+5:genesis",
@@ -516,7 +581,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600514.0",
       "published": null,
       "first_seen": "2026-12-23T01:46:19.282264+00:00",
-      "last_seen": "2026-12-28T11:35:49.409909+00:00",
+      "last_seen": "2026-12-28T20:48:35.270188+00:00",
       "score": 55,
       "flags": [
         "+9:no premine",
@@ -550,7 +615,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603775.0",
       "published": null,
       "first_seen": "2026-12-22T20:37:57.992239+00:00",
-      "last_seen": "2026-12-28T11:05:54.452482+00:00",
+      "last_seen": "2026-12-28T20:48:54.219720+00:00",
       "score": 28,
       "flags": [
         "+2:launch",
@@ -667,7 +732,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5592284.0",
       "published": null,
       "first_seen": "2026-12-21T12:16:55.101471+00:00",
-      "last_seen": "2026-12-28T11:35:54.799735+00:00",
+      "last_seen": "2026-12-28T20:48:47.271156+00:00",
       "score": 43,
       "flags": [
         "+9:zero premine",
@@ -694,7 +759,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603589.0",
       "published": null,
       "first_seen": "2026-12-21T09:13:42.175580+00:00",
-      "last_seen": "2026-12-28T11:35:53.448907+00:00",
+      "last_seen": "2026-12-28T20:48:45.897952+00:00",
       "score": 16,
       "flags": [
         "+9:no premine",
@@ -1040,7 +1105,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2026-12-28T11:35:45.409461+00:00",
+      "last_seen": "2026-12-28T21:50:09.426034+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -1152,7 +1217,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-28T11:05:07.166837+00:00",
+      "last_seen": "2026-12-28T20:48:14.539653+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -1324,7 +1389,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602010.0",
       "published": null,
       "first_seen": "2026-12-16T01:18:56.334253+00:00",
-      "last_seen": "2026-12-28T11:36:52.140428+00:00",
+      "last_seen": "2026-12-28T12:37:57.733342+00:00",
       "score": 53,
       "flags": [
         "+9:no premine",
@@ -1403,7 +1468,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602879.0",
       "published": null,
       "first_seen": "2026-12-14T16:59:30.573612+00:00",
-      "last_seen": "2026-12-28T11:35:58.944426+00:00",
+      "last_seen": "2026-12-28T20:18:15.356445+00:00",
       "score": 19,
       "flags": [
         "+5:mainnet",
@@ -1719,7 +1784,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-28T11:35:40.746078+00:00",
+      "last_seen": "2026-12-28T21:50:04.202993+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1736,7 +1801,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-28T11:35:40.750977+00:00",
+      "last_seen": "2026-12-28T21:50:04.207862+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1753,7 +1818,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-28T11:35:40.755837+00:00",
+      "last_seen": "2026-12-28T21:50:04.212335+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1770,7 +1835,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-28T11:35:40.761017+00:00",
+      "last_seen": "2026-12-28T21:50:04.216890+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1893,7 +1958,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601717.0",
       "published": null,
       "first_seen": "2026-12-10T19:45:49.727998+00:00",
-      "last_seen": "2026-12-28T11:36:31.859450+00:00",
+      "last_seen": "2026-12-28T17:45:29.270352+00:00",
       "score": 24,
       "flags": [
         "+5:mainnet",
@@ -1909,68 +1974,6 @@
         "-5:points"
       ],
       "snippet": "z0 Private cash. Protected by design. Website | Docs | Explorer | Pool | GitHub | Discord | X z0 is an independent Layer 1 payment network written in Rust. Every payment is shielded by a zero-knowledge proof, every primitive in the spending path is chosen to resist a quantum adversary, and settlement becomes final through stake checkpoints on top of merge-mined Proof-of-Work. This post describes the design, the launch and the path ahead. Mainnet launches on 12 December at 00:00 UTC. Why A payment network makes two promises. Only the owner can spend, and a settled payment stays settled. The first promise rests on the hardness of a signature scheme. The second rests on the cost of rewriting hi"
-    },
-    {
-      "source": "github-events",
-      "title": "nockchain/nockchain: PullRequestReviewEvent 22982733710",
-      "url": "https://github.com/nockchain/nockchain#event-22982733710",
-      "published": "2026-12-10T16:05:52Z",
-      "first_seen": "2026-12-10T16:09:49.574133+00:00",
-      "last_seen": "2026-12-10T17:11:31.920378+00:00",
-      "score": 13,
-      "flags": [
-        "+5:mainnet",
-        "+2:launch",
-        "+2:pow",
-        "+2:mining",
-        "+2:privacy"
-      ],
-      "snippet": "{\"review\": {\"id\": 6283552823, \"node_id\": \"PRR_kwDOOiend88AAAABdodoNw\", \"user\": {\"login\": \"tacryt-socryp\", \"id\": 1377557, \"node_id\": \"MDQ6VXNlcjEzNzc1NTc=\", \"avatar_url\": \"https://avatars.githubusercontent.com/u/1377557?v=4\", \"gravatar_id\": \"\", \"url\": \"https://api.github.com/users/tacryt-socryp\", \"html_url\": \"https://github.com/tacryt-socryp\", \"followers_url\": \"https://api.github.com/users/tacryt-socryp/followers\", \"following_url\": \"https://api.github.com/users/tacryt-socryp/following{/other_user}\", \"gists_url\": \"https://api.github.com/users/tacryt-socryp/gists{/gist_id}\", \"starred_url\": \"https://api.github.com/users/tacryt-socryp/starred{/owner}{/repo}\", \"subscriptions_url\": \"https://api.git"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN][FDCX] FearDC - fair-launch GPU proof-of-work, no premine, no dev tax",
-      "url": "https://bitcointalk.org/index.php?topic=5602424.0",
-      "published": null,
-      "first_seen": "2026-12-10T14:37:28.607953+00:00",
-      "last_seen": "2026-12-27T16:09:59.068818+00:00",
-      "score": 40,
-      "flags": [
-        "+9:no premine",
-        "+7:fair launch",
-        "+6:no ico",
-        "+5:genesis",
-        "+2:launch",
-        "+1:testnet",
-        "+4:proof-of-work",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+2:emission",
-        "+1:p2p",
-        "-7:ico",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "FearDC (FDCX) https://miner.feardc.net/assets/fdcx-logo.svg A fair-launch proof-of-work coin mined on home GPUs, with its own hash. No premine, no ICO, no dev tax. Every coin is mined. Website | Explorer | Pool & Miner | FearDC Client | GitHub | Discord Specs Name / Ticker FearDC / FDCX Algorithm FDCXHash, made for graphics cards Block time 60 seconds Difficulty ASERT, new difficulty every block, half-life 288 blocks (4.8 hours) Block reward 64 FDCX, the same for every block (no halving) Emission Blocks 1 to 52,116,287 (about 99 years), after that fees only Max supply 3,335,442,368 FDCX Smallest unit 0.00000001 FDCX (8 decimals) Launch 6 December 2026, 18:00 UTC. The genesis block pays 0 FDC"
-    },
-    {
-      "source": "bitcointalk:Mining (Altcoins)",
-      "title": "[ANN] Progminer, our first mining software for ProgPoW is now ready to roll!",
-      "url": "https://bitcointalk.org/index.php?topic=5095346.0",
-      "published": null,
-      "first_seen": "2026-12-10T09:31:11.064718+00:00",
-      "last_seen": "2026-12-15T17:36:54.140935+00:00",
-      "score": 16,
-      "flags": [
-        "+5:mainnet",
-        "+2:launch",
-        "+1:testnet",
-        "+2:open source",
-        "+2:pow",
-        "+2:miner",
-        "+2:mining"
-      ],
-      "snippet": "original post: https://medium.com/ethereumprogpow/progminer-our-first-mining-software-to-support-progpow-is-now-ready-to-roll-fbb2d02797ca Dear GPU miners! Today, I am pleased to announce the public launch of Progminer, mining software to support ProgPoW mining! Based on the latest version of Ethminer software Progminer provides a powerful, stable, open source mining tool to connect mining pools and mine coins on ProgPoW. Currently Progminer is the only mining software that supports the latest spec of ProgPoW ( v0.9.2 ) , and Progminer is the only software to support mining on ethereum-like networks with commodity hardwares. As wed some QAs and bug fixes since the first version of Progminer"
     }
   ],
   "announcement_backtraces": [],
@@ -1981,7 +1984,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-28T11:37:35.941155+00:00",
+      "checked": "2026-12-28T21:50:32.521232+00:00",
       "last_state_change": null
     },
     {
@@ -1989,7 +1992,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-28T11:37:27.931512+00:00",
+      "checked": "2026-12-28T21:50:24.511145+00:00",
       "last_state_change": null
     },
     {
@@ -1997,7 +2000,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-28T11:37:31.936495+00:00",
+      "checked": "2026-12-28T21:50:28.516204+00:00",
       "last_state_change": null
     }
   ]
