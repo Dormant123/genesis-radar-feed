@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-29T04:00:48.293035+00:00",
+  "generated_at": "2026-12-29T12:14:18.707379+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,51 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "Tachyon Coin (TCH): CPU-mineable RandomX, no premine, post-quantum signatures",
+      "url": "https://bitcointalk.org/index.php?topic=5604504.0",
+      "published": null,
+      "first_seen": "2026-12-29T12:11:39.166068+00:00",
+      "last_seen": "2026-12-29T12:11:39.166068+00:00",
+      "score": 21,
+      "flags": [
+        "+9:no premine",
+        "+2:launch",
+        "+2:open source",
+        "+4:proof-of-work",
+        "+2:miner",
+        "+2:post-quantum"
+      ],
+      "snippet": "Tachyon Coin is a fair-launch, CPU-mined chain: - RandomX proof-of-work, so a normal desktop or laptop can mine and no ASICs or GPUs are needed. - No premine, with a 30,000,000 TCH supply cap. - 1-second blocks on a GHOSTDAG BlockDAG. - Post-quantum ML-DSA-44 (FIPS 204) addresses alongside regular Ed25519 ones. - Fully open source. Getting started: - Pool and setup guide: [tachyon-coin.com/pool]( https://tachyon-coin.com/pool ) - Wallet: [wallet.tachyon-coin.com]( https://wallet.tachyon-coin.com/ ) - Explorer: [explorer.tachyon-coin.com]( https://explorer.tachyon-coin.com/ ) - Live stats: [stats.tachyon-coin.com]( https://stats.tachyon-coin.com/ ) - Code: [github.com/TachyonCoin-TCH/tachyonc"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[PRE-ANN] OpalBit (OPBT) | CPU-first solo mining | RandomX | Testnet 2 Jan 2027",
+      "url": "https://bitcointalk.org/index.php?topic=5600546.0",
+      "published": null,
+      "first_seen": "2026-12-29T05:32:47.742423+00:00",
+      "last_seen": "2026-12-29T12:11:41.580599+00:00",
+      "score": 38,
+      "flags": [
+        "+9:no premine",
+        "+5:mainnet",
+        "+5:genesis",
+        "+1:testnet",
+        "+4:proof of work",
+        "+2:miner",
+        "+2:mining",
+        "+2:emission",
+        "+3:compute",
+        "+5:pre-ann"
+      ],
+      "snippet": "Hi all, I've been working on a project called OpalBit and wanted to introduce it here before anything goes public. The idea: make independent solo mining worthwhile again for everyday people. You mine on the computer you already own, run your own node and find your own blocks, with no special hardware and no pool. How it works: Built on Bitcoin Core 30.4 RandomX proof of work, which suits ordinary CPUs 3-minute blocks, with ASERT difficulty adjustment 35 coins per block, halving every 700,800 blocks (about every 4 years), with a floor of 1.5 coins per block (tail emission) No premine: the genesis block pays nothing Where it's at: Private testing. A seed node is running, and I've been testing"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "VAQYRON (VQRN)|Layer-1 PoW Blockchain|YESPOWER|Zero Premine|Pure Fair Launch",
       "url": "https://bitcointalk.org/index.php?topic=5604428.0",
       "published": null,
       "first_seen": "2026-12-28T18:15:18.635290+00:00",
-      "last_seen": "2026-12-29T03:29:22.423314+00:00",
+      "last_seen": "2026-12-29T11:10:11.032317+00:00",
       "score": 36,
       "flags": [
         "+9:zero premine",
@@ -39,7 +79,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604427.0",
       "published": null,
       "first_seen": "2026-12-28T17:45:32.211023+00:00",
-      "last_seen": "2026-12-29T03:29:28.712376+00:00",
+      "last_seen": "2026-12-29T12:11:48.387825+00:00",
       "score": 27,
       "flags": [
         "+5:genesis",
@@ -134,7 +174,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-27T10:31:34.312738+00:00",
-      "last_seen": "2026-12-29T03:29:20.016405+00:00",
+      "last_seen": "2026-12-29T12:11:45.765351+00:00",
       "score": 24,
       "flags": [
         "+9:no premine",
@@ -384,7 +424,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604101.0",
       "published": null,
       "first_seen": "2026-12-25T17:58:43.741020+00:00",
-      "last_seen": "2026-12-29T03:29:23.466737+00:00",
+      "last_seen": "2026-12-29T12:11:40.241452+00:00",
       "score": 13,
       "flags": [
         "+5:genesis",
@@ -615,7 +655,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603775.0",
       "published": null,
       "first_seen": "2026-12-22T20:37:57.992239+00:00",
-      "last_seen": "2026-12-29T03:29:29.861654+00:00",
+      "last_seen": "2026-12-29T12:11:49.581966+00:00",
       "score": 28,
       "flags": [
         "+2:launch",
@@ -732,7 +772,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5592284.0",
       "published": null,
       "first_seen": "2026-12-21T12:16:55.101471+00:00",
-      "last_seen": "2026-12-29T03:29:18.562515+00:00",
+      "last_seen": "2026-12-29T12:11:44.270589+00:00",
       "score": 43,
       "flags": [
         "+9:zero premine",
@@ -1105,7 +1145,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2026-12-29T03:29:09.308613+00:00",
+      "last_seen": "2026-12-29T12:11:34.219394+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -1217,7 +1257,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-29T03:28:50.019305+00:00",
+      "last_seen": "2026-12-29T12:11:16.717396+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -1559,7 +1599,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600546.0",
       "published": null,
       "first_seen": "2026-12-13T05:02:39.310962+00:00",
-      "last_seen": "2026-12-29T03:29:15.853424+00:00",
+      "last_seen": "2026-12-29T05:01:21.512972+00:00",
       "score": 38,
       "flags": [
         "+9:no premine",
@@ -1784,7 +1824,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-29T03:29:04.554685+00:00",
+      "last_seen": "2026-12-29T12:11:29.365703+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1801,7 +1841,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-29T03:29:04.559037+00:00",
+      "last_seen": "2026-12-29T12:11:29.368467+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1818,7 +1858,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-29T03:29:04.563471+00:00",
+      "last_seen": "2026-12-29T12:11:29.371441+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1835,7 +1875,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-29T03:29:04.567927+00:00",
+      "last_seen": "2026-12-29T12:11:29.374465+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1931,49 +1971,6 @@
         "+3:runnable-artifact"
       ],
       "snippet": "Altbase Network mainnet is live ◆ ◆ ◆ Public mining is open. You can run your own node and browse blocks, transactions, and addresses in the explorer. Altbase Network uses proof of work. Network details Altbase (ALTB) uses an account-based ledger. It is used for transfers, gas fees, and EVM smart contracts, with 18 decimal places. Altbase Cash (ALTCS) is designed for payments. It uses an unspent transaction output (UTXO) model, with 3 decimal places. The target block interval is 5 seconds . The Chain ID is 746202601 . Coin issuance began with mining. The network documentation covers reward unlocks, conversions between ALTB and ALTCS, and manual ALTB burns. Mining and Stratum settings KawPoW "
-    },
-    {
-      "source": "bitcointalk:Mining (Altcoins)",
-      "title": "[BLOZ] CPU mining income per kH/s on an ordinary PC - method and public numbers (RandomX, 10 Dec 202",
-      "url": "https://bitcointalk.org/index.php?topic=5602493.0",
-      "published": null,
-      "first_seen": "2026-12-10T20:48:48.323837+00:00",
-      "last_seen": "2026-12-18T01:00:03.163955+00:00",
-      "score": 15,
-      "flags": [
-        "+5:block zero",
-        "+2:pow",
-        "+4:cpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+2:emission",
-        "-5:points"
-      ],
-      "snippet": "Estimating CPU mining income per kH/s for Block Zero (BLOZ), with the inputs so you can check them This is a method note for people who want to judge CPU mining of a small RandomX chain before they start. The project announcement is in the BLOZ thread: https://bitcointalk.org/index.php?topic=5586152.0 . Numbers below were read on 10 Dec 2026, ~20:30 UTC from public endpoints. Inputs Algorithm: RandomX variant (rx/blockzero), CPU only, no GPU or ASIC needed. Network hashrate, 24 h average (144 blocks): 1.338 MH/s (pool.bloz.org/api/ui/overview, network_windows). Short windows (5 min, 60 min) swing between roughly 0.9 and 26 MH/s because of single blocks, so they are not usable for planning. B"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] z0 | Post-Quantum Privacy | Native ZK | Merged PoW | PoS Finality | 12 Dec",
-      "url": "https://bitcointalk.org/index.php?topic=5601717.0",
-      "published": null,
-      "first_seen": "2026-12-10T19:45:49.727998+00:00",
-      "last_seen": "2026-12-28T17:45:29.270352+00:00",
-      "score": 24,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:launch",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+2:privacy",
-        "+2:post-quantum",
-        "-5:points"
-      ],
-      "snippet": "z0 Private cash. Protected by design. Website | Docs | Explorer | Pool | GitHub | Discord | X z0 is an independent Layer 1 payment network written in Rust. Every payment is shielded by a zero-knowledge proof, every primitive in the spending path is chosen to resist a quantum adversary, and settlement becomes final through stake checkpoints on top of merge-mined Proof-of-Work. This post describes the design, the launch and the path ahead. Mainnet launches on 12 December at 00:00 UTC. Why A payment network makes two promises. Only the owner can spend, and a settled payment stays settled. The first promise rests on the hardness of a signature scheme. The second rests on the cost of rewriting hi"
     }
   ],
   "announcement_backtraces": [],
@@ -1984,7 +1981,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-29T03:29:45.786520+00:00",
+      "checked": "2026-12-29T12:12:05.970888+00:00",
       "last_state_change": null
     },
     {
@@ -1992,7 +1989,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-29T03:29:37.779312+00:00",
+      "checked": "2026-12-29T12:11:57.961299+00:00",
       "last_state_change": null
     },
     {
@@ -2000,7 +1997,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-29T03:29:41.781689+00:00",
+      "checked": "2026-12-29T12:12:01.966329+00:00",
       "last_state_change": null
     }
   ]
