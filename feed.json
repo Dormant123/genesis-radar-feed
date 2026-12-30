@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-29T19:55:53.737553+00:00",
+  "generated_at": "2026-12-30T01:03:13.423997+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -14,7 +14,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604504.0",
       "published": null,
       "first_seen": "2026-12-29T12:11:39.166068+00:00",
-      "last_seen": "2026-12-29T19:54:07.259551+00:00",
+      "last_seen": "2026-12-29T20:55:45.844821+00:00",
       "score": 21,
       "flags": [
         "+9:no premine",
@@ -54,7 +54,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604428.0",
       "published": null,
       "first_seen": "2026-12-28T18:15:18.635290+00:00",
-      "last_seen": "2026-12-29T19:54:02.311877+00:00",
+      "last_seen": "2026-12-30T00:32:07.062976+00:00",
       "score": 36,
       "flags": [
         "+9:zero premine",
@@ -79,7 +79,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604427.0",
       "published": null,
       "first_seen": "2026-12-28T17:45:32.211023+00:00",
-      "last_seen": "2026-12-29T19:54:09.901417+00:00",
+      "last_seen": "2026-12-30T00:32:14.141167+00:00",
       "score": 27,
       "flags": [
         "+5:genesis",
@@ -125,7 +125,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604328.0",
       "published": null,
       "first_seen": "2026-12-27T19:43:50.500882+00:00",
-      "last_seen": "2026-12-29T19:54:06.185916+00:00",
+      "last_seen": "2026-12-30T00:32:10.550351+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -523,7 +523,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603909.0",
       "published": null,
       "first_seen": "2026-12-23T23:19:41.949283+00:00",
-      "last_seen": "2026-12-28T19:47:43.542749+00:00",
+      "last_seen": "2026-12-30T00:32:13.102309+00:00",
       "score": 29,
       "flags": [
         "+7:fair launch",
@@ -576,7 +576,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603893.0",
       "published": null,
       "first_seen": "2026-12-23T20:16:35.928657+00:00",
-      "last_seen": "2026-12-27T06:57:40.317753+00:00",
+      "last_seen": "2026-12-30T00:32:05.875067+00:00",
       "score": 16,
       "flags": [
         "+7:fair launch",
@@ -655,7 +655,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603775.0",
       "published": null,
       "first_seen": "2026-12-22T20:37:57.992239+00:00",
-      "last_seen": "2026-12-29T19:54:11.073015+00:00",
+      "last_seen": "2026-12-30T00:32:15.294785+00:00",
       "score": 28,
       "flags": [
         "+2:launch",
@@ -772,7 +772,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5592284.0",
       "published": null,
       "first_seen": "2026-12-21T12:16:55.101471+00:00",
-      "last_seen": "2026-12-29T19:54:04.804392+00:00",
+      "last_seen": "2026-12-30T00:32:09.498459+00:00",
       "score": 43,
       "flags": [
         "+9:zero premine",
@@ -1145,7 +1145,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2026-12-29T19:53:57.449505+00:00",
+      "last_seen": "2026-12-30T00:32:00.954282+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -1257,7 +1257,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-29T19:53:26.329149+00:00",
+      "last_seen": "2026-12-30T00:31:45.667190+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -1824,7 +1824,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-29T19:53:51.972454+00:00",
+      "last_seen": "2026-12-30T00:31:55.851160+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1841,7 +1841,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-29T19:53:51.975432+00:00",
+      "last_seen": "2026-12-30T00:31:55.855624+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1858,7 +1858,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-29T19:53:51.978525+00:00",
+      "last_seen": "2026-12-30T00:31:55.860231+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1875,7 +1875,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-29T19:53:51.982578+00:00",
+      "last_seen": "2026-12-30T00:31:55.865043+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1981,7 +1981,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-29T19:54:27.178204+00:00",
+      "checked": "2026-12-30T00:32:31.206846+00:00",
       "last_state_change": null
     },
     {
@@ -1989,7 +1989,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-29T19:54:19.169851+00:00",
+      "checked": "2026-12-30T00:32:23.197621+00:00",
       "last_state_change": null
     },
     {
@@ -1997,7 +1997,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-29T19:54:23.173476+00:00",
+      "checked": "2026-12-30T00:32:27.202195+00:00",
       "last_state_change": null
     }
   ]
