@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-30T01:03:13.423997+00:00",
+  "generated_at": "2026-12-30T07:46:27.571606+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -8,6 +8,61 @@
     "note": "This feed contains sanitized derived radar findings and public-source excerpts only."
   },
   "public_findings": [
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] Forjacoin (FRJ) | No premine | CPU mining | Pool & Explorer",
+      "url": "https://bitcointalk.org/index.php?topic=5604578.0",
+      "published": null,
+      "first_seen": "2026-12-30T05:08:49.101760+00:00",
+      "last_seen": "2026-12-30T07:44:45.330488+00:00",
+      "score": 34,
+      "flags": [
+        "+9:no premine",
+        "+6:no ico",
+        "+6:no token sale",
+        "+5:genesis",
+        "+2:launch",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+4:cpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+3:not listed",
+        "+1:p2p",
+        "-7:ico",
+        "-8:premine"
+      ],
+      "snippet": "Forjacoin (FRJ) Algorithm: yespower (CPU) from 3 January 2027, 18:00 UTC. Scrypt before that Difficulty retarget: every block with yespower, every 30 blocks with Scrypt Forjacoin is a proof-of-work coin with its own blockchain, launched on 26 December 2026. No premine, no ICO, no token sale. The network is young and small, so an ordinary CPU can find blocks today. Specifications Ticker: FRJ Algorithm: yespower Based on: Litecoin Core 0.21.5.8 Block time: 2 minutes Block reward: 50 FRJ Halving: every 210,000 blocks Max supply: about 21 million FRJ Premine: none Difficulty retarget: every 30 blocks Coinbase maturity: 20 blocks P2P port: 28331 Node: nodo.forjacoin.com Genesis: 2712eb6391201c449"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] Forjacoin (FRJ) | Scrypt PoW | No premine | CPU mining | Pool & Explorer",
+      "url": "https://bitcointalk.org/index.php?topic=5604578.0",
+      "published": null,
+      "first_seen": "2026-12-30T01:04:08.984805+00:00",
+      "last_seen": "2026-12-30T04:37:44.001309+00:00",
+      "score": 37,
+      "flags": [
+        "+9:no premine",
+        "+6:no ico",
+        "+6:no token sale",
+        "+5:genesis",
+        "+2:launch",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+4:cpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+3:compute",
+        "+3:not listed",
+        "+1:p2p",
+        "-7:ico",
+        "-8:premine"
+      ],
+      "snippet": "Forjacoin (FRJ) A small Scrypt coin you can still mine with your own computer Forjacoin is a proof-of-work coin with its own blockchain, launched on 26 December 2026. No premine, no ICO, no token sale. The network is young and small, so an ordinary CPU can find blocks today. Specifications Ticker: FRJ Algorithm: Scrypt (PoW) Based on: Litecoin Core 0.21.5.8 Block time: 2 minutes Block reward: 50 FRJ Halving: every 210,000 blocks Max supply: about 21 million FRJ Premine: none Difficulty retarget: every 30 blocks Coinbase maturity: 20 blocks P2P port: 28331 Node: nodo.forjacoin.com Genesis: 2712eb6391201c449c80d1b72a78e6f84dff6195e801f4d3e0d631f37267537a Downloads Windows and Linux wallets, no"
+    },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
       "title": "Tachyon Coin (TCH): CPU-mineable RandomX, no premine, post-quantum signatures",
@@ -54,7 +109,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604428.0",
       "published": null,
       "first_seen": "2026-12-28T18:15:18.635290+00:00",
-      "last_seen": "2026-12-30T00:32:07.062976+00:00",
+      "last_seen": "2026-12-30T07:44:50.351988+00:00",
       "score": 36,
       "flags": [
         "+9:zero premine",
@@ -79,7 +134,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604427.0",
       "published": null,
       "first_seen": "2026-12-28T17:45:32.211023+00:00",
-      "last_seen": "2026-12-30T00:32:14.141167+00:00",
+      "last_seen": "2026-12-30T07:44:55.085887+00:00",
       "score": 27,
       "flags": [
         "+5:genesis",
@@ -125,7 +180,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604328.0",
       "published": null,
       "first_seen": "2026-12-27T19:43:50.500882+00:00",
-      "last_seen": "2026-12-30T00:32:10.550351+00:00",
+      "last_seen": "2026-12-30T04:06:39.620929+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -174,7 +229,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-27T10:31:34.312738+00:00",
-      "last_seen": "2026-12-29T14:46:19.568148+00:00",
+      "last_seen": "2026-12-30T07:44:48.198540+00:00",
       "score": 24,
       "flags": [
         "+9:no premine",
@@ -523,7 +578,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603909.0",
       "published": null,
       "first_seen": "2026-12-23T23:19:41.949283+00:00",
-      "last_seen": "2026-12-30T00:32:13.102309+00:00",
+      "last_seen": "2026-12-30T07:44:54.037968+00:00",
       "score": 29,
       "flags": [
         "+7:fair launch",
@@ -576,7 +631,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603893.0",
       "published": null,
       "first_seen": "2026-12-23T20:16:35.928657+00:00",
-      "last_seen": "2026-12-30T00:32:05.875067+00:00",
+      "last_seen": "2026-12-30T07:44:49.272934+00:00",
       "score": 16,
       "flags": [
         "+7:fair launch",
@@ -621,7 +676,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600514.0",
       "published": null,
       "first_seen": "2026-12-23T01:46:19.282264+00:00",
-      "last_seen": "2026-12-29T01:55:46.997319+00:00",
+      "last_seen": "2026-12-30T07:44:44.283407+00:00",
       "score": 55,
       "flags": [
         "+9:no premine",
@@ -655,7 +710,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603775.0",
       "published": null,
       "first_seen": "2026-12-22T20:37:57.992239+00:00",
-      "last_seen": "2026-12-30T00:32:15.294785+00:00",
+      "last_seen": "2026-12-30T07:44:56.248029+00:00",
       "score": 28,
       "flags": [
         "+2:launch",
@@ -772,7 +827,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5592284.0",
       "published": null,
       "first_seen": "2026-12-21T12:16:55.101471+00:00",
-      "last_seen": "2026-12-30T00:32:09.498459+00:00",
+      "last_seen": "2026-12-30T05:08:56.311323+00:00",
       "score": 43,
       "flags": [
         "+9:zero premine",
@@ -1145,7 +1200,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2026-12-30T00:32:00.954282+00:00",
+      "last_seen": "2026-12-30T07:44:40.276266+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -1257,7 +1312,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-30T00:31:45.667190+00:00",
+      "last_seen": "2026-12-30T07:13:53.977124+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -1824,7 +1879,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
       "published": "2026-12-11T16:43:28Z",
       "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-30T00:31:55.851160+00:00",
+      "last_seen": "2026-12-30T07:44:35.135817+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1841,7 +1896,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23125926145",
       "published": "2026-12-11T16:40:02Z",
       "first_seen": "2026-12-11T16:44:36.262008+00:00",
-      "last_seen": "2026-12-30T00:31:55.855624+00:00",
+      "last_seen": "2026-12-30T07:44:35.139548+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1858,7 +1913,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23124070345",
       "published": "2026-12-11T16:23:33Z",
       "first_seen": "2026-12-11T16:44:36.265612+00:00",
-      "last_seen": "2026-12-30T00:31:55.860231+00:00",
+      "last_seen": "2026-12-30T07:44:35.143403+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1875,7 +1930,7 @@
       "url": "https://github.com/Rexemre/blockzero-core#event-23123303894",
       "published": "2026-12-11T16:16:48Z",
       "first_seen": "2026-12-11T16:44:36.268768+00:00",
-      "last_seen": "2026-12-30T00:31:55.865043+00:00",
+      "last_seen": "2026-12-30T07:44:35.147442+00:00",
       "score": 12,
       "flags": [
         "+5:mainnet",
@@ -1933,44 +1988,6 @@
         "-8:dev fee"
       ],
       "snippet": "Blokun (BLUN) A post-quantum proof-of-work coin you mine in the browser blokun.org | Explorer | GitHub (MIT) | X Mainnet opens: Dec 11 2026, 03:01 UTC (00:01 Brasília). Mining is locked in every client until then and unlocks by itself. Why Bitcoin signatures (ECDSA/Schnorr on secp256k1) can be broken by Shor's algorithm on a large enough quantum computer. Blokun uses only hash-based one-time signatures, so its security rests on SHA-256 alone. Specs Signatures: W-OTS+ (n = 32, w = 256, 34 chains), 1,120 bytes per input. Each key signs once; the wallet enforces it. Seed: 256 bits, 17 words + checksum. Proof of work: Argon2id (RFC 9106), 4 MiB, t = 1, p = 1. Bitcoin SHA-256 ASICs do not help. D"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN][KawPoW|Scrypt|SHA-256] Altbase Network Mainnet Launch | ALTB / ALTCS",
-      "url": "https://bitcointalk.org/index.php?topic=5602499.0",
-      "published": null,
-      "first_seen": "2026-12-10T22:51:35.588884+00:00",
-      "last_seen": "2026-12-13T16:20:35.990538+00:00",
-      "score": 20,
-      "flags": [
-        "+5:mainnet",
-        "+2:launch",
-        "+4:proof of work",
-        "+2:pow",
-        "+2:miner",
-        "+2:mining",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "Altbase Network mainnet is live ◆ ◆ ◆ Public mining is open. You can run your own node and browse blocks, transactions, and addresses in the explorer. Altbase Network uses proof of work. Network details Altbase (ALTB) uses an account-based ledger. It is used for transfers, gas fees, and EVM smart contracts, with 18 decimal places. Altbase Cash (ALTCS) is designed for payments. It uses an unspent transaction output (UTXO) model, with 3 decimal places. The target block interval is 5 seconds . The Chain ID is 746202601 . Coin issuance began with mining. The network documentation covers reward unlocks, conversions between ALTB and ALTCS, and manual ALTB burns. Mining and Stratum settings KawPoW "
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN][PoW] Altbase Network Mainnet Launch | ALTB / ALTCS",
-      "url": "https://bitcointalk.org/index.php?topic=5602499.0",
-      "published": null,
-      "first_seen": "2026-12-10T22:20:32.577000+00:00",
-      "last_seen": "2026-12-10T22:20:32.577000+00:00",
-      "score": 20,
-      "flags": [
-        "+5:mainnet",
-        "+2:launch",
-        "+4:proof of work",
-        "+2:pow",
-        "+2:miner",
-        "+2:mining",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "Altbase Network mainnet is live ◆ ◆ ◆ Public mining is open. You can run your own node and browse blocks, transactions, and addresses in the explorer. Altbase Network uses proof of work. Network details Altbase (ALTB) uses an account-based ledger. It is used for transfers, gas fees, and EVM smart contracts, with 18 decimal places. Altbase Cash (ALTCS) is designed for payments. It uses an unspent transaction output (UTXO) model, with 3 decimal places. The target block interval is 5 seconds . The Chain ID is 746202601 . Coin issuance began with mining. The network documentation covers reward unlocks, conversions between ALTB and ALTCS, and manual ALTB burns. Mining and Stratum settings KawPoW "
     }
   ],
   "announcement_backtraces": [],
@@ -1981,7 +1998,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-30T00:32:31.206846+00:00",
+      "checked": "2026-12-30T07:45:11.317023+00:00",
       "last_state_change": null
     },
     {
@@ -1989,7 +2006,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-30T00:32:23.197621+00:00",
+      "checked": "2026-12-30T07:45:03.307242+00:00",
       "last_state_change": null
     },
     {
@@ -1997,7 +2014,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-30T00:32:27.202195+00:00",
+      "checked": "2026-12-30T07:45:07.312191+00:00",
       "last_state_change": null
     }
   ]
