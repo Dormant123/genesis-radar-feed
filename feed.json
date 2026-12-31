@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2026-12-31T08:39:03.164528+00:00",
+  "generated_at": "2026-12-31T16:42:54.729062+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,79 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] Daxyra (DXR) | Private CPU coin | Mainnet launch: 31 Dec 2026, 19:00 UTC",
+      "url": "https://bitcointalk.org/index.php?topic=5604758.0",
+      "published": null,
+      "first_seen": "2026-12-31T13:54:58.417961+00:00",
+      "last_seen": "2026-12-31T16:28:54.899603+00:00",
+      "score": 33,
+      "flags": [
+        "+9:no premine",
+        "+6:no ico",
+        "+5:mainnet",
+        "+5:block 0",
+        "+2:launch",
+        "+4:proof of work",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+2:emission",
+        "+3:compute",
+        "+2:post-quantum",
+        "-7:ico",
+        "-8:developer fee",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "Daxyra (DXR) A private coin you mine with your own computer Main network launch: Thursday 31 December 2026, 19:00 UTC (14:00 in New York, 20:00 in Berlin, 03:00 on 1 January in Beijing) Website | Whitepaper | Source code | Specifications | Questions and answers The launch The first block of the main chain is dated 31 December 2026, 19:00 UTC. At that moment release 0.1.0, the first release of the main network, goes up on daxyra.org for Windows and Linux, with its signatures, together with the main network's seed node. Everyone gets the programs at the same time. Until then daxyra.org still shows the test network and its programs, and the test network's public seed node stops at the launch. C"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] [QCR] QuantaCore | Post-Quantum ML-DSA-65 | Argon2id CPU PoW | Fair Launch",
+      "url": "https://bitcointalk.org/index.php?topic=5604744.0",
+      "published": null,
+      "first_seen": "2026-12-31T10:50:51.436258+00:00",
+      "last_seen": "2026-12-31T16:28:57.108581+00:00",
+      "score": 35,
+      "flags": [
+        "+9:zero premine",
+        "+7:fair launch",
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:launch",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+2:post-quantum",
+        "+1:p2p",
+        "-8:premine",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "QuantaCore (QCR)  Post-Quantum, CPU-Minable UTXO Cryptocurrency Written in pure Rust with NIST post-quantum cryptography from day one. Fair launch  Zero premine (genesis output burned)  4,000+ mainnet blocks live! Links  GitHub Source: https://github.com/vinodsinghmylifeview-png/quantacore  Releases (Win64 & Android APK): https://github.com/vinodsinghmylifeview-png/quantacore/releases/latest  Block Explorer (HTTPS): https://quantacore.live  Mobile PWA Wallet (Android/iOS): https://quantacore.live/wallet  Mining Pool + Web Miner: https://pool.quantacore.live Core Specifications  Ticker: QCR (8 decimals)  Max Supply: 10,000,000,000 QCR  Block Time: 60 seconds (Automatic Difficulty A"
+    },
+    {
+      "source": "github-events",
+      "title": "btxchain/btx: IssueCommentEvent 25554515265",
+      "url": "https://github.com/btxchain/btx#event-25554515265",
+      "published": "2026-12-31T09:02:46Z",
+      "first_seen": "2026-12-31T09:17:38.773258+00:00",
+      "last_seen": "2026-12-31T16:28:38.583353+00:00",
+      "score": 12,
+      "flags": [
+        "+5:mainnet",
+        "+3:compute",
+        "+2:storage",
+        "+2:privacy"
+      ],
+      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/btxchain/btx/issues/305\", \"repository_url\": \"https://api.github.com/repos/btxchain/btx\", \"labels_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/comments\", \"events_url\": \"https://api.github.com/repos/btxchain/btx/issues/305/events\", \"html_url\": \"https://github.com/btxchain/btx/issues/305\", \"id\": 6099224954, \"node_id\": \"I_kwDOR8Ja_88AAAABa4rJeg\", \"number\": 305, \"title\": \"One RC block without an exact-replay bit freezes authenticated_chainwork for the rest of the chain\", \"user\": {\"login\": \"repch1c\", \"id\": 116580311, \"node_id\": \"U"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN] RasterChain  GPU-Mined EVM Blockchain | MAINNET LAUNCH JANUARY 1, 2027",
       "url": "https://bitcointalk.org/index.php?topic=5604297.0",
       "published": null,
       "first_seen": "2026-12-31T04:10:29.730770+00:00",
-      "last_seen": "2026-12-31T08:17:25.950502+00:00",
+      "last_seen": "2026-12-31T12:53:47.487797+00:00",
       "score": 33,
       "flags": [
         "+9:no premine",
@@ -42,7 +110,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604697.0",
       "published": null,
       "first_seen": "2026-12-31T00:36:49.496521+00:00",
-      "last_seen": "2026-12-31T08:17:30.889637+00:00",
+      "last_seen": "2026-12-31T10:51:00.783927+00:00",
       "score": 12,
       "flags": [
         "+9:no premine",
@@ -67,7 +135,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604626.0",
       "published": null,
       "first_seen": "2026-12-30T15:54:10.267784+00:00",
-      "last_seen": "2026-12-31T06:44:35.341206+00:00",
+      "last_seen": "2026-12-31T15:57:55.926741+00:00",
       "score": 33,
       "flags": [
         "+9:no premine",
@@ -98,7 +166,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604627.0",
       "published": null,
       "first_seen": "2026-12-30T11:19:44.118955+00:00",
-      "last_seen": "2026-12-31T08:17:35.849003+00:00",
+      "last_seen": "2026-12-31T16:28:59.817912+00:00",
       "score": 21,
       "flags": [
         "+9:no premine",
@@ -269,7 +337,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604427.0",
       "published": null,
       "first_seen": "2026-12-28T17:45:32.211023+00:00",
-      "last_seen": "2026-12-31T08:17:37.930529+00:00",
+      "last_seen": "2026-12-31T16:29:01.916864+00:00",
       "score": 27,
       "flags": [
         "+5:genesis",
@@ -364,7 +432,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-27T10:31:34.312738+00:00",
-      "last_seen": "2026-12-31T08:17:29.871245+00:00",
+      "last_seen": "2026-12-31T11:51:35.508633+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -481,7 +549,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604208.0",
       "published": null,
       "first_seen": "2026-12-26T21:42:04.392844+00:00",
-      "last_seen": "2026-12-28T14:09:46.374307+00:00",
+      "last_seen": "2026-12-31T16:28:52.517991+00:00",
       "score": 20,
       "flags": [
         "+2:launch",
@@ -615,7 +683,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604101.0",
       "published": null,
       "first_seen": "2026-12-25T17:58:43.741020+00:00",
-      "last_seen": "2026-12-31T08:17:23.856471+00:00",
+      "last_seen": "2026-12-31T16:28:48.843851+00:00",
       "score": 13,
       "flags": [
         "+5:genesis",
@@ -714,7 +782,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603909.0",
       "published": null,
       "first_seen": "2026-12-23T23:19:41.949283+00:00",
-      "last_seen": "2026-12-31T08:17:36.887479+00:00",
+      "last_seen": "2026-12-31T16:29:00.873855+00:00",
       "score": 29,
       "flags": [
         "+7:fair launch",
@@ -742,7 +810,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603906.0",
       "published": null,
       "first_seen": "2026-12-23T23:19:29.446901+00:00",
-      "last_seen": "2026-12-31T08:17:24.896827+00:00",
+      "last_seen": "2026-12-31T14:56:45.779853+00:00",
       "score": 22,
       "flags": [
         "+7:fair launch",
@@ -812,7 +880,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600514.0",
       "published": null,
       "first_seen": "2026-12-23T01:46:19.282264+00:00",
-      "last_seen": "2026-12-31T08:17:22.718079+00:00",
+      "last_seen": "2026-12-31T12:23:12.279748+00:00",
       "score": 55,
       "flags": [
         "+9:no premine",
@@ -846,7 +914,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603775.0",
       "published": null,
       "first_seen": "2026-12-22T20:37:57.992239+00:00",
-      "last_seen": "2026-12-31T08:17:39.082668+00:00",
+      "last_seen": "2026-12-31T16:29:03.095956+00:00",
       "score": 28,
       "flags": [
         "+2:launch",
@@ -889,7 +957,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603692.0",
       "published": null,
       "first_seen": "2026-12-22T12:23:53.229028+00:00",
-      "last_seen": "2026-12-22T21:40:00.597370+00:00",
+      "last_seen": "2026-12-31T15:27:42.533506+00:00",
       "score": 35,
       "flags": [
         "+5:mainnet",
@@ -1332,7 +1400,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2026-12-31T08:17:15.701131+00:00",
+      "last_seen": "2026-12-31T16:28:41.089746+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -1348,7 +1416,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603236.0",
       "published": null,
       "first_seen": "2026-12-17T19:21:35.468617+00:00",
-      "last_seen": "2026-12-31T08:17:32.067985+00:00",
+      "last_seen": "2026-12-31T10:19:26.892446+00:00",
       "score": 20,
       "flags": [
         "+9:no premine",
@@ -1444,7 +1512,7 @@
       "url": "https://github.com/Veinium/veinium",
       "published": "2026-12-17T00:13:40Z",
       "first_seen": "2026-12-17T00:54:58.446255+00:00",
-      "last_seen": "2026-12-31T08:16:54.869140+00:00",
+      "last_seen": "2026-12-31T16:28:26.293327+00:00",
       "score": 26,
       "flags": [
         "+9:no premine",
@@ -1589,7 +1657,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603029.0",
       "published": null,
       "first_seen": "2026-12-16T01:49:25.436863+00:00",
-      "last_seen": "2026-12-31T08:17:28.328855+00:00",
+      "last_seen": "2026-12-31T16:28:56.053643+00:00",
       "score": 33,
       "flags": [
         "+9:no premine",
@@ -1664,7 +1732,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5594747.0",
       "published": null,
       "first_seen": "2026-12-15T00:42:08.367492+00:00",
-      "last_seen": "2026-12-31T08:17:19.892747+00:00",
+      "last_seen": "2026-12-31T16:28:45.052650+00:00",
       "score": 53,
       "flags": [
         "+9:no premine",
@@ -1856,7 +1924,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602679.0",
       "published": null,
       "first_seen": "2026-12-12T16:47:25.516116+00:00",
-      "last_seen": "2026-12-27T22:17:02.068269+00:00",
+      "last_seen": "2026-12-31T16:28:47.755740+00:00",
       "score": 29,
       "flags": [
         "+9:no premine",
@@ -1951,76 +2019,6 @@
         "+2:mining"
       ],
       "snippet": "Primechain (PRIME) Prime/Composite Proof-of-Work on an ordered arithmetic chain Status Primechain is an experimental public testnet / mainnet-candidate chain. Network: launch-testnet-3 Protocol: 3 Current implementation commit: b4e7ad8fa1c4 Core repository: https://github.com/midlincoln/primechain Whitepaper V2: https:// midlincoln.com/opportunities/prime-mining/launch-proof/prime-mining-whitepaper-v2.html Evidence addendum: https:// midlincoln.com/opportunities/prime-mining/launch-proof/primechain-evidence-addendum.html Discord: https://discord.gg/jRn2FdAvXB What is Primechain? Primechain is a blockchain where the frontier advances through the ordinary integers, beginning at 2. Each accepte"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] Shbeeb Coin (SHBC) | GPU PoW that trains an AI model | No premine, no ICO",
-      "url": "https://bitcointalk.org/index.php?topic=5602609.0",
-      "published": null,
-      "first_seen": "2026-12-11T20:20:31.504846+00:00",
-      "last_seen": "2026-12-31T08:17:27.163495+00:00",
-      "score": 36,
-      "flags": [
-        "+9:no premine",
-        "+7:fair launch",
-        "+6:no ico",
-        "+5:mainnet",
-        "+2:launch",
-        "+4:proof of work",
-        "+2:pow",
-        "+4:gpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+1:decentralized",
-        "+1:p2p",
-        "-7:ico",
-        "-8:dev fee",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "Shbeeb Coin (SHBC) GPU mining that also trains an open AI model Website | Explorer | Mining guide | Source code | Pool | Discord What it is Shbeeb Coin is a fork of Bitcoin Core 32.1 that tries to make mining do something useful. Proof of work (ShbeebHash) is built on integer matrix multiplication, the same math AI models run on, so graphics cards mine it: AMD, NVIDIA and Apple, through OpenCL. Proof of training is part of consensus. Every 60 blocks is a training round: trainers train a shared language model on a fixed text and commit to the result, randomly chosen checkers replay slices of that work (the math is exact integers, so every machine gets the same answer), and accepted trainers s"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] Ravencoin [RVN] PoW GPU Mining | Asset Transfer Blockchain (Updated ANN)",
-      "url": "https://bitcointalk.org/index.php?topic=3238497.0",
-      "published": null,
-      "first_seen": "2026-12-11T18:17:15.057362+00:00",
-      "last_seen": "2026-12-19T10:25:53.901207+00:00",
-      "score": 25,
-      "flags": [
-        "+9:no premine",
-        "+6:no ico",
-        "+2:launch",
-        "+2:pow",
-        "+4:gpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+2:privacy",
-        "+1:decentralized",
-        "-7:ico",
-        "-4:venture",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "UPDATE: Raven has recently updated and forked as of October 1st, 2019. Please ensure your client is updated to v2.5 or greater otherwise your wallet may be looking at the wrong chain. Overview: Ravencoin was officially launched on January 3rd 2018 with the vision of becoming a community coin, meaning anyone is able to contribute and add to the project. It is not owned by one individual or a team of developers. As such, while I am posting this announcement with updated information, I am not the founder nor a developer, just a volunteer that is looking to help inform the public. This is a new open-source project that anyone can contribute towards with the goal of utilizing the blockchain to fa"
-    },
-    {
-      "source": "github-events",
-      "title": "Rexemre/blockzero-core: IssueCommentEvent 23126309039",
-      "url": "https://github.com/Rexemre/blockzero-core#event-23126309039",
-      "published": "2026-12-11T16:43:28Z",
-      "first_seen": "2026-12-11T16:44:36.258383+00:00",
-      "last_seen": "2026-12-31T08:17:11.035071+00:00",
-      "score": 12,
-      "flags": [
-        "+5:mainnet",
-        "+1:testnet",
-        "+2:pow",
-        "+2:miner",
-        "+2:privacy"
-      ],
-      "snippet": "{\"action\": \"created\", \"issue\": {\"url\": \"https://api.github.com/repos/Rexemre/blockzero-core/issues/2\", \"repository_url\": \"https://api.github.com/repos/Rexemre/blockzero-core\", \"labels_url\": \"https://api.github.com/repos/Rexemre/blockzero-core/issues/2/labels{/name}\", \"comments_url\": \"https://api.github.com/repos/Rexemre/blockzero-core/issues/2/comments\", \"events_url\": \"https://api.github.com/repos/Rexemre/blockzero-core/issues/2/events\", \"html_url\": \"https://github.com/Rexemre/blockzero-core/issues/2\", \"id\": 6508815815, \"node_id\": \"I_kwDOSsRwMs8AAAABg_Slxw\", \"number\": 2, \"title\": \"RFC: Evaluate ASERT per-block difficulty adjustment to reduce hashrate hopping\", \"user\": {\"login\": \"echofoxtrot1"
     }
   ],
   "announcement_backtraces": [],
@@ -2031,7 +2029,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2026-12-31T08:17:54.136533+00:00",
+      "checked": "2026-12-31T16:29:23.104428+00:00",
       "last_state_change": null
     },
     {
@@ -2039,7 +2037,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-31T08:17:46.126580+00:00",
+      "checked": "2026-12-31T16:29:15.095514+00:00",
       "last_state_change": null
     },
     {
@@ -2047,7 +2045,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2026-12-31T08:17:50.131725+00:00",
+      "checked": "2026-12-31T16:29:19.099780+00:00",
       "last_state_change": null
     }
   ]
