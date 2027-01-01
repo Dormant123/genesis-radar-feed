@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2027-01-01T10:14:58.842414+00:00",
+  "generated_at": "2027-01-01T18:12:41.432176+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,130 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] RasterChain  GPU-Mined EVM Blockchain | MAINNET is Live",
+      "url": "https://bitcointalk.org/index.php?topic=5604297.0",
+      "published": null,
+      "first_seen": "2027-01-01T18:05:17.612039+00:00",
+      "last_seen": "2027-01-01T18:05:17.612039+00:00",
+      "score": 23,
+      "flags": [
+        "+9:no premine",
+        "+7:no presale",
+        "+6:no ico",
+        "+5:mainnet",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+4:gpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "-8:presale",
+        "-7:ico",
+        "-10:founder allocation"
+      ],
+      "snippet": "Raster Chain GPU Powered. Gaming Driven. PROOF OF WORK  GPU MINING  EVM MAINNET IS LIVE A NEW NETWORK FOR MINERS AND BUILDERS RasterChain is an independent proof-of-work Layer 1 built around GPU mining and EVM smart contracts. The network is live, blocks are being produced, and chain activity can be followed through the public explorer. Our goal is straightforward: bring GPU mining and programmable applications together on an open network, with clear rules and transparent on-chain activity. No staking. No premine. No ICO. No presale. NETWORK AT A GLANCE Asset XRC Network RasterChain Mainnet Chain ID 45780 Consensus Proof of Work Mining RasterPoW, designed for GPU mining Target block time 5"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] 8TC - Hive Mind Coin | SHA-256 | Merged with BCH | 30s blocks | No premine",
+      "url": "https://bitcointalk.org/index.php?topic=5602222.0",
+      "published": null,
+      "first_seen": "2027-01-01T17:35:23.718852+00:00",
+      "last_seen": "2027-01-01T18:05:24.468242+00:00",
+      "score": 35,
+      "flags": [
+        "+9:no premine",
+        "+5:mainnet",
+        "+5:genesis",
+        "+5:block 0",
+        "+2:launch",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+3:compute",
+        "+1:p2p",
+        "-7:ico",
+        "-8:premine",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "8TC - Hive Mind Coin  a SHA-256 coin in the B0RG family, merge mined with Bitcoin Cash b0rgcoin.com What is 8TC? 8TC - Hive Mind Coin is a new proof-of-work coin from the B0RG Collective. The current version, v1.1.0, is built from Bitcoin Core 32.2 with Namecoin's merge-mining (AuxPoW) code. It uses SHA-256 proof of work and is an AuxPoW chain: it can be merge mined with any SHA-256 coin (Bitcoin, Bitcoin Cash and others), and it can also be mined on its own. Shed-P00l's BCH + 8TC pools use Bitcoin Cash as the parent. SHA-256 miners such as Bitaxes and Bitcoin or Bitcoin Cash ASICs can mine it. Mainnet launched December 8, 2026, 11:16 PM CST. Specs Name and ticker: 8TC - Hive Mind Coin (tic"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[PRE-ANN] QuanCoin | Two Windows PCs wanted for a payment test",
+      "url": "https://bitcointalk.org/index.php?topic=5604866.0",
+      "published": null,
+      "first_seen": "2027-01-01T16:01:15.149453+00:00",
+      "last_seen": "2027-01-01T18:05:30.118398+00:00",
+      "score": 12,
+      "flags": [
+        "+4:proof-of-work",
+        "+3:compute",
+        "+5:pre-ann"
+      ],
+      "snippet": "Can two independent operators exchange the same nine signed blocks and agree on a payment after they swap roles? Im looking for volunteers to run that experiment on two Windows x64 computers, preferably on different Internet connections. One computer per volunteer is enough. QuanCoin is an experimental proof-of-work system with its own ledger. It lets an account keep its receiving address when its signing keys change. The test below checks communication and replay only. Paper https://quancoin.net/read Source, Windows preview and instructions https://quancoin.net/connect/ Read the source first. The Windows build is unsigned. Check the complete SHA-256 of the Connect 10 Windows ZIP against a "
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] Marbles (MRBLS) - post-quantum, CPU mining, instant payments [TESTNET]",
+      "url": "https://bitcointalk.org/index.php?topic=5604849.0",
+      "published": null,
+      "first_seen": "2027-01-01T12:26:10.621493+00:00",
+      "last_seen": "2027-01-01T18:05:33.780431+00:00",
+      "score": 37,
+      "flags": [
+        "+9:no premine",
+        "+5:mainnet",
+        "+5:genesis",
+        "+2:launch",
+        "+1:testnet",
+        "+4:proof of work",
+        "+4:cpu mining",
+        "+2:mining",
+        "+3:block reward",
+        "+3:compute",
+        "+2:post-quantum",
+        "+1:p2p",
+        "-8:premine",
+        "+4:dated-launch"
+      ],
+      "snippet": "Hi everyone, Marbles is a new coin with quantum-safe signatures, CPU mining and instant payments. It runs as a test network, and I'm looking for people who want to help me break it and make it better. I've been down the crypto rabbit hole for quite a while now. I run my own Bitcoin node to support the network and hodl a few coins, because I believe in Satoshi's vision. The latest NSA publications, the rapid progress of AI, and the ever faster advances in quantum computing that come with it got me thinking. So I looked into the discussion about how the Bitcoin network is preparing for this. I believe that in the age of AI (if you want to call it that), we should also use this technology to cr"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] (LAVA) LavaCore - post quantum HDD/SSD blockchain (Mainnet, PoC mining)",
+      "url": "https://bitcointalk.org/index.php?topic=5604208.0",
+      "published": null,
+      "first_seen": "2027-01-01T11:24:00.802869+00:00",
+      "last_seen": "2027-01-01T11:24:00.802869+00:00",
+      "score": 20,
+      "flags": [
+        "+5:mainnet",
+        "+2:launch",
+        "+2:open source",
+        "+4:proof of work",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "+2:storage",
+        "+2:post-quantum",
+        "+1:decentralized",
+        "-8:premine",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "Lava Core (LAVA) Decentralized and post-quantum SSD/HDD Mining  Proof of Capacity Storage-based blockchain with a focus on energy efficiency and post-quantum security. Project Overview Lava Core is an independent cryptocurrency project based on Proof of Capacity (PoC). It uses SSD/HDD storage and pre-generated plot files for mining instead of continuous high-performance computational work. The goal is to make mining accessible using standard storage hardware while maintaining decentralized block production. Why Lava Core? Feature Description HDD-Based Mining Participate in blockchain consensus using available disk storage. Energy Efficiency Reduce continuous computational requirements compa"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN][TCH] The First 100 Miners  Join the CPU Mining Challenge",
       "url": "https://bitcointalk.org/index.php?topic=5604836.0",
       "published": null,
       "first_seen": "2027-01-01T09:51:54.852454+00:00",
-      "last_seen": "2027-01-01T09:51:54.852454+00:00",
+      "last_seen": "2027-01-01T18:05:34.805909+00:00",
       "score": 14,
       "flags": [
         "+4:cpu mining",
@@ -31,7 +150,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604790.0",
       "published": null,
       "first_seen": "2026-12-31T20:35:25.188960+00:00",
-      "last_seen": "2027-01-01T09:52:00.798982+00:00",
+      "last_seen": "2027-01-01T14:29:01.648456+00:00",
       "score": 24,
       "flags": [
         "+5:genesis",
@@ -105,7 +224,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604744.0",
       "published": null,
       "first_seen": "2026-12-31T10:50:51.436258+00:00",
-      "last_seen": "2026-12-31T17:31:06.476742+00:00",
+      "last_seen": "2027-01-01T18:05:29.089496+00:00",
       "score": 35,
       "flags": [
         "+9:zero premine",
@@ -146,7 +265,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604297.0",
       "published": null,
       "first_seen": "2026-12-31T04:10:29.730770+00:00",
-      "last_seen": "2027-01-01T09:51:49.658066+00:00",
+      "last_seen": "2027-01-01T17:35:18.389217+00:00",
       "score": 33,
       "flags": [
         "+9:no premine",
@@ -166,7 +285,7 @@
         "-7:ico",
         "-8:premine"
       ],
-      "snippet": "Raster Chain GPU Powered. Gaming Driven. PURE POW  EVM  ZERO PREMINE  NO PRESALE MAINNET LAUNCH JANUARY 1, 2027  12:00 UTC A NEW ERA FOR GPU MINING Your GPU. Your power. Your network. Introducing RasterChain (XRC)  an independent Layer-1 blockchain designed for GPU mining, high-throughput smart contracts and the next generation of Web3 gaming. No staking. No premine. No ICO. No presale. No halvings. TECHNICAL SPECIFICATIONS Ticker XRC Consensus Pure Proof-of-Work Mining Algorithm RasterPoW Target Block Time 5 Seconds Gas Limit 50 Million Difficulty Adjustment ASERT Block Reward 10 XRC  Permanently Maximum Supply Uncapped Halvings None Premine ZERO Smart Contracts EVM / Solidity Base Tr"
+      "snippet": "Raster Chain GPU Powered. Gaming Driven. PURE POW  EVM  ZERO PREMINE  NO PRESALE MAINNET LAUNCH JANUARY 1, 2027  14:00 UTC A NEW ERA FOR GPU MINING Your GPU. Your power. Your network. Introducing RasterChain (XRC)  an independent Layer-1 blockchain designed for GPU mining, high-throughput smart contracts and the next generation of Web3 gaming. No staking. No premine. No ICO. No presale. No halvings. TECHNICAL SPECIFICATIONS Ticker XRC Consensus Pure Proof-of-Work Mining Algorithm RasterPoW Target Block Time 5 Seconds Gas Limit 50 Million Difficulty Adjustment ASERT Block Reward 10 XRC  Permanently Maximum Supply Uncapped Halvings None Premine ZERO Smart Contracts EVM / Solidity Base Tr"
     },
     {
       "source": "bitcointalk:Announcements (Altcoins)",
@@ -199,7 +318,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604626.0",
       "published": null,
       "first_seen": "2026-12-30T15:54:10.267784+00:00",
-      "last_seen": "2026-12-31T15:57:55.926741+00:00",
+      "last_seen": "2027-01-01T18:05:32.737165+00:00",
       "score": 33,
       "flags": [
         "+9:no premine",
@@ -230,7 +349,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604627.0",
       "published": null,
       "first_seen": "2026-12-30T11:19:44.118955+00:00",
-      "last_seen": "2027-01-01T09:52:07.265620+00:00",
+      "last_seen": "2027-01-01T18:05:41.865225+00:00",
       "score": 21,
       "flags": [
         "+9:no premine",
@@ -281,7 +400,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604578.0",
       "published": null,
       "first_seen": "2026-12-30T05:08:49.101760+00:00",
-      "last_seen": "2026-12-30T18:27:43.734521+00:00",
+      "last_seen": "2027-01-01T18:05:27.996025+00:00",
       "score": 34,
       "flags": [
         "+9:no premine",
@@ -354,7 +473,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600546.0",
       "published": null,
       "first_seen": "2026-12-29T05:32:47.742423+00:00",
-      "last_seen": "2027-01-01T09:51:58.529358+00:00",
+      "last_seen": "2027-01-01T14:59:37.933975+00:00",
       "score": 38,
       "flags": [
         "+9:no premine",
@@ -401,7 +520,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604427.0",
       "published": null,
       "first_seen": "2026-12-28T17:45:32.211023+00:00",
-      "last_seen": "2027-01-01T09:52:06.213772+00:00",
+      "last_seen": "2027-01-01T18:05:40.788785+00:00",
       "score": 27,
       "flags": [
         "+5:genesis",
@@ -496,7 +615,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-27T10:31:34.312738+00:00",
-      "last_seen": "2027-01-01T09:51:52.524923+00:00",
+      "last_seen": "2027-01-01T18:05:20.509192+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -720,7 +839,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604121.0",
       "published": null,
       "first_seen": "2026-12-25T21:02:43.492151+00:00",
-      "last_seen": "2027-01-01T09:51:56.027065+00:00",
+      "last_seen": "2027-01-01T18:05:35.968183+00:00",
       "score": 12,
       "flags": [
         "+9:no premine",
@@ -845,7 +964,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603909.0",
       "published": null,
       "first_seen": "2026-12-23T23:19:41.949283+00:00",
-      "last_seen": "2027-01-01T09:52:05.116683+00:00",
+      "last_seen": "2027-01-01T18:05:39.734847+00:00",
       "score": 29,
       "flags": [
         "+7:fair launch",
@@ -977,7 +1096,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603775.0",
       "published": null,
       "first_seen": "2026-12-22T20:37:57.992239+00:00",
-      "last_seen": "2027-01-01T09:52:08.341848+00:00",
+      "last_seen": "2027-01-01T18:05:43.061226+00:00",
       "score": 28,
       "flags": [
         "+2:launch",
@@ -1094,7 +1213,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5592284.0",
       "published": null,
       "first_seen": "2026-12-21T12:16:55.101471+00:00",
-      "last_seen": "2026-12-31T02:08:05.732638+00:00",
+      "last_seen": "2027-01-01T18:05:26.903704+00:00",
       "score": 39,
       "flags": [
         "+9:zero premine",
@@ -1200,7 +1319,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600215.0",
       "published": null,
       "first_seen": "2026-12-20T22:57:54.592040+00:00",
-      "last_seen": "2027-01-01T09:52:02.104748+00:00",
+      "last_seen": "2027-01-01T14:29:02.974850+00:00",
       "score": 32,
       "flags": [
         "+9:no premine",
@@ -1463,7 +1582,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2027-01-01T09:51:45.875050+00:00",
+      "last_seen": "2027-01-01T18:05:13.766463+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -1891,125 +2010,6 @@
         "+3:runnable-artifact"
       ],
       "snippet": "modelOS (MDL) Mining That Does Real Work Proof-of-Useful-Work  AI Inference Mining  AuxPoW (MDL + PRL Merge Mining) Website | Mining Pool | Block Explorer | GitHub (unofficial thread) What is modelOS? modelOS is a Proof-of-Useful-Work network built for the AI era. Instead of spending GPU compute on arbitrary workloads, modelOS turns GPU work into verifiable AI inference that helps secure the network. Miners contribute GPU power, earn MDL , and can simultaneously earn PRL through AuxPoW. . ⛏️ PRL + MDL Merge Mining. With AuxPoW , supports merge mining with Pearl (PRL). Mine MDL and PRL simultaneously No extra GPU power required No need to choose between the two networks Maximize mining prof"
-    },
-    {
-      "source": "bitcointalk:Mining (Altcoins)",
-      "title": "[CPU/GPU/Rust] Qutherchain v17.12 - BLAKE3 Edge Mining & 5-Tier BitNet Compute",
-      "url": "https://bitcointalk.org/index.php?topic=5602785.0",
-      "published": null,
-      "first_seen": "2026-12-13T17:22:26.227561+00:00",
-      "last_seen": "2026-12-22T20:06:51.945577+00:00",
-      "score": 21,
-      "flags": [
-        "+5:mainnet",
-        "+2:pow",
-        "+2:miner",
-        "+2:mining",
-        "+4:inference",
-        "+3:compute",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "Qutherchain (QTH) v17.12  Pure-Rust BLAKE3 CPU Edge Mining & Sybil-Neutral 5-Tier GPU/CPU Compute For miners and hardware operators interested in pure-Rust, consumer-accessible networks, Qutherchain Mainnet ( quther-mainnet-1 , live since Nov 29, 2026; Main ANN Thread ) recently activated v17.12.0 (block #348,000+) with two complementary ways to contribute consumer CPU/GPU hardware at $0.00 gas : 1. Grassroots BLAKE3 CPU Edge Mining ( quther-cli mine ) Algorithm & Architecture: Pure-Rust BLAKE3 micro-mining designed for laptops, home desktops, and ARM/Raspberry Pi edge nodes. Scoped Key Safety: Mining uses only your account's Posting key  cryptographically incapable of transferring funds e"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[PRE-ANN] OpalBit (OPBT) | CPU-first solo mining | RandomX | Testnet Jan 2027",
-      "url": "https://bitcointalk.org/index.php?topic=5600546.0",
-      "published": null,
-      "first_seen": "2026-12-13T05:02:39.310962+00:00",
-      "last_seen": "2026-12-29T05:01:21.512972+00:00",
-      "score": 38,
-      "flags": [
-        "+9:no premine",
-        "+5:mainnet",
-        "+5:genesis",
-        "+1:testnet",
-        "+4:proof of work",
-        "+2:miner",
-        "+2:mining",
-        "+2:emission",
-        "+3:compute",
-        "+5:pre-ann"
-      ],
-      "snippet": "Hi all, I've been working on a project called OpalBit and wanted to introduce it here before anything goes public. The idea: make independent solo mining worthwhile again for everyday people. You mine on the computer you already own, run your own node and find your own blocks, with no special hardware and no pool. How it works: Built on Bitcoin Core 30.4 RandomX proof of work, which suits ordinary CPUs 3-minute blocks, with ASERT difficulty adjustment 35 coins per block, halving every 700,800 blocks (about every 4 years), with a floor of 1.5 coins per block (tail emission) No premine: the genesis block pays nothing Where it's at: Private testing. A seed node is running, and I've been testing"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] QNova (QNV)  CPU miners wanted for a post-quantum testnet",
-      "url": "https://bitcointalk.org/index.php?topic=5602715.0",
-      "published": null,
-      "first_seen": "2026-12-12T22:55:52.445082+00:00",
-      "last_seen": "2026-12-13T10:44:29.581258+00:00",
-      "score": 20,
-      "flags": [
-        "+5:mainnet",
-        "+1:testnet",
-        "+4:proof-of-work",
-        "+4:cpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+2:post-quantum"
-      ],
-      "snippet": "Hi everyone! Im building QNova, a proof-of-work blockchain that uses ML-DSA and SLH-DSA signatures. Im looking for volunteers to try CPU mining and run a validating node. No GPU needed. If you give it a try, please reply with your OS, first sync time and any issues you hit. This is an experimental testnet. Test QNV has no monetary value, and theres no guaranteed transfer to mainnet."
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] (PLNM) PlenumCore - 240 second KawPow chain (GPU mining)",
-      "url": "https://bitcointalk.org/index.php?topic=5602714.0",
-      "published": null,
-      "first_seen": "2026-12-12T21:54:16.746096+00:00",
-      "last_seen": "2026-12-13T14:18:05.075113+00:00",
-      "score": 16,
-      "flags": [
-        "+9:no premine",
-        "+7:no presale",
-        "+6:no ico",
-        "+2:launch",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+4:gpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+2:emission",
-        "+1:p2p",
-        "-8:presale",
-        "-7:ico",
-        "-8:developer fee",
-        "-8:premine",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "1. About Plenum Plenum is an Proof-of-Work blockchain built around the KawPoW mining algorithm. The main idea behind the project is simple: create a straightforward GPU-mining network with transparent emission rules and equal block rewards for all miners. There is no premine, no presale, no ICO allocation and no developer fee. All coins are distributed through mining according to the network's fixed emission schedule. Plenum is being developed as an open-source project. Its specifications and documentation are publicly available, so anyone can review the rules and follow the development. 2. Technical Features Consensus Algorithm: KawPoW (ProgPoW / Ethash family) Block Time: 240 seconds Block"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] Nember (NEMB) | GPU mining for old cards | No premine | Mainnet live",
-      "url": "https://bitcointalk.org/index.php?topic=5602679.0",
-      "published": null,
-      "first_seen": "2026-12-12T16:47:25.516116+00:00",
-      "last_seen": "2027-01-01T09:51:53.824183+00:00",
-      "score": 29,
-      "flags": [
-        "+9:no premine",
-        "+7:no presale",
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:launch",
-        "+2:open source",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+4:gpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+2:privacy",
-        "+1:p2p",
-        "-8:presale",
-        "-8:developer fee",
-        "-8:premine",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "Nember (NEMB) GPU proof-of-work for the cards people almost threw away Website | Explorer | Web wallet | GitHub | Downloads | Discord | Telegram | X | Network status Hi all Nember is a small GPU proof-of-work project I have been working on as a hobby. The idea came from something I noticed after Ethereum moved to proof-of-stake in 2022. A lot of older graphics cards, especially 4-8 GB models, became much less useful for mining. I also looked at other GPU coins. Some needed more VRAM, others had a premine. I wanted to try something different. So I started working on Nember, using Ravencoin Core as the base and building a separate network with its own mining algorithm variant. The main idea is"
     }
   ],
   "announcement_backtraces": [],
@@ -2020,7 +2020,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2027-01-01T09:52:23.290628+00:00",
+      "checked": "2027-01-01T18:05:56.679763+00:00",
       "last_state_change": null
     },
     {
@@ -2028,7 +2028,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2027-01-01T09:52:15.283052+00:00",
+      "checked": "2027-01-01T18:05:48.669846+00:00",
       "last_state_change": null
     },
     {
@@ -2036,7 +2036,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2027-01-01T09:52:19.285884+00:00",
+      "checked": "2027-01-01T18:05:52.674948+00:00",
       "last_state_change": null
     }
   ]
