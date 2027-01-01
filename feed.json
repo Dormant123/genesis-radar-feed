@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2027-01-01T18:12:41.432176+00:00",
+  "generated_at": "2027-01-01T23:34:16.699164+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,81 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "✔✔ [PRE-ANN] VirtualCoin(VC) | PoW | VPoP | Quantum | 2014-2027 | Jan 1 2027 ✔✔✔",
+      "url": "https://bitcointalk.org/index.php?topic=5604888.0",
+      "published": null,
+      "first_seen": "2027-01-01T21:08:34.534530+00:00",
+      "last_seen": "2027-01-01T23:10:40.007901+00:00",
+      "score": 14,
+      "flags": [
+        "+5:genesis",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:mining",
+        "+2:post-quantum",
+        "+5:pre-ann",
+        "-5:points",
+        "-8:premine",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "VirtualCoin (VC) 4.71 Coming soon: Jan 1, 2027 January 1 is our preview date. Public mining, transfers and wallet downloads are still on hold. Active Development started about 8 months ago (expect final release in few hrs) Hello Bitcointalk, Were building VirtualCoin for people who want to accept payments, run their own node and check their own records. Heres one question we tested in the Windows wallet. A shop receives 1 VC. The owner restores a backup and sees 1 VC in each wallet. How much does the shop have? One coin. In our private test, both wallets warned us to count the funds once. We checked that the receiving addresses matched, then used a QR request to send 0.10 test VC back. Aft"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[PRE-ANN] VirtualCoin (VC) 4.71 | Yespower PoW | 60s Blocks | 2014-2027 | Jan 1",
+      "url": "https://bitcointalk.org/index.php?topic=5604888.0",
+      "published": null,
+      "first_seen": "2027-01-01T20:07:07.660810+00:00",
+      "last_seen": "2027-01-01T20:37:22.499127+00:00",
+      "score": 14,
+      "flags": [
+        "+5:genesis",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+2:mining",
+        "+2:post-quantum",
+        "+5:pre-ann",
+        "-5:points",
+        "-8:premine",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "VirtualCoin (VC) 4.71 Coming soon: Jan 1, 2027 January 1 is our preview date. Public mining, transfers and wallet downloads are still on hold. Active Development started about 8 months ago (expect final release in few hrs) Hello Bitcointalk, Were building VirtualCoin for people who want to accept payments, run their own node and check their own records. Heres one question we tested in the Windows wallet. A shop receives 1 VC. The owner restores a backup and sees 1 VC in each wallet. How much does the shop have? One coin. In our private test, both wallets warned us to count the funds once. We checked that the receiving addresses matched, then used a QR request to send 0.10 test VC back. Aft"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN] RasterChain | RasterPoW | Native RasterPool | MAINNET LIVE",
+      "url": "https://bitcointalk.org/index.php?topic=5604297.0",
+      "published": null,
+      "first_seen": "2027-01-01T20:07:02.126834+00:00",
+      "last_seen": "2027-01-01T23:10:37.438010+00:00",
+      "score": 23,
+      "flags": [
+        "+9:no premine",
+        "+7:no presale",
+        "+6:no ico",
+        "+5:mainnet",
+        "+4:proof of work",
+        "+4:proof-of-work",
+        "+2:pow",
+        "+4:gpu mining",
+        "+2:miner",
+        "+2:mining",
+        "+3:block reward",
+        "-8:presale",
+        "-7:ico",
+        "-10:founder allocation"
+      ],
+      "snippet": "Raster Chain GPU Powered. Gaming Driven. PROOF OF WORK  GPU MINING  EVM MAINNET IS LIVE A NEW NETWORK FOR MINERS AND BUILDERS RasterChain is an independent proof-of-work Layer 1 built around GPU mining and EVM smart contracts. The network is live, blocks are being produced, and chain activity can be followed through the public explorer. Our goal is straightforward: bring GPU mining and programmable applications together on an open network, with clear rules and transparent on-chain activity. No staking. No premine. No ICO. No presale. NETWORK AT A GLANCE Asset XRC Network RasterChain Mainnet Chain ID 45780 Consensus Proof of Work Mining RasterPoW, designed for GPU mining Target block time 5"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "[ANN] RasterChain  GPU-Mined EVM Blockchain | MAINNET is Live",
       "url": "https://bitcointalk.org/index.php?topic=5604297.0",
       "published": null,
       "first_seen": "2027-01-01T18:05:17.612039+00:00",
-      "last_seen": "2027-01-01T18:05:17.612039+00:00",
+      "last_seen": "2027-01-01T19:36:06.920906+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -40,7 +110,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602222.0",
       "published": null,
       "first_seen": "2027-01-01T17:35:23.718852+00:00",
-      "last_seen": "2027-01-01T18:05:24.468242+00:00",
+      "last_seen": "2027-01-01T23:10:44.924508+00:00",
       "score": 35,
       "flags": [
         "+9:no premine",
@@ -68,7 +138,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604866.0",
       "published": null,
       "first_seen": "2027-01-01T16:01:15.149453+00:00",
-      "last_seen": "2027-01-01T18:05:30.118398+00:00",
+      "last_seen": "2027-01-01T23:10:50.503048+00:00",
       "score": 12,
       "flags": [
         "+4:proof-of-work",
@@ -83,7 +153,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604849.0",
       "published": null,
       "first_seen": "2027-01-01T12:26:10.621493+00:00",
-      "last_seen": "2027-01-01T18:05:33.780431+00:00",
+      "last_seen": "2027-01-01T18:35:41.161921+00:00",
       "score": 37,
       "flags": [
         "+9:no premine",
@@ -133,7 +203,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604836.0",
       "published": null,
       "first_seen": "2027-01-01T09:51:54.852454+00:00",
-      "last_seen": "2027-01-01T18:05:34.805909+00:00",
+      "last_seen": "2027-01-01T18:35:42.204871+00:00",
       "score": 14,
       "flags": [
         "+4:cpu mining",
@@ -224,7 +294,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604744.0",
       "published": null,
       "first_seen": "2026-12-31T10:50:51.436258+00:00",
-      "last_seen": "2027-01-01T18:05:29.089496+00:00",
+      "last_seen": "2027-01-01T23:10:49.485048+00:00",
       "score": 35,
       "flags": [
         "+9:zero premine",
@@ -318,7 +388,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604626.0",
       "published": null,
       "first_seen": "2026-12-30T15:54:10.267784+00:00",
-      "last_seen": "2027-01-01T18:05:32.737165+00:00",
+      "last_seen": "2027-01-01T21:08:46.586997+00:00",
       "score": 33,
       "flags": [
         "+9:no premine",
@@ -349,7 +419,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604627.0",
       "published": null,
       "first_seen": "2026-12-30T11:19:44.118955+00:00",
-      "last_seen": "2027-01-01T18:05:41.865225+00:00",
+      "last_seen": "2027-01-01T23:10:57.616194+00:00",
       "score": 21,
       "flags": [
         "+9:no premine",
@@ -400,7 +470,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604578.0",
       "published": null,
       "first_seen": "2026-12-30T05:08:49.101760+00:00",
-      "last_seen": "2027-01-01T18:05:27.996025+00:00",
+      "last_seen": "2027-01-01T23:10:48.461780+00:00",
       "score": 34,
       "flags": [
         "+9:no premine",
@@ -520,7 +590,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604427.0",
       "published": null,
       "first_seen": "2026-12-28T17:45:32.211023+00:00",
-      "last_seen": "2027-01-01T18:05:40.788785+00:00",
+      "last_seen": "2027-01-01T23:10:56.591182+00:00",
       "score": 27,
       "flags": [
         "+5:genesis",
@@ -615,7 +685,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-27T10:31:34.312738+00:00",
-      "last_seen": "2027-01-01T18:05:20.509192+00:00",
+      "last_seen": "2027-01-01T23:10:38.973293+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -839,7 +909,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604121.0",
       "published": null,
       "first_seen": "2026-12-25T21:02:43.492151+00:00",
-      "last_seen": "2027-01-01T18:05:35.968183+00:00",
+      "last_seen": "2027-01-01T23:10:42.360585+00:00",
       "score": 12,
       "flags": [
         "+9:no premine",
@@ -964,7 +1034,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603909.0",
       "published": null,
       "first_seen": "2026-12-23T23:19:41.949283+00:00",
-      "last_seen": "2027-01-01T18:05:39.734847+00:00",
+      "last_seen": "2027-01-01T23:10:55.534466+00:00",
       "score": 29,
       "flags": [
         "+7:fair launch",
@@ -1096,7 +1166,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603775.0",
       "published": null,
       "first_seen": "2026-12-22T20:37:57.992239+00:00",
-      "last_seen": "2027-01-01T18:05:43.061226+00:00",
+      "last_seen": "2027-01-01T23:10:58.767310+00:00",
       "score": 28,
       "flags": [
         "+2:launch",
@@ -1213,7 +1283,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5592284.0",
       "published": null,
       "first_seen": "2026-12-21T12:16:55.101471+00:00",
-      "last_seen": "2027-01-01T18:05:26.903704+00:00",
+      "last_seen": "2027-01-01T23:10:47.384320+00:00",
       "score": 39,
       "flags": [
         "+9:zero premine",
@@ -1582,7 +1652,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2027-01-01T18:05:13.766463+00:00",
+      "last_seen": "2027-01-01T23:10:33.676426+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -1866,7 +1936,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602010.0",
       "published": null,
       "first_seen": "2026-12-16T01:18:56.334253+00:00",
-      "last_seen": "2026-12-28T12:37:57.733342+00:00",
+      "last_seen": "2027-01-01T23:10:41.184159+00:00",
       "score": 53,
       "flags": [
         "+9:no premine",
@@ -1938,78 +2008,6 @@
         "+3:runnable-artifact"
       ],
       "snippet": "Z E C N E R O Every payment shielded. Mined on the computer you already own. ■ MAINNET LIVE SINCE DECEMBER 12, 2026, 16:00 UTC ■ Genesis a958c0b223f80f8569abce5693a21f5c38ab5143bc49e169c8a1443ed6ee0195 · committed to Bitcoin block 979,695 MINE | WALLETS | EXPLORER | POOL | DISCORD | X ■ WHAT IT IS Zecnero is its own chain, built from Zebra, the Zcash Foundation's Rust node. Equihash is replaced with RandomX v2 under Zecnero's own salt ( rx/zecnero2 ), so an ordinary desktop CPU is competitive hardware. Every payment is an Orchard shielded transaction. New coins from mining are the one transparent output, and they have to be shielded before they can be spent. No premine. No presale. The only "
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] Nostra | post-quantum proof of work | two signatures on every payment | scrypt | mainnet live",
-      "url": "https://bitcointalk.org/index.php?topic=5602879.0",
-      "published": null,
-      "first_seen": "2026-12-14T16:59:30.573612+00:00",
-      "last_seen": "2026-12-28T20:18:15.356445+00:00",
-      "score": 19,
-      "flags": [
-        "+5:mainnet",
-        "+5:genesis",
-        "+4:proof of work",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+3:compute",
-        "+2:post-quantum",
-        "+3:no exchange",
-        "-8:team allocation",
-        "-8:dev fee"
-      ],
-      "snippet": "Nostra is a proof-of-work layer 1 where every payment carries two post-quantum signatures, ML-DSA-65 and SLH-DSA. A payment is valid only if both are. The mainnet started on 14 December 2026 at 14:38 UTC. Anyone can mine it, and it runs on a normal computer. Facts Algorithm: scrypt (N=4096, r=8, p=1). A switch to RandomX is planned, with a date announced well before Block time 60 seconds. The difficulty is set anew for every block, from the speed of the last 60 Block reward 118.91 coins: 89.18 to the miner plus all fees, 29.73 burned Halving every 2,102,400 blocks, about 4 years. No tail Hard cap 1,000,000,000: 500,000,000 from mining, 500,000,000 set aside in the first block for a one-way s"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] Havenite (HAVN) | KawPoW | Fair launch Jan 9 2027 18:00 UTC | No premine",
-      "url": "https://bitcointalk.org/index.php?topic=5602875.0",
-      "published": null,
-      "first_seen": "2026-12-14T15:58:03.346856+00:00",
-      "last_seen": "2026-12-16T16:11:20.892286+00:00",
-      "score": 36,
-      "flags": [
-        "+9:no premine",
-        "+7:fair launch",
-        "+5:genesis",
-        "+2:launch",
-        "+4:proof-of-work",
-        "+2:pow",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+1:p2p",
-        "-8:premine",
-        "+4:dated-launch",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "Havenite (HAVN) GPU-mined KawPoW coin. Fair launch January 9, 2027, 18:00 UTC. No premine. Havenite is a proof-of-work coin for graphics cards, built by the team behind the Miners Haven pool ( theminershaven.org ). It launches on Saturday, January 9, 2027 at 18:00 UTC. Nobody, including us, mines a block before that minute. We run a mining pool for about 30 coins, and we have watched many launches from the pool side. The ones miners trust share three things: a date announced in advance, code published before the first block, and no coins handed out early. Havenite is built around those three. It uses KawPoW, the algorithm Ravencoin uses, so any modern 4 GB or larger graphics card can mine it"
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN] modelOS | AI | Proof of Useful Work | AuxPoW | PRL + MDL Merge Mining",
-      "url": "https://bitcointalk.org/index.php?topic=5586901.0",
-      "published": null,
-      "first_seen": "2026-12-13T21:29:17.254584+00:00",
-      "last_seen": "2026-12-14T05:43:34.247094+00:00",
-      "score": 33,
-      "flags": [
-        "+2:open source",
-        "+2:pow",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+7:proof of useful work",
-        "+5:useful work",
-        "+4:inference",
-        "+3:compute",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "modelOS (MDL) Mining That Does Real Work Proof-of-Useful-Work  AI Inference Mining  AuxPoW (MDL + PRL Merge Mining) Website | Mining Pool | Block Explorer | GitHub (unofficial thread) What is modelOS? modelOS is a Proof-of-Useful-Work network built for the AI era. Instead of spending GPU compute on arbitrary workloads, modelOS turns GPU work into verifiable AI inference that helps secure the network. Miners contribute GPU power, earn MDL , and can simultaneously earn PRL through AuxPoW. . ⛏️ PRL + MDL Merge Mining. With AuxPoW , supports merge mining with Pearl (PRL). Mine MDL and PRL simultaneously No extra GPU power required No need to choose between the two networks Maximize mining prof"
     }
   ],
   "announcement_backtraces": [],
@@ -2020,7 +2018,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2027-01-01T18:05:56.679763+00:00",
+      "checked": "2027-01-01T23:11:12.586614+00:00",
       "last_state_change": null
     },
     {
@@ -2028,7 +2026,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2027-01-01T18:05:48.669846+00:00",
+      "checked": "2027-01-01T23:11:04.576607+00:00",
       "last_state_change": null
     },
     {
@@ -2036,7 +2034,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2027-01-01T18:05:52.674948+00:00",
+      "checked": "2027-01-01T23:11:08.581748+00:00",
       "last_state_change": null
     }
   ]
