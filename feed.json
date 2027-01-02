@@ -1,6 +1,6 @@
 {
   "schema": "genesis-radar-feed-v1",
-  "generated_at": "2027-01-01T23:34:16.699164+00:00",
+  "generated_at": "2027-01-02T03:38:37.017327+00:00",
   "privacy": {
     "raw_discord_messages_exposed": false,
     "credentials_exposed": false,
@@ -10,11 +10,34 @@
   "public_findings": [
     {
       "source": "bitcointalk:Announcements (Altcoins)",
+      "title": "[ANN][THC] HempCoin | Post quantum upgrade | Testnet live | Mainnet Jan 20",
+      "url": "https://bitcointalk.org/index.php?topic=506320.0",
+      "published": null,
+      "first_seen": "2027-01-02T00:11:50.086493+00:00",
+      "last_seen": "2027-01-02T03:17:36.487505+00:00",
+      "score": 36,
+      "flags": [
+        "+9:no premine",
+        "+6:no ico",
+        "+5:mainnet",
+        "+5:genesis",
+        "+5:block 0",
+        "+2:launch",
+        "+1:testnet",
+        "+3:compute",
+        "-7:ico",
+        "+4:dated-launch",
+        "+3:runnable-artifact"
+      ],
+      "snippet": "THC. As in The Hemp Coin. What did you think it stood for? Mined in 2013. Upgraded for the quantum era. No premine. No ICO. No VC. No kidding. Website | Whitepaper | Testnet | Explorer | X | Telegram The short version Twelve years old. Its own chain now. THC is upgrading from a Komodo asset chain to its own layer 1, built on Bitcoin Core 30. Your 2014 keys still work. Your 2014 haircut is your own problem. Every address carries over one to one. All 1,027,968 of them, from Komodo block 3,296,715. Post quantum vaults from block 0. NIST FIPS 204 and 205, with vault staking. Bitcoin is still debating this. THC shipped it. Anchored in Bitcoin. Rewriting anchored THC history would mean rewriting B"
+    },
+    {
+      "source": "bitcointalk:Announcements (Altcoins)",
       "title": "✔✔ [PRE-ANN] VirtualCoin(VC) | PoW | VPoP | Quantum | 2014-2027 | Jan 1 2027 ✔✔✔",
       "url": "https://bitcointalk.org/index.php?topic=5604888.0",
       "published": null,
       "first_seen": "2027-01-01T21:08:34.534530+00:00",
-      "last_seen": "2027-01-01T23:10:40.007901+00:00",
+      "last_seen": "2027-01-02T03:17:38.939291+00:00",
       "score": 14,
       "flags": [
         "+5:genesis",
@@ -58,7 +81,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604297.0",
       "published": null,
       "first_seen": "2027-01-01T20:07:02.126834+00:00",
-      "last_seen": "2027-01-01T23:10:37.438010+00:00",
+      "last_seen": "2027-01-02T03:17:32.167978+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -110,7 +133,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602222.0",
       "published": null,
       "first_seen": "2027-01-01T17:35:23.718852+00:00",
-      "last_seen": "2027-01-01T23:10:44.924508+00:00",
+      "last_seen": "2027-01-02T03:17:42.681678+00:00",
       "score": 35,
       "flags": [
         "+9:no premine",
@@ -138,7 +161,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604866.0",
       "published": null,
       "first_seen": "2027-01-01T16:01:15.149453+00:00",
-      "last_seen": "2027-01-01T23:10:50.503048+00:00",
+      "last_seen": "2027-01-02T01:14:49.978311+00:00",
       "score": 12,
       "flags": [
         "+4:proof-of-work",
@@ -294,7 +317,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604744.0",
       "published": null,
       "first_seen": "2026-12-31T10:50:51.436258+00:00",
-      "last_seen": "2027-01-01T23:10:49.485048+00:00",
+      "last_seen": "2027-01-02T01:45:30.448493+00:00",
       "score": 35,
       "flags": [
         "+9:zero premine",
@@ -419,7 +442,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604627.0",
       "published": null,
       "first_seen": "2026-12-30T11:19:44.118955+00:00",
-      "last_seen": "2027-01-01T23:10:57.616194+00:00",
+      "last_seen": "2027-01-02T03:17:52.135928+00:00",
       "score": 21,
       "flags": [
         "+9:no premine",
@@ -470,7 +493,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604578.0",
       "published": null,
       "first_seen": "2026-12-30T05:08:49.101760+00:00",
-      "last_seen": "2027-01-01T23:10:48.461780+00:00",
+      "last_seen": "2027-01-02T03:17:46.299390+00:00",
       "score": 34,
       "flags": [
         "+9:no premine",
@@ -590,7 +613,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604427.0",
       "published": null,
       "first_seen": "2026-12-28T17:45:32.211023+00:00",
-      "last_seen": "2027-01-01T23:10:56.591182+00:00",
+      "last_seen": "2027-01-02T03:17:51.125740+00:00",
       "score": 27,
       "flags": [
         "+5:genesis",
@@ -685,7 +708,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5601806.0",
       "published": null,
       "first_seen": "2026-12-27T10:31:34.312738+00:00",
-      "last_seen": "2027-01-01T23:10:38.973293+00:00",
+      "last_seen": "2027-01-02T03:17:33.788852+00:00",
       "score": 23,
       "flags": [
         "+9:no premine",
@@ -909,7 +932,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5604121.0",
       "published": null,
       "first_seen": "2026-12-25T21:02:43.492151+00:00",
-      "last_seen": "2027-01-01T23:10:42.360585+00:00",
+      "last_seen": "2027-01-02T03:17:40.116902+00:00",
       "score": 12,
       "flags": [
         "+9:no premine",
@@ -1034,7 +1057,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603909.0",
       "published": null,
       "first_seen": "2026-12-23T23:19:41.949283+00:00",
-      "last_seen": "2027-01-01T23:10:55.534466+00:00",
+      "last_seen": "2027-01-02T03:17:50.068304+00:00",
       "score": 29,
       "flags": [
         "+7:fair launch",
@@ -1132,7 +1155,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5600514.0",
       "published": null,
       "first_seen": "2026-12-23T01:46:19.282264+00:00",
-      "last_seen": "2026-12-31T12:23:12.279748+00:00",
+      "last_seen": "2027-01-02T03:17:37.891032+00:00",
       "score": 55,
       "flags": [
         "+9:no premine",
@@ -1166,7 +1189,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5603775.0",
       "published": null,
       "first_seen": "2026-12-22T20:37:57.992239+00:00",
-      "last_seen": "2027-01-01T23:10:58.767310+00:00",
+      "last_seen": "2027-01-02T03:17:53.281243+00:00",
       "score": 28,
       "flags": [
         "+2:launch",
@@ -1283,7 +1306,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5592284.0",
       "published": null,
       "first_seen": "2026-12-21T12:16:55.101471+00:00",
-      "last_seen": "2027-01-01T23:10:47.384320+00:00",
+      "last_seen": "2027-01-02T03:17:45.250653+00:00",
       "score": 39,
       "flags": [
         "+9:zero premine",
@@ -1652,7 +1675,7 @@
       "url": "https://github.com/Instinctes/nightfall#event-23896022859",
       "published": "2026-12-17T22:13:53Z",
       "first_seen": "2026-12-17T22:25:39.603003+00:00",
-      "last_seen": "2027-01-01T23:10:33.676426+00:00",
+      "last_seen": "2027-01-02T03:17:25.506205+00:00",
       "score": 16,
       "flags": [
         "+5:mainnet",
@@ -1936,7 +1959,7 @@
       "url": "https://bitcointalk.org/index.php?topic=5602010.0",
       "published": null,
       "first_seen": "2026-12-16T01:18:56.334253+00:00",
-      "last_seen": "2027-01-01T23:10:41.184159+00:00",
+      "last_seen": "2027-01-02T03:17:35.097225+00:00",
       "score": 53,
       "flags": [
         "+9:no premine",
@@ -1977,37 +2000,6 @@
         "+2:privacy"
       ],
       "snippet": "Hello to whomever may be reading this post, I wanted to bring some attention to a relatively new cryptocurrency called Coin (COIN) that I haven't seen discussed on BitcoinTalk. COIN is an open-source, privacy-oriented, proof-of-work cryptocurrency utilizing RandomX v2. Its mainnet launched in October 2026, and the network is designed around CPU mining. Project Overview Name: Coin Ticker: COIN Consensus: Proof of Work Mining algorithm: RandomX v2 Mainnet launch: October 2026 Open-source code Privacy-oriented transactions CPU mining Project Resources Official website: https://coinnet.org Source code: https://github.com/coin-net/coin The part that interested me is the utilization of RandomX v2."
-    },
-    {
-      "source": "bitcointalk:Announcements (Altcoins)",
-      "title": "[ANN][ZMR] Zecnero | Mainnet live | Shielded-only privacy | RandomX CPU mining",
-      "url": "https://bitcointalk.org/index.php?topic=5594747.0",
-      "published": null,
-      "first_seen": "2026-12-15T00:42:08.367492+00:00",
-      "last_seen": "2027-01-01T04:45:05.341612+00:00",
-      "score": 53,
-      "flags": [
-        "+9:no premine",
-        "+7:no presale",
-        "+5:mainnet",
-        "+5:genesis",
-        "+2:launch",
-        "+1:testnet",
-        "+4:proof of work",
-        "+2:pow",
-        "+4:cpu mining",
-        "+2:miner",
-        "+2:mining",
-        "+3:block reward",
-        "+2:emission",
-        "+3:compute",
-        "+2:privacy",
-        "+1:p2p",
-        "-8:presale",
-        "+4:dated-launch",
-        "+3:runnable-artifact"
-      ],
-      "snippet": "Z E C N E R O Every payment shielded. Mined on the computer you already own. ■ MAINNET LIVE SINCE DECEMBER 12, 2026, 16:00 UTC ■ Genesis a958c0b223f80f8569abce5693a21f5c38ab5143bc49e169c8a1443ed6ee0195 · committed to Bitcoin block 979,695 MINE | WALLETS | EXPLORER | POOL | DISCORD | X ■ WHAT IT IS Zecnero is its own chain, built from Zebra, the Zcash Foundation's Rust node. Equihash is replaced with RandomX v2 under Zecnero's own salt ( rx/zecnero2 ), so an ordinary desktop CPU is competitive hardware. Every payment is an Orchard shielded transaction. New coins from mining are the one transparent output, and they have to be shielded before they can be spent. No premine. No presale. The only "
     }
   ],
   "announcement_backtraces": [],
@@ -2018,7 +2010,7 @@
       "host": "per.ariabrain.com",
       "port": 16200,
       "open": false,
-      "checked": "2027-01-01T23:11:12.586614+00:00",
+      "checked": "2027-01-02T03:18:07.070378+00:00",
       "last_state_change": null
     },
     {
@@ -2026,7 +2018,7 @@
       "host": "186.240.157.169",
       "port": 16180,
       "open": false,
-      "checked": "2027-01-01T23:11:04.576607+00:00",
+      "checked": "2027-01-02T03:17:59.060599+00:00",
       "last_state_change": null
     },
     {
@@ -2034,7 +2026,7 @@
       "host": "187.124.167.107",
       "port": 16180,
       "open": false,
-      "checked": "2027-01-01T23:11:08.581748+00:00",
+      "checked": "2027-01-02T03:18:03.065179+00:00",
       "last_state_change": null
     }
   ]
